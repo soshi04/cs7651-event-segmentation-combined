@@ -1,4 +1,4 @@
-# Structural subject features. Paste as new cells at the end of contextaware.ipynb.
+# Structural subject features.
 
 
 # %% CELL 1 - features
