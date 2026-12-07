@@ -1,0 +1,601 @@
+rep,story,dims,kernel,K,z,p
+DistilRoBERTa w=3 (current pool),A,10,linear,10,2.3221381680705266,0.013
+DistilRoBERTa w=3 (current pool),A,10,linear,15,2.693152522703115,0.007
+DistilRoBERTa w=3 (current pool),A,10,linear,20,3.0457740883273936,0.0
+DistilRoBERTa w=3 (current pool),A,10,linear,25,3.165115878641291,0.0
+DistilRoBERTa w=3 (current pool),A,10,linear,30,3.1718556267139886,0.002
+DistilRoBERTa w=3 (current pool),A,10,cosine,10,3.5293559248432747,0.0
+DistilRoBERTa w=3 (current pool),A,10,cosine,15,3.5090228808641317,0.002
+DistilRoBERTa w=3 (current pool),A,10,cosine,20,3.891506664131112,0.001
+DistilRoBERTa w=3 (current pool),A,10,cosine,25,4.430264590079825,0.0
+DistilRoBERTa w=3 (current pool),A,10,cosine,30,4.100268939609645,0.0
+DistilRoBERTa w=3 (current pool),A,10,rbf,10,2.2648392780596063,0.018
+DistilRoBERTa w=3 (current pool),A,10,rbf,15,2.486719550855141,0.01
+DistilRoBERTa w=3 (current pool),A,10,rbf,20,3.4715964461490803,0.001
+DistilRoBERTa w=3 (current pool),A,10,rbf,25,3.6056661973419124,0.0
+DistilRoBERTa w=3 (current pool),A,10,rbf,30,3.5332139749866496,0.0
+DistilRoBERTa w=3 (current pool),A,20,linear,10,2.2850437933104377,0.01
+DistilRoBERTa w=3 (current pool),A,20,linear,15,2.674178239127046,0.005
+DistilRoBERTa w=3 (current pool),A,20,linear,20,2.5296703195573484,0.01
+DistilRoBERTa w=3 (current pool),A,20,linear,25,2.274250446469436,0.02
+DistilRoBERTa w=3 (current pool),A,20,linear,30,2.136722926169063,0.019
+DistilRoBERTa w=3 (current pool),A,20,cosine,10,2.876904084582956,0.002
+DistilRoBERTa w=3 (current pool),A,20,cosine,15,2.6005496206357748,0.004
+DistilRoBERTa w=3 (current pool),A,20,cosine,20,3.4934025543054994,0.0
+DistilRoBERTa w=3 (current pool),A,20,cosine,25,3.6687472721925323,0.0
+DistilRoBERTa w=3 (current pool),A,20,cosine,30,3.6840036012884183,0.0
+DistilRoBERTa w=3 (current pool),A,20,rbf,10,3.341889501924865,0.0
+DistilRoBERTa w=3 (current pool),A,20,rbf,15,2.7115115831954544,0.005
+DistilRoBERTa w=3 (current pool),A,20,rbf,20,3.359881169755749,0.001
+DistilRoBERTa w=3 (current pool),A,20,rbf,25,3.13421894950071,0.0
+DistilRoBERTa w=3 (current pool),A,20,rbf,30,3.0043641201328306,0.004
+DistilRoBERTa w=3 (current pool),A,50,linear,10,2.369236684509483,0.013
+DistilRoBERTa w=3 (current pool),A,50,linear,15,2.2706903044677658,0.017
+DistilRoBERTa w=3 (current pool),A,50,linear,20,2.7811463089657202,0.001
+DistilRoBERTa w=3 (current pool),A,50,linear,25,2.8703699835131684,0.003
+DistilRoBERTa w=3 (current pool),A,50,linear,30,2.0439010915117524,0.023
+DistilRoBERTa w=3 (current pool),A,50,cosine,10,2.6499459364197557,0.007
+DistilRoBERTa w=3 (current pool),A,50,cosine,15,2.786567735450121,0.007
+DistilRoBERTa w=3 (current pool),A,50,cosine,20,3.172492656244472,0.002
+DistilRoBERTa w=3 (current pool),A,50,cosine,25,3.1423121824442335,0.001
+DistilRoBERTa w=3 (current pool),A,50,cosine,30,2.6717529515763574,0.007
+DistilRoBERTa w=3 (current pool),A,50,rbf,10,2.5978390199262216,0.009
+DistilRoBERTa w=3 (current pool),A,50,rbf,15,1.3892554436841575,0.103
+DistilRoBERTa w=3 (current pool),A,50,rbf,20,2.3844417819472814,0.012
+DistilRoBERTa w=3 (current pool),A,50,rbf,25,2.528229313738703,0.007
+DistilRoBERTa w=3 (current pool),A,50,rbf,30,2.517130481053881,0.008
+DistilRoBERTa w=3 (current pool),A,100,linear,10,3.450808963267579,0.0
+DistilRoBERTa w=3 (current pool),A,100,linear,15,3.0829147968291255,0.003
+DistilRoBERTa w=3 (current pool),A,100,linear,20,2.827118483993904,0.002
+DistilRoBERTa w=3 (current pool),A,100,linear,25,2.2182388692443795,0.015
+DistilRoBERTa w=3 (current pool),A,100,linear,30,2.135283034295082,0.02
+DistilRoBERTa w=3 (current pool),A,100,cosine,10,2.6483569647813994,0.005
+DistilRoBERTa w=3 (current pool),A,100,cosine,15,2.5886208875307672,0.007
+DistilRoBERTa w=3 (current pool),A,100,cosine,20,3.9891315656590467,0.0
+DistilRoBERTa w=3 (current pool),A,100,cosine,25,3.413217872439973,0.0
+DistilRoBERTa w=3 (current pool),A,100,cosine,30,3.282391041881152,0.0
+DistilRoBERTa w=3 (current pool),A,100,rbf,10,2.2190840497549518,0.013
+DistilRoBERTa w=3 (current pool),A,100,rbf,15,3.3391911196963036,0.001
+DistilRoBERTa w=3 (current pool),A,100,rbf,20,2.276334581390534,0.02
+DistilRoBERTa w=3 (current pool),A,100,rbf,25,2.20049855882604,0.017
+DistilRoBERTa w=3 (current pool),A,100,rbf,30,2.758040500704206,0.002
+DistilRoBERTa w=3 (current pool),A,768,linear,10,2.211508655515645,0.01
+DistilRoBERTa w=3 (current pool),A,768,linear,15,3.0024506017946995,0.003
+DistilRoBERTa w=3 (current pool),A,768,linear,20,3.0907448275307448,0.001
+DistilRoBERTa w=3 (current pool),A,768,linear,25,2.2074368714975643,0.022
+DistilRoBERTa w=3 (current pool),A,768,linear,30,2.1132801035411157,0.027
+DistilRoBERTa w=3 (current pool),A,768,cosine,10,2.6579734636098755,0.008
+DistilRoBERTa w=3 (current pool),A,768,cosine,15,2.719583785665518,0.004
+DistilRoBERTa w=3 (current pool),A,768,cosine,20,3.864862340438865,0.0
+DistilRoBERTa w=3 (current pool),A,768,cosine,25,3.2354113342145814,0.001
+DistilRoBERTa w=3 (current pool),A,768,cosine,30,3.1955820355263276,0.0
+DistilRoBERTa w=3 (current pool),A,768,rbf,10,2.137094362411599,0.016
+DistilRoBERTa w=3 (current pool),A,768,rbf,15,3.3423037086831946,0.0
+DistilRoBERTa w=3 (current pool),A,768,rbf,20,2.3039312491257036,0.01
+DistilRoBERTa w=3 (current pool),A,768,rbf,25,2.3006139589233183,0.011
+DistilRoBERTa w=3 (current pool),A,768,rbf,30,2.739968368526296,0.005
+DistilRoBERTa w=3 (current pool),B,10,linear,10,2.5371875242440987,0.005
+DistilRoBERTa w=3 (current pool),B,10,linear,15,4.400555437930535,0.0
+DistilRoBERTa w=3 (current pool),B,10,linear,20,5.024440800305481,0.0
+DistilRoBERTa w=3 (current pool),B,10,linear,25,3.7409316303679896,0.001
+DistilRoBERTa w=3 (current pool),B,10,linear,30,3.438250161534082,0.001
+DistilRoBERTa w=3 (current pool),B,10,cosine,10,2.7098654391687345,0.006
+DistilRoBERTa w=3 (current pool),B,10,cosine,15,2.2847082095940445,0.018
+DistilRoBERTa w=3 (current pool),B,10,cosine,20,3.53569867001369,0.0
+DistilRoBERTa w=3 (current pool),B,10,cosine,25,3.88770695345251,0.0
+DistilRoBERTa w=3 (current pool),B,10,cosine,30,3.627640665721619,0.002
+DistilRoBERTa w=3 (current pool),B,10,rbf,10,2.567237661595949,0.01
+DistilRoBERTa w=3 (current pool),B,10,rbf,15,2.808150781598703,0.005
+DistilRoBERTa w=3 (current pool),B,10,rbf,20,3.833986134003465,0.0
+DistilRoBERTa w=3 (current pool),B,10,rbf,25,3.930419809701836,0.0
+DistilRoBERTa w=3 (current pool),B,10,rbf,30,2.995194369529188,0.002
+DistilRoBERTa w=3 (current pool),B,20,linear,10,3.8216969180201628,0.0
+DistilRoBERTa w=3 (current pool),B,20,linear,15,3.513256014926569,0.002
+DistilRoBERTa w=3 (current pool),B,20,linear,20,4.411709975528397,0.0
+DistilRoBERTa w=3 (current pool),B,20,linear,25,3.8409643563023366,0.0
+DistilRoBERTa w=3 (current pool),B,20,linear,30,2.428041197796386,0.009
+DistilRoBERTa w=3 (current pool),B,20,cosine,10,3.679470846043411,0.0
+DistilRoBERTa w=3 (current pool),B,20,cosine,15,3.5455711014194127,0.001
+DistilRoBERTa w=3 (current pool),B,20,cosine,20,3.982600704289444,0.0
+DistilRoBERTa w=3 (current pool),B,20,cosine,25,4.343346709883552,0.0
+DistilRoBERTa w=3 (current pool),B,20,cosine,30,2.9936304460792855,0.001
+DistilRoBERTa w=3 (current pool),B,20,rbf,10,2.259497461763894,0.024
+DistilRoBERTa w=3 (current pool),B,20,rbf,15,3.708916892030981,0.0
+DistilRoBERTa w=3 (current pool),B,20,rbf,20,4.514656081210914,0.0
+DistilRoBERTa w=3 (current pool),B,20,rbf,25,3.2356252330141464,0.0
+DistilRoBERTa w=3 (current pool),B,20,rbf,30,2.8588497808615,0.005
+DistilRoBERTa w=3 (current pool),B,50,linear,10,1.737038202009255,0.061
+DistilRoBERTa w=3 (current pool),B,50,linear,15,2.5008214829481985,0.006
+DistilRoBERTa w=3 (current pool),B,50,linear,20,3.2460572826059506,0.001
+DistilRoBERTa w=3 (current pool),B,50,linear,25,3.0972647475481234,0.003
+DistilRoBERTa w=3 (current pool),B,50,linear,30,2.806478254974401,0.005
+DistilRoBERTa w=3 (current pool),B,50,cosine,10,3.0196470081384055,0.003
+DistilRoBERTa w=3 (current pool),B,50,cosine,15,3.8037159455444707,0.0
+DistilRoBERTa w=3 (current pool),B,50,cosine,20,4.341985421828662,0.0
+DistilRoBERTa w=3 (current pool),B,50,cosine,25,4.2440968157314165,0.0
+DistilRoBERTa w=3 (current pool),B,50,cosine,30,3.6592366996404713,0.001
+DistilRoBERTa w=3 (current pool),B,50,rbf,10,2.7941165802026053,0.004
+DistilRoBERTa w=3 (current pool),B,50,rbf,15,4.4216112404041015,0.0
+DistilRoBERTa w=3 (current pool),B,50,rbf,20,4.115588373849098,0.0
+DistilRoBERTa w=3 (current pool),B,50,rbf,25,3.725575866326119,0.0
+DistilRoBERTa w=3 (current pool),B,50,rbf,30,3.715043500865847,0.002
+DistilRoBERTa w=3 (current pool),B,100,linear,10,3.6019065251323243,0.0
+DistilRoBERTa w=3 (current pool),B,100,linear,15,3.505484888176248,0.001
+DistilRoBERTa w=3 (current pool),B,100,linear,20,4.204360766230491,0.0
+DistilRoBERTa w=3 (current pool),B,100,linear,25,4.051237377170402,0.0
+DistilRoBERTa w=3 (current pool),B,100,linear,30,3.143746604060357,0.003
+DistilRoBERTa w=3 (current pool),B,100,cosine,10,2.9487041785372043,0.002
+DistilRoBERTa w=3 (current pool),B,100,cosine,15,4.047991684502013,0.0
+DistilRoBERTa w=3 (current pool),B,100,cosine,20,4.129132771718694,0.0
+DistilRoBERTa w=3 (current pool),B,100,cosine,25,4.341696926178782,0.0
+DistilRoBERTa w=3 (current pool),B,100,cosine,30,3.7726380214953954,0.0
+DistilRoBERTa w=3 (current pool),B,100,rbf,10,2.4715116479816297,0.01
+DistilRoBERTa w=3 (current pool),B,100,rbf,15,4.1062781839097795,0.0
+DistilRoBERTa w=3 (current pool),B,100,rbf,20,4.187493428021382,0.0
+DistilRoBERTa w=3 (current pool),B,100,rbf,25,3.5461326808810467,0.0
+DistilRoBERTa w=3 (current pool),B,100,rbf,30,3.352794853827733,0.0
+DistilRoBERTa w=3 (current pool),B,768,linear,10,3.638584158410688,0.0
+DistilRoBERTa w=3 (current pool),B,768,linear,15,3.505609952241783,0.0
+DistilRoBERTa w=3 (current pool),B,768,linear,20,4.757416824378796,0.0
+DistilRoBERTa w=3 (current pool),B,768,linear,25,3.9882381709400967,0.0
+DistilRoBERTa w=3 (current pool),B,768,linear,30,3.261803507599758,0.002
+DistilRoBERTa w=3 (current pool),B,768,cosine,10,3.13882542233745,0.001
+DistilRoBERTa w=3 (current pool),B,768,cosine,15,4.043938275819033,0.0
+DistilRoBERTa w=3 (current pool),B,768,cosine,20,5.267505027820974,0.0
+DistilRoBERTa w=3 (current pool),B,768,cosine,25,4.667415701999485,0.0
+DistilRoBERTa w=3 (current pool),B,768,cosine,30,4.04274546365497,0.0
+DistilRoBERTa w=3 (current pool),B,768,rbf,10,3.5890006640178997,0.0
+DistilRoBERTa w=3 (current pool),B,768,rbf,15,4.0313629801707895,0.0
+DistilRoBERTa w=3 (current pool),B,768,rbf,20,3.909634041592507,0.0
+DistilRoBERTa w=3 (current pool),B,768,rbf,25,3.666271463391249,0.0
+DistilRoBERTa w=3 (current pool),B,768,rbf,30,3.3140950696270597,0.0
+DistilRoBERTa w=3 (current pool),C,10,linear,10,2.16824743115865,0.019
+DistilRoBERTa w=3 (current pool),C,10,linear,15,3.2937912523314274,0.0
+DistilRoBERTa w=3 (current pool),C,10,linear,20,2.698613543185048,0.005
+DistilRoBERTa w=3 (current pool),C,10,linear,25,2.391401603679019,0.013
+DistilRoBERTa w=3 (current pool),C,10,linear,30,1.0276478916759164,0.157
+DistilRoBERTa w=3 (current pool),C,10,cosine,10,1.189180365058883,0.144
+DistilRoBERTa w=3 (current pool),C,10,cosine,15,2.874433369697184,0.005
+DistilRoBERTa w=3 (current pool),C,10,cosine,20,3.551637652823624,0.001
+DistilRoBERTa w=3 (current pool),C,10,cosine,25,2.8268161527663302,0.0
+DistilRoBERTa w=3 (current pool),C,10,cosine,30,3.2940496967719084,0.002
+DistilRoBERTa w=3 (current pool),C,10,rbf,10,1.868548687820804,0.049
+DistilRoBERTa w=3 (current pool),C,10,rbf,15,2.0910954956998897,0.025
+DistilRoBERTa w=3 (current pool),C,10,rbf,20,2.3721211576713803,0.014
+DistilRoBERTa w=3 (current pool),C,10,rbf,25,2.0312817517646145,0.034
+DistilRoBERTa w=3 (current pool),C,10,rbf,30,1.631869528553211,0.07
+DistilRoBERTa w=3 (current pool),C,20,linear,10,1.3180758232102154,0.134
+DistilRoBERTa w=3 (current pool),C,20,linear,15,0.37802528136450236,0.375
+DistilRoBERTa w=3 (current pool),C,20,linear,20,0.6093636075045453,0.305
+DistilRoBERTa w=3 (current pool),C,20,linear,25,0.4032785791749952,0.382
+DistilRoBERTa w=3 (current pool),C,20,linear,30,0.36473200386710286,0.374
+DistilRoBERTa w=3 (current pool),C,20,cosine,10,1.3906057275390067,0.104
+DistilRoBERTa w=3 (current pool),C,20,cosine,15,2.194467072816777,0.023
+DistilRoBERTa w=3 (current pool),C,20,cosine,20,2.91132657361538,0.005
+DistilRoBERTa w=3 (current pool),C,20,cosine,25,3.108868042216678,0.001
+DistilRoBERTa w=3 (current pool),C,20,cosine,30,3.387882398306893,0.0
+DistilRoBERTa w=3 (current pool),C,20,rbf,10,-0.5118989095558794,0.744
+DistilRoBERTa w=3 (current pool),C,20,rbf,15,0.4395839153655112,0.379
+DistilRoBERTa w=3 (current pool),C,20,rbf,20,0.18793192139507003,0.448
+DistilRoBERTa w=3 (current pool),C,20,rbf,25,0.07023621216886082,0.515
+DistilRoBERTa w=3 (current pool),C,20,rbf,30,0.9012209590422823,0.198
+DistilRoBERTa w=3 (current pool),C,50,linear,10,1.549947987256079,0.078
+DistilRoBERTa w=3 (current pool),C,50,linear,15,1.9678104873798234,0.035
+DistilRoBERTa w=3 (current pool),C,50,linear,20,1.7967841892538365,0.054
+DistilRoBERTa w=3 (current pool),C,50,linear,25,1.0875137967441915,0.152
+DistilRoBERTa w=3 (current pool),C,50,linear,30,-0.08717576153337468,0.571
+DistilRoBERTa w=3 (current pool),C,50,cosine,10,1.8309246883085457,0.051
+DistilRoBERTa w=3 (current pool),C,50,cosine,15,1.7580297928334485,0.053
+DistilRoBERTa w=3 (current pool),C,50,cosine,20,2.3526542718450316,0.012
+DistilRoBERTa w=3 (current pool),C,50,cosine,25,2.3426338559031845,0.012
+DistilRoBERTa w=3 (current pool),C,50,cosine,30,1.995173986746804,0.024
+DistilRoBERTa w=3 (current pool),C,50,rbf,10,-0.20434280873458918,0.632
+DistilRoBERTa w=3 (current pool),C,50,rbf,15,0.8090399924517425,0.232
+DistilRoBERTa w=3 (current pool),C,50,rbf,20,0.9941302977001206,0.195
+DistilRoBERTa w=3 (current pool),C,50,rbf,25,0.997224988395834,0.18
+DistilRoBERTa w=3 (current pool),C,50,rbf,30,-0.03772939424996543,0.55
+DistilRoBERTa w=3 (current pool),C,100,linear,10,1.592736055390458,0.081
+DistilRoBERTa w=3 (current pool),C,100,linear,15,2.0731194936030297,0.027
+DistilRoBERTa w=3 (current pool),C,100,linear,20,1.1248436449076669,0.146
+DistilRoBERTa w=3 (current pool),C,100,linear,25,0.7881098599176907,0.238
+DistilRoBERTa w=3 (current pool),C,100,linear,30,-0.006138318413749532,0.524
+DistilRoBERTa w=3 (current pool),C,100,cosine,10,1.5475117764021462,0.106
+DistilRoBERTa w=3 (current pool),C,100,cosine,15,1.776675456417427,0.064
+DistilRoBERTa w=3 (current pool),C,100,cosine,20,2.3314909923081997,0.017
+DistilRoBERTa w=3 (current pool),C,100,cosine,25,2.208654281388889,0.014
+DistilRoBERTa w=3 (current pool),C,100,cosine,30,1.9598575408203434,0.037
+DistilRoBERTa w=3 (current pool),C,100,rbf,10,-0.46492516573688486,0.745
+DistilRoBERTa w=3 (current pool),C,100,rbf,15,0.7846929698919564,0.247
+DistilRoBERTa w=3 (current pool),C,100,rbf,20,1.8069178394260736,0.051
+DistilRoBERTa w=3 (current pool),C,100,rbf,25,1.114769427972303,0.162
+DistilRoBERTa w=3 (current pool),C,100,rbf,30,0.14588846223001026,0.47
+DistilRoBERTa w=3 (current pool),C,768,linear,10,1.5629893905343284,0.083
+DistilRoBERTa w=3 (current pool),C,768,linear,15,2.0853848974574274,0.026
+DistilRoBERTa w=3 (current pool),C,768,linear,20,1.1355450104729343,0.157
+DistilRoBERTa w=3 (current pool),C,768,linear,25,0.7875758590553879,0.249
+DistilRoBERTa w=3 (current pool),C,768,linear,30,0.024577743342756947,0.527
+DistilRoBERTa w=3 (current pool),C,768,cosine,10,1.4852831583401283,0.095
+DistilRoBERTa w=3 (current pool),C,768,cosine,15,1.6838896012862163,0.061
+DistilRoBERTa w=3 (current pool),C,768,cosine,20,2.249391884944785,0.011
+DistilRoBERTa w=3 (current pool),C,768,cosine,25,2.337506507484597,0.014
+DistilRoBERTa w=3 (current pool),C,768,cosine,30,1.8244225194599495,0.047
+DistilRoBERTa w=3 (current pool),C,768,rbf,10,-0.22722029913945635,0.631
+DistilRoBERTa w=3 (current pool),C,768,rbf,15,1.285197184431706,0.129
+DistilRoBERTa w=3 (current pool),C,768,rbf,20,1.6990921355748188,0.063
+DistilRoBERTa w=3 (current pool),C,768,rbf,25,1.2392016605280112,0.129
+DistilRoBERTa w=3 (current pool),C,768,rbf,30,0.10477027611229403,0.489
+DistilRoBERTa w=3 (current pool),D,10,linear,10,0.04262098806244162,0.547
+DistilRoBERTa w=3 (current pool),D,10,linear,15,0.7301143054797664,0.269
+DistilRoBERTa w=3 (current pool),D,10,linear,20,1.304267374533652,0.113
+DistilRoBERTa w=3 (current pool),D,10,linear,25,0.9222568358751432,0.213
+DistilRoBERTa w=3 (current pool),D,10,linear,30,0.7012540394338408,0.267
+DistilRoBERTa w=3 (current pool),D,10,cosine,10,1.5283469594757584,0.094
+DistilRoBERTa w=3 (current pool),D,10,cosine,15,1.349315425845391,0.117
+DistilRoBERTa w=3 (current pool),D,10,cosine,20,2.143238027343799,0.023
+DistilRoBERTa w=3 (current pool),D,10,cosine,25,1.8014309485160016,0.051
+DistilRoBERTa w=3 (current pool),D,10,cosine,30,2.1833102262220705,0.013
+DistilRoBERTa w=3 (current pool),D,10,rbf,10,-0.27991265073394195,0.643
+DistilRoBERTa w=3 (current pool),D,10,rbf,15,0.6900534861412143,0.281
+DistilRoBERTa w=3 (current pool),D,10,rbf,20,0.3890747797648628,0.384
+DistilRoBERTa w=3 (current pool),D,10,rbf,25,1.1470186195139678,0.161
+DistilRoBERTa w=3 (current pool),D,10,rbf,30,1.4988555492360838,0.088
+DistilRoBERTa w=3 (current pool),D,20,linear,10,1.0942859506566365,0.182
+DistilRoBERTa w=3 (current pool),D,20,linear,15,0.7013802457666495,0.284
+DistilRoBERTa w=3 (current pool),D,20,linear,20,0.3086157902804938,0.422
+DistilRoBERTa w=3 (current pool),D,20,linear,25,0.17724613728773284,0.451
+DistilRoBERTa w=3 (current pool),D,20,linear,30,0.026297038511686414,0.531
+DistilRoBERTa w=3 (current pool),D,20,cosine,10,0.5774571943914961,0.329
+DistilRoBERTa w=3 (current pool),D,20,cosine,15,2.033728040651482,0.033
+DistilRoBERTa w=3 (current pool),D,20,cosine,20,2.182079538715784,0.024
+DistilRoBERTa w=3 (current pool),D,20,cosine,25,2.2019117592466313,0.024
+DistilRoBERTa w=3 (current pool),D,20,cosine,30,1.555693479687198,0.078
+DistilRoBERTa w=3 (current pool),D,20,rbf,10,0.9848133103933628,0.207
+DistilRoBERTa w=3 (current pool),D,20,rbf,15,0.5849268229746964,0.316
+DistilRoBERTa w=3 (current pool),D,20,rbf,20,0.13015693806243375,0.494
+DistilRoBERTa w=3 (current pool),D,20,rbf,25,-0.025157518457328925,0.554
+DistilRoBERTa w=3 (current pool),D,20,rbf,30,-0.3559127192425215,0.668
+DistilRoBERTa w=3 (current pool),D,50,linear,10,1.118350789908395,0.163
+DistilRoBERTa w=3 (current pool),D,50,linear,15,0.6437342609154315,0.284
+DistilRoBERTa w=3 (current pool),D,50,linear,20,0.11575477925243267,0.487
+DistilRoBERTa w=3 (current pool),D,50,linear,25,-0.1524646409082678,0.596
+DistilRoBERTa w=3 (current pool),D,50,linear,30,0.3005025236110519,0.425
+DistilRoBERTa w=3 (current pool),D,50,cosine,10,1.5988834082231604,0.081
+DistilRoBERTa w=3 (current pool),D,50,cosine,15,0.09220912655648933,0.517
+DistilRoBERTa w=3 (current pool),D,50,cosine,20,0.8666608062560218,0.224
+DistilRoBERTa w=3 (current pool),D,50,cosine,25,1.1235402796538885,0.147
+DistilRoBERTa w=3 (current pool),D,50,cosine,30,2.038029952239598,0.025
+DistilRoBERTa w=3 (current pool),D,50,rbf,10,0.7750140911058517,0.259
+DistilRoBERTa w=3 (current pool),D,50,rbf,15,0.5022925516139414,0.354
+DistilRoBERTa w=3 (current pool),D,50,rbf,20,0.6549630698415724,0.284
+DistilRoBERTa w=3 (current pool),D,50,rbf,25,-0.2218151592766002,0.609
+DistilRoBERTa w=3 (current pool),D,50,rbf,30,0.33585958262791565,0.409
+DistilRoBERTa w=3 (current pool),D,100,linear,10,1.0598136593335221,0.18
+DistilRoBERTa w=3 (current pool),D,100,linear,15,0.6581861518105053,0.302
+DistilRoBERTa w=3 (current pool),D,100,linear,20,0.1048223442991437,0.515
+DistilRoBERTa w=3 (current pool),D,100,linear,25,0.06800227403215255,0.503
+DistilRoBERTa w=3 (current pool),D,100,linear,30,0.09864955262897837,0.506
+DistilRoBERTa w=3 (current pool),D,100,cosine,10,1.6933413604301228,0.08
+DistilRoBERTa w=3 (current pool),D,100,cosine,15,0.38597873507250213,0.399
+DistilRoBERTa w=3 (current pool),D,100,cosine,20,0.8733956226270331,0.222
+DistilRoBERTa w=3 (current pool),D,100,cosine,25,1.2362363479657197,0.134
+DistilRoBERTa w=3 (current pool),D,100,cosine,30,1.937287128173938,0.037
+DistilRoBERTa w=3 (current pool),D,100,rbf,10,1.1558726732171052,0.17
+DistilRoBERTa w=3 (current pool),D,100,rbf,15,-0.17845398898989093,0.617
+DistilRoBERTa w=3 (current pool),D,100,rbf,20,0.03883166405881763,0.536
+DistilRoBERTa w=3 (current pool),D,100,rbf,25,0.16985932641358847,0.466
+DistilRoBERTa w=3 (current pool),D,100,rbf,30,0.9465776260891497,0.212
+DistilRoBERTa w=3 (current pool),D,768,linear,10,1.1230215327123603,0.176
+DistilRoBERTa w=3 (current pool),D,768,linear,15,0.6567281680511963,0.303
+DistilRoBERTa w=3 (current pool),D,768,linear,20,0.1376316697120393,0.492
+DistilRoBERTa w=3 (current pool),D,768,linear,25,0.0745641834119486,0.508
+DistilRoBERTa w=3 (current pool),D,768,linear,30,0.044877141695093305,0.515
+DistilRoBERTa w=3 (current pool),D,768,cosine,10,1.7216857068561469,0.069
+DistilRoBERTa w=3 (current pool),D,768,cosine,15,0.3656704537558643,0.401
+DistilRoBERTa w=3 (current pool),D,768,cosine,20,0.7095203392444411,0.274
+DistilRoBERTa w=3 (current pool),D,768,cosine,25,1.0386131540966228,0.176
+DistilRoBERTa w=3 (current pool),D,768,cosine,30,1.8111172608265305,0.044
+DistilRoBERTa w=3 (current pool),D,768,rbf,10,1.122426762676199,0.17
+DistilRoBERTa w=3 (current pool),D,768,rbf,15,-0.18792196635537534,0.612
+DistilRoBERTa w=3 (current pool),D,768,rbf,20,0.01068557864760815,0.549
+DistilRoBERTa w=3 (current pool),D,768,rbf,25,0.1903248979317351,0.463
+DistilRoBERTa w=3 (current pool),D,768,rbf,30,0.3218205562464737,0.389
+MiniLM clause,A,10,linear,10,2.5825294204032394,0.012
+MiniLM clause,A,10,linear,15,1.8596828726445584,0.049
+MiniLM clause,A,10,linear,20,1.8653681557589084,0.045
+MiniLM clause,A,10,linear,25,2.525933314056325,0.009
+MiniLM clause,A,10,linear,30,2.637267765711711,0.006
+MiniLM clause,A,10,cosine,10,2.229604758703336,0.015
+MiniLM clause,A,10,cosine,15,1.7200950222161153,0.061
+MiniLM clause,A,10,cosine,20,1.7557470798063843,0.052
+MiniLM clause,A,10,cosine,25,1.6491903520623956,0.062
+MiniLM clause,A,10,cosine,30,1.860743543672853,0.04
+MiniLM clause,A,10,rbf,10,2.169970970134942,0.026
+MiniLM clause,A,10,rbf,15,1.7199710482142025,0.051
+MiniLM clause,A,10,rbf,20,1.7413649518860221,0.053
+MiniLM clause,A,10,rbf,25,1.4553204093278063,0.08
+MiniLM clause,A,10,rbf,30,2.6520824341996225,0.006
+MiniLM clause,A,20,linear,10,1.9332997533955474,0.035
+MiniLM clause,A,20,linear,15,0.8997711383605131,0.233
+MiniLM clause,A,20,linear,20,1.648489600415355,0.067
+MiniLM clause,A,20,linear,25,2.82284061998985,0.007
+MiniLM clause,A,20,linear,30,2.1834178072472477,0.018
+MiniLM clause,A,20,cosine,10,2.8820218657263403,0.003
+MiniLM clause,A,20,cosine,15,1.6286733114823282,0.068
+MiniLM clause,A,20,cosine,20,1.2405272271392718,0.132
+MiniLM clause,A,20,cosine,25,1.9311126137363694,0.032
+MiniLM clause,A,20,cosine,30,1.7881058209457976,0.054
+MiniLM clause,A,20,rbf,10,1.1092159380172948,0.176
+MiniLM clause,A,20,rbf,15,1.0638537290244852,0.177
+MiniLM clause,A,20,rbf,20,0.97041183620046,0.189
+MiniLM clause,A,20,rbf,25,2.3035533850381213,0.018
+MiniLM clause,A,20,rbf,30,2.1171162492923434,0.023
+MiniLM clause,A,50,linear,10,2.3195786246665797,0.014
+MiniLM clause,A,50,linear,15,2.0750256666592337,0.027
+MiniLM clause,A,50,linear,20,2.5265346068856585,0.005
+MiniLM clause,A,50,linear,25,2.486479327672207,0.007
+MiniLM clause,A,50,linear,30,1.2159711499359804,0.141
+MiniLM clause,A,50,cosine,10,3.1877518216891962,0.0
+MiniLM clause,A,50,cosine,15,2.0691550254657507,0.027
+MiniLM clause,A,50,cosine,20,1.9015659502772477,0.036
+MiniLM clause,A,50,cosine,25,1.8457922742388317,0.044
+MiniLM clause,A,50,cosine,30,1.494913191779141,0.084
+MiniLM clause,A,50,rbf,10,2.42343794423712,0.008
+MiniLM clause,A,50,rbf,15,1.832088108526042,0.041
+MiniLM clause,A,50,rbf,20,2.3064851138983804,0.015
+MiniLM clause,A,50,rbf,25,1.1647710138880427,0.135
+MiniLM clause,A,50,rbf,30,1.961607157727017,0.036
+MiniLM clause,A,100,linear,10,1.2183058982716553,0.152
+MiniLM clause,A,100,linear,15,1.3882326769877726,0.102
+MiniLM clause,A,100,linear,20,2.161469592643353,0.021
+MiniLM clause,A,100,linear,25,2.027653914065942,0.03
+MiniLM clause,A,100,linear,30,2.173046486321308,0.026
+MiniLM clause,A,100,cosine,10,2.449521642814456,0.014
+MiniLM clause,A,100,cosine,15,2.0489663655658243,0.027
+MiniLM clause,A,100,cosine,20,1.4798401289158627,0.093
+MiniLM clause,A,100,cosine,25,1.3933850141674442,0.102
+MiniLM clause,A,100,cosine,30,1.766765879076227,0.043
+MiniLM clause,A,100,rbf,10,1.248887653322627,0.147
+MiniLM clause,A,100,rbf,15,2.452435453630742,0.014
+MiniLM clause,A,100,rbf,20,2.4496952582546556,0.01
+MiniLM clause,A,100,rbf,25,2.078773909269015,0.025
+MiniLM clause,A,100,rbf,30,1.3751216021607138,0.104
+MiniLM clause,A,384,linear,10,1.3685429068315846,0.125
+MiniLM clause,A,384,linear,15,1.3425114074222069,0.123
+MiniLM clause,A,384,linear,20,2.210328592309712,0.017
+MiniLM clause,A,384,linear,25,2.020790684374188,0.022
+MiniLM clause,A,384,linear,30,1.7642064001943898,0.052
+MiniLM clause,A,384,cosine,10,2.357790569433753,0.014
+MiniLM clause,A,384,cosine,15,2.0629758394176925,0.025
+MiniLM clause,A,384,cosine,20,0.9729729729688106,0.206
+MiniLM clause,A,384,cosine,25,1.7438397753987822,0.049
+MiniLM clause,A,384,cosine,30,1.3596055693923368,0.098
+MiniLM clause,A,384,rbf,10,1.2751302299354763,0.137
+MiniLM clause,A,384,rbf,15,1.8188694960152707,0.047
+MiniLM clause,A,384,rbf,20,2.306783969209237,0.014
+MiniLM clause,A,384,rbf,25,2.0614955869856404,0.03
+MiniLM clause,A,384,rbf,30,1.4139246376123964,0.1
+MiniLM clause,B,10,linear,10,2.07183899470638,0.03
+MiniLM clause,B,10,linear,15,2.2993823077758164,0.022
+MiniLM clause,B,10,linear,20,1.9034548032141767,0.039
+MiniLM clause,B,10,linear,25,2.3269844195811267,0.012
+MiniLM clause,B,10,linear,30,2.92781050794554,0.003
+MiniLM clause,B,10,cosine,10,2.4066003025633154,0.014
+MiniLM clause,B,10,cosine,15,2.908831405248717,0.002
+MiniLM clause,B,10,cosine,20,2.453135065372883,0.008
+MiniLM clause,B,10,cosine,25,3.5018065474045694,0.001
+MiniLM clause,B,10,cosine,30,2.845301560869037,0.004
+MiniLM clause,B,10,rbf,10,2.2994892107616263,0.021
+MiniLM clause,B,10,rbf,15,2.990463041161695,0.002
+MiniLM clause,B,10,rbf,20,2.953712708926319,0.0
+MiniLM clause,B,10,rbf,25,1.5364326580632104,0.073
+MiniLM clause,B,10,rbf,30,2.692246263740153,0.005
+MiniLM clause,B,20,linear,10,0.9425365667671552,0.23
+MiniLM clause,B,20,linear,15,0.7008734362848261,0.278
+MiniLM clause,B,20,linear,20,2.8921656217227962,0.006
+MiniLM clause,B,20,linear,25,3.9602601194755196,0.0
+MiniLM clause,B,20,linear,30,2.0992211056628247,0.022
+MiniLM clause,B,20,cosine,10,2.909706121331058,0.005
+MiniLM clause,B,20,cosine,15,2.3955465839878443,0.016
+MiniLM clause,B,20,cosine,20,2.5185048068305473,0.01
+MiniLM clause,B,20,cosine,25,2.991870152273572,0.004
+MiniLM clause,B,20,cosine,30,3.736824888716139,0.0
+MiniLM clause,B,20,rbf,10,3.5868489231359173,0.0
+MiniLM clause,B,20,rbf,15,3.7107089817791548,0.001
+MiniLM clause,B,20,rbf,20,3.3442870130355695,0.0
+MiniLM clause,B,20,rbf,25,3.861693506765817,0.0
+MiniLM clause,B,20,rbf,30,3.122241315464435,0.0
+MiniLM clause,B,50,linear,10,2.038469446546524,0.038
+MiniLM clause,B,50,linear,15,2.817515455879306,0.008
+MiniLM clause,B,50,linear,20,2.4139341417642535,0.007
+MiniLM clause,B,50,linear,25,2.079399832394964,0.025
+MiniLM clause,B,50,linear,30,2.006357566124758,0.032
+MiniLM clause,B,50,cosine,10,2.2962595112816016,0.021
+MiniLM clause,B,50,cosine,15,2.5261904165070184,0.01
+MiniLM clause,B,50,cosine,20,2.6673867142883907,0.007
+MiniLM clause,B,50,cosine,25,4.21782739737239,0.0
+MiniLM clause,B,50,cosine,30,3.964928877868811,0.0
+MiniLM clause,B,50,rbf,10,2.069742415761989,0.031
+MiniLM clause,B,50,rbf,15,2.888216695546583,0.005
+MiniLM clause,B,50,rbf,20,4.065227522554757,0.0
+MiniLM clause,B,50,rbf,25,3.6837822864638294,0.0
+MiniLM clause,B,50,rbf,30,3.588027770197514,0.0
+MiniLM clause,B,100,linear,10,2.0125341026571606,0.031
+MiniLM clause,B,100,linear,15,2.8032240392196304,0.003
+MiniLM clause,B,100,linear,20,1.9226871680268705,0.033
+MiniLM clause,B,100,linear,25,2.2653847992391345,0.015
+MiniLM clause,B,100,linear,30,1.9154900944325282,0.044
+MiniLM clause,B,100,cosine,10,2.2312325520760403,0.027
+MiniLM clause,B,100,cosine,15,3.1088004231530704,0.003
+MiniLM clause,B,100,cosine,20,3.585584384061565,0.0
+MiniLM clause,B,100,cosine,25,4.6757452435671265,0.0
+MiniLM clause,B,100,cosine,30,4.2899074402121595,0.0
+MiniLM clause,B,100,rbf,10,2.350919306971298,0.018
+MiniLM clause,B,100,rbf,15,3.172771076082201,0.001
+MiniLM clause,B,100,rbf,20,3.5270665459948014,0.0
+MiniLM clause,B,100,rbf,25,3.3552885423823344,0.001
+MiniLM clause,B,100,rbf,30,4.025169093587491,0.0
+MiniLM clause,B,384,linear,10,2.1255396618863247,0.026
+MiniLM clause,B,384,linear,15,3.011640689250268,0.005
+MiniLM clause,B,384,linear,20,1.86435670963251,0.039
+MiniLM clause,B,384,linear,25,2.4689891926422067,0.013
+MiniLM clause,B,384,linear,30,1.9798063377464084,0.028
+MiniLM clause,B,384,cosine,10,2.292409563358923,0.016
+MiniLM clause,B,384,cosine,15,3.258287649050158,0.0
+MiniLM clause,B,384,cosine,20,3.577118640449011,0.001
+MiniLM clause,B,384,cosine,25,4.522579182754403,0.0
+MiniLM clause,B,384,cosine,30,4.146329011863605,0.0
+MiniLM clause,B,384,rbf,10,2.1652202016927466,0.027
+MiniLM clause,B,384,rbf,15,2.8795565054563803,0.003
+MiniLM clause,B,384,rbf,20,3.2218350049351376,0.001
+MiniLM clause,B,384,rbf,25,3.4898978736767723,0.001
+MiniLM clause,B,384,rbf,30,3.722325059831496,0.0
+MiniLM clause,C,10,linear,10,1.7998006903130765,0.065
+MiniLM clause,C,10,linear,15,2.357491585975837,0.021
+MiniLM clause,C,10,linear,20,1.608348151170132,0.065
+MiniLM clause,C,10,linear,25,2.312223587843335,0.012
+MiniLM clause,C,10,linear,30,2.5705731566042322,0.007
+MiniLM clause,C,10,cosine,10,1.9948616660899314,0.045
+MiniLM clause,C,10,cosine,15,1.2472266278647808,0.136
+MiniLM clause,C,10,cosine,20,1.2239752828628472,0.126
+MiniLM clause,C,10,cosine,25,0.9564761588396812,0.177
+MiniLM clause,C,10,cosine,30,1.659736398827596,0.07
+MiniLM clause,C,10,rbf,10,1.672244042813257,0.078
+MiniLM clause,C,10,rbf,15,2.2098380583106194,0.029
+MiniLM clause,C,10,rbf,20,1.7023449994714894,0.059
+MiniLM clause,C,10,rbf,25,1.5585001164157652,0.08
+MiniLM clause,C,10,rbf,30,1.6285282864562882,0.071
+MiniLM clause,C,20,linear,10,0.7904612160173461,0.262
+MiniLM clause,C,20,linear,15,0.46689928205238507,0.353
+MiniLM clause,C,20,linear,20,0.8813144696955821,0.228
+MiniLM clause,C,20,linear,25,1.5910626734740085,0.073
+MiniLM clause,C,20,linear,30,2.2192242710056864,0.015
+MiniLM clause,C,20,cosine,10,0.2625881419219299,0.435
+MiniLM clause,C,20,cosine,15,1.2688019972297175,0.135
+MiniLM clause,C,20,cosine,20,2.3234143541530705,0.019
+MiniLM clause,C,20,cosine,25,2.5389739641359546,0.01
+MiniLM clause,C,20,cosine,30,2.3177383741948305,0.015
+MiniLM clause,C,20,rbf,10,0.2419684390556553,0.449
+MiniLM clause,C,20,rbf,15,0.9980912931817248,0.19
+MiniLM clause,C,20,rbf,20,1.4477506497007466,0.096
+MiniLM clause,C,20,rbf,25,1.7216584670832424,0.05
+MiniLM clause,C,20,rbf,30,1.8120457108514494,0.042
+MiniLM clause,C,50,linear,10,0.5292915394529657,0.335
+MiniLM clause,C,50,linear,15,0.9567480702434396,0.197
+MiniLM clause,C,50,linear,20,1.3890005649089916,0.117
+MiniLM clause,C,50,linear,25,1.6588183912685908,0.061
+MiniLM clause,C,50,linear,30,1.9324581363823947,0.029
+MiniLM clause,C,50,cosine,10,0.6379542551752233,0.323
+MiniLM clause,C,50,cosine,15,1.509587242179945,0.081
+MiniLM clause,C,50,cosine,20,1.5432388641567152,0.077
+MiniLM clause,C,50,cosine,25,1.4661543069340495,0.088
+MiniLM clause,C,50,cosine,30,1.337913043375227,0.104
+MiniLM clause,C,50,rbf,10,1.5012247740470106,0.1
+MiniLM clause,C,50,rbf,15,1.1102393972574813,0.15
+MiniLM clause,C,50,rbf,20,1.5884233815321407,0.077
+MiniLM clause,C,50,rbf,25,1.2461974645153306,0.133
+MiniLM clause,C,50,rbf,30,2.1017750462201974,0.024
+MiniLM clause,C,100,linear,10,-0.5714700294949833,0.75
+MiniLM clause,C,100,linear,15,0.4360825538450691,0.369
+MiniLM clause,C,100,linear,20,-0.034407953133325696,0.559
+MiniLM clause,C,100,linear,25,1.9820623173204928,0.03
+MiniLM clause,C,100,linear,30,2.3864088977134204,0.014
+MiniLM clause,C,100,cosine,10,0.6486982332915425,0.31
+MiniLM clause,C,100,cosine,15,1.0650335582338142,0.185
+MiniLM clause,C,100,cosine,20,1.0305696195776515,0.185
+MiniLM clause,C,100,cosine,25,1.6662976140050159,0.064
+MiniLM clause,C,100,cosine,30,1.3518223444761022,0.106
+MiniLM clause,C,100,rbf,10,-1.160712019864138,0.918
+MiniLM clause,C,100,rbf,15,0.6403579717756827,0.282
+MiniLM clause,C,100,rbf,20,0.7067685646538262,0.275
+MiniLM clause,C,100,rbf,25,1.3922146437606238,0.095
+MiniLM clause,C,100,rbf,30,0.8411284467016978,0.231
+MiniLM clause,C,384,linear,10,-0.5798525958156475,0.777
+MiniLM clause,C,384,linear,15,0.4345758041127923,0.383
+MiniLM clause,C,384,linear,20,0.6267161810850149,0.286
+MiniLM clause,C,384,linear,25,1.953842092299165,0.035
+MiniLM clause,C,384,linear,30,2.4791943415947215,0.007
+MiniLM clause,C,384,cosine,10,1.6681225121508738,0.076
+MiniLM clause,C,384,cosine,15,2.039848973607725,0.03
+MiniLM clause,C,384,cosine,20,1.621203062175236,0.068
+MiniLM clause,C,384,cosine,25,1.3843817814526176,0.1
+MiniLM clause,C,384,cosine,30,2.1995384985302318,0.023
+MiniLM clause,C,384,rbf,10,-1.1697365356737857,0.914
+MiniLM clause,C,384,rbf,15,0.7083343565643763,0.272
+MiniLM clause,C,384,rbf,20,0.6559474529556582,0.301
+MiniLM clause,C,384,rbf,25,1.443729971778347,0.083
+MiniLM clause,C,384,rbf,30,0.9456915916390856,0.199
+MiniLM clause,D,10,linear,10,0.9044213761838744,0.227
+MiniLM clause,D,10,linear,15,0.7014554842621894,0.286
+MiniLM clause,D,10,linear,20,1.9843014776031904,0.024
+MiniLM clause,D,10,linear,25,1.6561636989461397,0.063
+MiniLM clause,D,10,linear,30,1.587743054485236,0.064
+MiniLM clause,D,10,cosine,10,0.6822561865101101,0.288
+MiniLM clause,D,10,cosine,15,1.4823944910875244,0.088
+MiniLM clause,D,10,cosine,20,2.5925707575463948,0.007
+MiniLM clause,D,10,cosine,25,2.473640232356125,0.008
+MiniLM clause,D,10,cosine,30,2.2814320923912055,0.016
+MiniLM clause,D,10,rbf,10,0.3914400737901197,0.389
+MiniLM clause,D,10,rbf,15,1.5560405238681525,0.077
+MiniLM clause,D,10,rbf,20,1.8209697792720727,0.045
+MiniLM clause,D,10,rbf,25,2.13373437034222,0.016
+MiniLM clause,D,10,rbf,30,1.7613415691198717,0.05
+MiniLM clause,D,20,linear,10,0.11635002566789385,0.529
+MiniLM clause,D,20,linear,15,0.858125638750015,0.233
+MiniLM clause,D,20,linear,20,0.7059036781257089,0.263
+MiniLM clause,D,20,linear,25,1.063457853367133,0.166
+MiniLM clause,D,20,linear,30,1.0540217660075626,0.163
+MiniLM clause,D,20,cosine,10,-0.22280210542960546,0.629
+MiniLM clause,D,20,cosine,15,1.084051466660001,0.177
+MiniLM clause,D,20,cosine,20,1.1789726944525007,0.158
+MiniLM clause,D,20,cosine,25,1.5694168073194723,0.077
+MiniLM clause,D,20,cosine,30,1.2926352618208974,0.117
+MiniLM clause,D,20,rbf,10,-0.023177692958609566,0.548
+MiniLM clause,D,20,rbf,15,1.3942543278994017,0.11
+MiniLM clause,D,20,rbf,20,1.8381881683157595,0.045
+MiniLM clause,D,20,rbf,25,1.3810876159193664,0.103
+MiniLM clause,D,20,rbf,30,1.5737155469762198,0.077
+MiniLM clause,D,50,linear,10,0.07555615889560544,0.53
+MiniLM clause,D,50,linear,15,1.2566020255736026,0.132
+MiniLM clause,D,50,linear,20,1.1319092239039925,0.158
+MiniLM clause,D,50,linear,25,0.7789893641504614,0.247
+MiniLM clause,D,50,linear,30,1.49599071042486,0.074
+MiniLM clause,D,50,cosine,10,-0.2273457966758419,0.625
+MiniLM clause,D,50,cosine,15,0.556958306916922,0.335
+MiniLM clause,D,50,cosine,20,2.0923166004434535,0.026
+MiniLM clause,D,50,cosine,25,1.7315364160877071,0.052
+MiniLM clause,D,50,cosine,30,1.2606665800992285,0.124
+MiniLM clause,D,50,rbf,10,0.14195088946909012,0.506
+MiniLM clause,D,50,rbf,15,1.2899678260817558,0.116
+MiniLM clause,D,50,rbf,20,1.5038184027588657,0.09
+MiniLM clause,D,50,rbf,25,1.0966639289069682,0.166
+MiniLM clause,D,50,rbf,30,1.6597653035122646,0.056
+MiniLM clause,D,100,linear,10,0.03729174617063485,0.543
+MiniLM clause,D,100,linear,15,0.8747466543700373,0.228
+MiniLM clause,D,100,linear,20,1.2745092196046952,0.13
+MiniLM clause,D,100,linear,25,1.144029557772662,0.153
+MiniLM clause,D,100,linear,30,1.5915042029918414,0.074
+MiniLM clause,D,100,cosine,10,-0.20895568796758085,0.623
+MiniLM clause,D,100,cosine,15,0.5184370552008745,0.343
+MiniLM clause,D,100,cosine,20,2.4104607123666093,0.009
+MiniLM clause,D,100,cosine,25,2.617092815592406,0.004
+MiniLM clause,D,100,cosine,30,1.8868200573811524,0.041
+MiniLM clause,D,100,rbf,10,-0.09449088412409486,0.597
+MiniLM clause,D,100,rbf,15,1.7081493365378249,0.064
+MiniLM clause,D,100,rbf,20,1.4719615689753396,0.097
+MiniLM clause,D,100,rbf,25,1.2592461918234756,0.123
+MiniLM clause,D,100,rbf,30,1.372960735556506,0.096
+MiniLM clause,D,384,linear,10,0.0737392865336878,0.513
+MiniLM clause,D,384,linear,15,0.6180224058794388,0.31
+MiniLM clause,D,384,linear,20,1.2115873217031703,0.142
+MiniLM clause,D,384,linear,25,1.2973202531499517,0.122
+MiniLM clause,D,384,linear,30,1.558320326045559,0.075
+MiniLM clause,D,384,cosine,10,-0.23492731801849298,0.639
+MiniLM clause,D,384,cosine,15,0.9260479938517817,0.203
+MiniLM clause,D,384,cosine,20,2.3413815141890115,0.012
+MiniLM clause,D,384,cosine,25,2.5373744361766373,0.007
+MiniLM clause,D,384,cosine,30,1.82112602758282,0.045
+MiniLM clause,D,384,rbf,10,-0.054886238214955654,0.556
+MiniLM clause,D,384,rbf,15,1.8210524758900641,0.053
+MiniLM clause,D,384,rbf,20,1.5464204501395018,0.071
+MiniLM clause,D,384,rbf,25,1.2603000478699897,0.12
+MiniLM clause,D,384,rbf,30,1.3449115515104737,0.109

@@ -1,0 +1,73 @@
+model,label,held_out,C,inner_AP
+Structural only,Time,A,0.03,0.23327358139850707
+Structural only,Time,B,1.0,0.3121908802805346
+Structural only,Time,C,1.0,0.20519614861042457
+Structural only,Time,D,1.0,0.2780610340046718
+Structural only,SpaceNew,A,1.0,0.17624072209140026
+Structural only,SpaceNew,B,1.0,0.2536037758442175
+Structural only,SpaceNew,C,0.003,0.20341350678716433
+Structural only,SpaceNew,D,0.003,0.1994790907215084
+Structural only,ObjectNew,A,0.003,0.1495943446709808
+Structural only,ObjectNew,B,0.03,0.11931794754688986
+Structural only,ObjectNew,C,1.0,0.1433053127293075
+Structural only,ObjectNew,D,0.001,0.15616921952587726
+Structural only,CharacterNew,A,0.03,0.7583197960376986
+Structural only,CharacterNew,B,0.03,0.82501887727878
+Structural only,CharacterNew,C,0.1,0.7793323933553428
+Structural only,CharacterNew,D,0.3,0.7800937443789047
+Structural only,Cause,A,1.0,0.2931399881267503
+Structural only,Cause,B,1.0,0.2937916250396677
+Structural only,Cause,C,0.003,0.32556244388884487
+Structural only,Cause,D,0.03,0.30588238682069263
+Structural only,Goal,A,0.3,0.4578061516706557
+Structural only,Goal,B,0.01,0.43674642381584294
+Structural only,Goal,C,0.001,0.390656165885413
+Structural only,Goal,D,0.001,0.4034167596188431
+3B joint (w=0) + structural,Time,A,0.1,0.7549104444871714
+3B joint (w=0) + structural,Time,B,0.01,0.7902470962567606
+3B joint (w=0) + structural,Time,C,0.03,0.6788007831223725
+3B joint (w=0) + structural,Time,D,0.01,0.5917338173921466
+3B joint (w=0) + structural,SpaceNew,A,0.0003,0.7782382326520728
+3B joint (w=0) + structural,SpaceNew,B,0.0001,0.8022714693466747
+3B joint (w=0) + structural,SpaceNew,C,0.0001,0.779312875556785
+3B joint (w=0) + structural,SpaceNew,D,0.003,0.8023958364073801
+3B joint (w=0) + structural,ObjectNew,A,0.001,0.7005733983941614
+3B joint (w=0) + structural,ObjectNew,B,0.01,0.7960167429098483
+3B joint (w=0) + structural,ObjectNew,C,0.001,0.6963082030531235
+3B joint (w=0) + structural,ObjectNew,D,0.001,0.8095035106694813
+3B joint (w=0) + structural,CharacterNew,A,0.003,0.7975843931903746
+3B joint (w=0) + structural,CharacterNew,B,0.01,0.8642594640441591
+3B joint (w=0) + structural,CharacterNew,C,0.01,0.8135559077331672
+3B joint (w=0) + structural,CharacterNew,D,0.003,0.761068582700715
+3B joint (w=0) + structural,Cause,A,0.0001,0.3885253794580756
+3B joint (w=0) + structural,Cause,B,0.1,0.498214615882671
+3B joint (w=0) + structural,Cause,C,0.001,0.47391273184848837
+3B joint (w=0) + structural,Cause,D,0.003,0.4472898016642773
+3B joint (w=0) + structural,Goal,A,0.001,0.6402844703879066
+3B joint (w=0) + structural,Goal,B,0.003,0.6182844679989544
+3B joint (w=0) + structural,Goal,C,0.001,0.46425280362610694
+3B joint (w=0) + structural,Goal,D,0.0001,0.4609861058933659
+3B joint (w=3) + structural,Time,A,0.1,0.6926617264511679
+3B joint (w=3) + structural,Time,B,1.0,0.8008716772558748
+3B joint (w=3) + structural,Time,C,0.1,0.6648724089444714
+3B joint (w=3) + structural,Time,D,0.003,0.5872385408055214
+3B joint (w=3) + structural,SpaceNew,A,0.001,0.8452724871105414
+3B joint (w=3) + structural,SpaceNew,B,0.0001,0.8402803277831555
+3B joint (w=3) + structural,SpaceNew,C,0.03,0.8383135612706195
+3B joint (w=3) + structural,SpaceNew,D,0.003,0.8108593313715508
+3B joint (w=3) + structural,ObjectNew,A,0.001,0.7423665186320622
+3B joint (w=3) + structural,ObjectNew,B,0.01,0.7742186830894449
+3B joint (w=3) + structural,ObjectNew,C,0.0001,0.7087539981090418
+3B joint (w=3) + structural,ObjectNew,D,0.001,0.8315058444482623
+3B joint (w=3) + structural,CharacterNew,A,0.003,0.7984746477176059
+3B joint (w=3) + structural,CharacterNew,B,0.01,0.8568394299061858
+3B joint (w=3) + structural,CharacterNew,C,0.03,0.8135077965445997
+3B joint (w=3) + structural,CharacterNew,D,0.003,0.7684991867933405
+3B joint (w=3) + structural,Cause,A,0.03,0.37400281143542946
+3B joint (w=3) + structural,Cause,B,0.03,0.4680156706406724
+3B joint (w=3) + structural,Cause,C,0.01,0.48446177136005325
+3B joint (w=3) + structural,Cause,D,0.01,0.42148159369501287
+3B joint (w=3) + structural,Goal,A,0.001,0.5920790480914768
+3B joint (w=3) + structural,Goal,B,0.01,0.5938429886656101
+3B joint (w=3) + structural,Goal,C,0.01,0.47218009302620073
+3B joint (w=3) + structural,Goal,D,0.03,0.49787327435289597
