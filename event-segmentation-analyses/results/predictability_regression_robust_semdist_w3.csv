@@ -1,0 +1,4 @@
+,standardized beta,OLS CI low,OLS CI high,clustered CI low,clustered CI high,block boot CI low,block boot CI high,OLS width,block width,survives block boot
+NumChanges,-0.128,-0.197,-0.059,-0.203,-0.053,-0.207,-0.062,0.138,0.145,True
+semdist_w3,-0.208,-0.276,-0.139,-0.289,-0.126,-0.249,-0.127,0.137,0.122,True
+NumSyll,-0.235,-0.304,-0.165,-0.309,-0.16,-0.305,-0.162,0.139,0.143,True
