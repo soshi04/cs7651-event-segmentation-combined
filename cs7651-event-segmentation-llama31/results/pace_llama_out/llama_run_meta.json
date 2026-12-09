@@ -1,0 +1,26 @@
+{
+  "model": "NousResearch/Meta-Llama-3.1-8B",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "num_layers_total": 33,
+  "hidden_size": 4096,
+  "probe_layers": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    16,
+    20,
+    24,
+    28,
+    30,
+    32
+  ],
+  "k_samples": 8,
+  "continuation_qc": {
+    "max_prefix_tokens": 1769,
+    "n_prefixes_truncated": 0,
+    "fixed_max_words": 12
+  },
+  "elapsed_s": 340.6
+}
