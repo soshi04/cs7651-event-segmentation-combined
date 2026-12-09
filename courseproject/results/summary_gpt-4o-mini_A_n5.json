@@ -1,0 +1,285 @@
+{
+  "model": "gpt-4o-mini",
+  "stories": [
+    "A"
+  ],
+  "max_clauses": 5,
+  "test1_scores": {
+    "n_clauses": 5,
+    "per_dimension": {
+      "Time": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": 0.0,
+        "balanced_acc": 0.6,
+        "gold_rate": 0.0,
+        "pred_rate": 0.4
+      },
+      "SpaceNew": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mcc": 1.0,
+        "balanced_acc": 1.0,
+        "gold_rate": 0.6,
+        "pred_rate": 0.6
+      },
+      "ObjectNew": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": 0.0,
+        "balanced_acc": 0.6,
+        "gold_rate": 0.0,
+        "pred_rate": 0.4
+      },
+      "CharacterNew": {
+        "f1": 0.4,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mcc": -0.16666666666666666,
+        "balanced_acc": 0.41666666666666663,
+        "gold_rate": 0.4,
+        "pred_rate": 0.6
+      },
+      "Cause": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": 0.0,
+        "balanced_acc": 0.5,
+        "gold_rate": 0.4,
+        "pred_rate": 0.0
+      },
+      "Goal": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": 0.0,
+        "balanced_acc": 0.5,
+        "gold_rate": 0.2,
+        "pred_rate": 0.0
+      }
+    },
+    "overall": {
+      "macro_f1": 0.2333333333333333,
+      "macro_mcc": 0.1388888888888889,
+      "micro_f1": 0.4444444444444444,
+      "exact_match": 0.0,
+      "hamming_loss": 0.3333333333333333
+    },
+    "cognitive_alignment": {
+      "num_changes_pearson_r": 0.3611575592573076,
+      "num_changes_spearman_rho": 0.45643546458763845,
+      "num_changes_mae": 1.2,
+      "predictability_pearson_r": -0.7470731615297781,
+      "predictability_spearman_rho": -0.8660254037844386
+    }
+  },
+  "test2_scores": {
+    "n_clauses": 5,
+    "per_dimension": {
+      "Time": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": 0.0,
+        "balanced_acc": 1.0,
+        "gold_rate": 0.0,
+        "pred_rate": 0.0
+      },
+      "SpaceNew": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mcc": 1.0,
+        "balanced_acc": 1.0,
+        "gold_rate": 0.6,
+        "pred_rate": 0.6
+      },
+      "ObjectNew": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": 0.0,
+        "balanced_acc": 0.8,
+        "gold_rate": 0.0,
+        "pred_rate": 0.2
+      },
+      "CharacterNew": {
+        "f1": 0.4,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mcc": -0.16666666666666666,
+        "balanced_acc": 0.41666666666666663,
+        "gold_rate": 0.4,
+        "pred_rate": 0.6
+      },
+      "Cause": {
+        "f1": 0.4,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mcc": -0.16666666666666666,
+        "balanced_acc": 0.41666666666666663,
+        "gold_rate": 0.4,
+        "pred_rate": 0.6
+      },
+      "Goal": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": -0.6123724356957946,
+        "balanced_acc": 0.125,
+        "gold_rate": 0.2,
+        "pred_rate": 0.6
+      }
+    },
+    "overall": {
+      "macro_f1": 0.3,
+      "macro_mcc": 0.00904903849514536,
+      "micro_f1": 0.47619047619047616,
+      "exact_match": 0.0,
+      "hamming_loss": 0.36666666666666664
+    },
+    "cognitive_alignment": {
+      "num_changes_pearson_r": -0.060192926542884634,
+      "num_changes_spearman_rho": 0.0,
+      "num_changes_mae": 1.6,
+      "predictability_pearson_r": -0.11992894969130488,
+      "predictability_spearman_rho": -0.28867513459481287
+    }
+  },
+  "test2_wave12_scores": {
+    "n_clauses": 5,
+    "per_dimension": {
+      "Time": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": 0.0,
+        "balanced_acc": 1.0,
+        "gold_rate": 0.0,
+        "pred_rate": 0.0
+      },
+      "SpaceNew": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "mcc": 1.0,
+        "balanced_acc": 1.0,
+        "gold_rate": 0.6,
+        "pred_rate": 0.6
+      },
+      "ObjectNew": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": 0.0,
+        "balanced_acc": 0.8,
+        "gold_rate": 0.0,
+        "pred_rate": 0.2
+      },
+      "CharacterNew": {
+        "f1": 0.4,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mcc": -0.16666666666666666,
+        "balanced_acc": 0.41666666666666663,
+        "gold_rate": 0.4,
+        "pred_rate": 0.6
+      },
+      "Cause": {
+        "f1": 0.4,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "mcc": -0.16666666666666666,
+        "balanced_acc": 0.41666666666666663,
+        "gold_rate": 0.4,
+        "pred_rate": 0.6
+      },
+      "Goal": {
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mcc": -0.6123724356957946,
+        "balanced_acc": 0.125,
+        "gold_rate": 0.2,
+        "pred_rate": 0.6
+      }
+    },
+    "overall": {
+      "macro_f1": 0.3,
+      "macro_mcc": 0.00904903849514536,
+      "micro_f1": 0.47619047619047616,
+      "exact_match": 0.0,
+      "hamming_loss": 0.36666666666666664
+    },
+    "cognitive_alignment": {
+      "num_changes_pearson_r": -0.060192926542884634,
+      "num_changes_spearman_rho": 0.0,
+      "num_changes_mae": 1.6,
+      "predictability_pearson_r": -0.11992894969130488,
+      "predictability_spearman_rho": -0.28867513459481287
+    }
+  },
+  "comparison": {
+    "mcnemar_per_dimension": {
+      "Time": {
+        "test1_only_correct": 0,
+        "test2_only_correct": 2,
+        "p_value": 0.5
+      },
+      "SpaceNew": {
+        "test1_only_correct": 0,
+        "test2_only_correct": 0,
+        "p_value": 1.0
+      },
+      "ObjectNew": {
+        "test1_only_correct": 0,
+        "test2_only_correct": 1,
+        "p_value": 1.0
+      },
+      "CharacterNew": {
+        "test1_only_correct": 0,
+        "test2_only_correct": 0,
+        "p_value": 1.0
+      },
+      "Cause": {
+        "test1_only_correct": 2,
+        "test2_only_correct": 1,
+        "p_value": 1.0
+      },
+      "Goal": {
+        "test1_only_correct": 3,
+        "test2_only_correct": 0,
+        "p_value": 0.25
+      }
+    },
+    "macro_f1_delta_mean": 0.05836342592592592,
+    "macro_f1_delta_ci95": [
+      0.0,
+      0.14285714285714285
+    ]
+  },
+  "usage": {
+    "test1": {
+      "api_calls": 0,
+      "cache_hits": 5,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "tool_calls": 0,
+      "elapsed_seconds": 0.0,
+      "estimated_cost_usd": 0.0
+    },
+    "test2": {
+      "api_calls": 53,
+      "cache_hits": 0,
+      "prompt_tokens": 50488,
+      "completion_tokens": 3781,
+      "tool_calls": 36,
+      "elapsed_seconds": 70.41062029103341,
+      "estimated_cost_usd": 0.0098418
+    }
+  }
+}

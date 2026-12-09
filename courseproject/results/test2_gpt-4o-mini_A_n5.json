@@ -1,0 +1,162 @@
+[
+  {
+    "clause_id": "A1",
+    "story": "A",
+    "text": "Raymond walked very briskly onto the school grounds.",
+    "pred": {
+      "Time": 0,
+      "SpaceNew": 1,
+      "ObjectNew": 0,
+      "CharacterNew": 1,
+      "Cause": 1,
+      "Goal": 1
+    },
+    "wave12_pred": {
+      "Time": 0,
+      "SpaceNew": 1,
+      "ObjectNew": 0,
+      "CharacterNew": 1,
+      "Cause": 1,
+      "Goal": 1
+    },
+    "overrides": [],
+    "gold": {
+      "Time": 0,
+      "SpaceNew": 1,
+      "ObjectNew": 0,
+      "CharacterNew": 0,
+      "Cause": 0,
+      "Goal": 0
+    },
+    "num_changes": 1,
+    "mean_predictability": 3.705882353
+  },
+  {
+    "clause_id": "A2",
+    "story": "A",
+    "text": "Susan Hebb (a second grader) went by on her bike",
+    "pred": {
+      "Time": 0,
+      "SpaceNew": 1,
+      "ObjectNew": 0,
+      "CharacterNew": 1,
+      "Cause": 1,
+      "Goal": 1
+    },
+    "wave12_pred": {
+      "Time": 0,
+      "SpaceNew": 1,
+      "ObjectNew": 0,
+      "CharacterNew": 1,
+      "Cause": 1,
+      "Goal": 1
+    },
+    "overrides": [],
+    "gold": {
+      "Time": 0,
+      "SpaceNew": 1,
+      "ObjectNew": 0,
+      "CharacterNew": 1,
+      "Cause": 1,
+      "Goal": 0
+    },
+    "num_changes": 3,
+    "mean_predictability": 2.92
+  },
+  {
+    "clause_id": "A3",
+    "story": "A",
+    "text": "and said to Raymond, \"Hello,\" in a pleasant tone.",
+    "pred": {
+      "Time": 0,
+      "SpaceNew": 0,
+      "ObjectNew": 0,
+      "CharacterNew": 1,
+      "Cause": 1,
+      "Goal": 1
+    },
+    "wave12_pred": {
+      "Time": 0,
+      "SpaceNew": 0,
+      "ObjectNew": 0,
+      "CharacterNew": 1,
+      "Cause": 1,
+      "Goal": 1
+    },
+    "overrides": [],
+    "gold": {
+      "Time": 0,
+      "SpaceNew": 0,
+      "ObjectNew": 0,
+      "CharacterNew": 0,
+      "Cause": 0,
+      "Goal": 0
+    },
+    "num_changes": 0,
+    "mean_predictability": 4.75
+  },
+  {
+    "clause_id": "A4",
+    "story": "A",
+    "text": "Raymond walked toward the corner of the school,",
+    "pred": {
+      "Time": 0,
+      "SpaceNew": 1,
+      "ObjectNew": 0,
+      "CharacterNew": 0,
+      "Cause": 0,
+      "Goal": 0
+    },
+    "wave12_pred": {
+      "Time": 0,
+      "SpaceNew": 1,
+      "ObjectNew": 0,
+      "CharacterNew": 0,
+      "Cause": 0,
+      "Goal": 0
+    },
+    "overrides": [],
+    "gold": {
+      "Time": 0,
+      "SpaceNew": 1,
+      "ObjectNew": 0,
+      "CharacterNew": 1,
+      "Cause": 1,
+      "Goal": 1
+    },
+    "num_changes": 3,
+    "mean_predictability": 4.0
+  },
+  {
+    "clause_id": "A5",
+    "story": "A",
+    "text": "carrying his jacket.",
+    "pred": {
+      "Time": 0,
+      "SpaceNew": 0,
+      "ObjectNew": 1,
+      "CharacterNew": 0,
+      "Cause": 0,
+      "Goal": 0
+    },
+    "wave12_pred": {
+      "Time": 0,
+      "SpaceNew": 0,
+      "ObjectNew": 1,
+      "CharacterNew": 0,
+      "Cause": 0,
+      "Goal": 0
+    },
+    "overrides": [],
+    "gold": {
+      "Time": 0,
+      "SpaceNew": 0,
+      "ObjectNew": 0,
+      "CharacterNew": 0,
+      "Cause": 0,
+      "Goal": 0
+    },
+    "num_changes": 0,
+    "mean_predictability": 3.870967742
+  }
+]
