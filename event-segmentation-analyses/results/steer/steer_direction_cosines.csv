@@ -1,0 +1,7 @@
+a,b,cosine
+Goal,Time,-0.0028
+Goal,shuffled,-0.0988
+Goal,random,-0.0213
+Time,shuffled,-0.0609
+Time,random,-0.0224
+shuffled,random,0.0149

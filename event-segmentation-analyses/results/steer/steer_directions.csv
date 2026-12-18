@@ -1,0 +1,5 @@
+direction,kind,held_out_auc
+Goal,probe,0.7688
+Time,probe,0.6815
+shuffled,control,0.5219
+random,control,

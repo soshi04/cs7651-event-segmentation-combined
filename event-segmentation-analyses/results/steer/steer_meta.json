@@ -1,0 +1,36 @@
+{
+  "model": "/storage/ice1/5/1/wsun377/l3asl/hf/hub/models--meta-llama--Llama-3.1-8B-Instruct/snapshots/0e9e39f249a16976918f6564b8830bc894c89659",
+  "layer": 12,
+  "positions": [
+    "last",
+    "all"
+  ],
+  "direction_method": "diffmeans",
+  "ref_norm": 7.268,
+  "n_clauses": 757,
+  "n_prompts_per_condition": 4542,
+  "n_conditions": 66,
+  "alphas": [
+    -0.4,
+    -0.2,
+    -0.1,
+    -0.05,
+    0.05,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "directions": [
+    "Goal",
+    "Time",
+    "shuffled",
+    "random"
+  ],
+  "held_out_auc": {
+    "Goal": 0.7688,
+    "Time": 0.6815,
+    "shuffled": 0.5219,
+    "random": null
+  },
+  "elapsed_s": 1706.2
+}

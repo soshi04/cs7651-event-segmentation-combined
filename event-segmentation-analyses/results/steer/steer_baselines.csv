@@ -1,0 +1,13 @@
+positions,label,baseline_p_yes,label_rate
+all,Cause,0.4428,0.2153
+all,CharacterNew,0.1204,0.2972
+all,Goal,0.0662,0.2232
+all,ObjectNew,0.1373,0.111
+all,SpaceNew,0.0963,0.1215
+all,Time,0.0757,0.177
+last,Cause,0.4428,0.2153
+last,CharacterNew,0.1204,0.2972
+last,Goal,0.0662,0.2232
+last,ObjectNew,0.1373,0.111
+last,SpaceNew,0.0963,0.1215
+last,Time,0.0757,0.177

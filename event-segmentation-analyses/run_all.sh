@@ -20,3 +20,7 @@ python3 predictability.py    "$DATA" "$OUT" semdist_w3
 python3 rescore.py           "$DATA" "$OUT"      # slowest, ~10 min
 python3 figures_segment.py   "$DATA" "$FIG" "$OUT"
 python3 figures_structural.py "$OUT" "$FIG"
+
+python src/segment_beliefs.py "$DATA" results/
+python src/boundary_surprisal.py "$DATA" results/
+python src/figures_beliefs.py results/ figures/
