@@ -1,0 +1,2 @@
+comparison,metric,delta,ci_low,ci_high,bootstrap,n_bootstrap,block_length_clauses,seed
+GPT-4o-mini Multi-Agent minus Simple,equal-weight mean-story macro F1,0.11005073110793162,0.08180755272396575,0.13769239199522362,paired circular block bootstrap within story,2000,10,42

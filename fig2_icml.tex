@@ -1,0 +1,241 @@
+\documentclass{article}
+\usepackage[paperwidth=8.255cm,paperheight=9.65cm,margin=0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,plotmarks}
+\pagestyle{empty}
+\definecolor{ink}{RGB}{30, 41, 59}
+\definecolor{lineGray}{RGB}{203, 213, 225}
+\definecolor{gridGray}{RGB}{235, 240, 245}
+\definecolor{rowTint}{RGB}{248, 250, 252}
+\definecolor{baseGray}{RGB}{100, 116, 139}
+\definecolor{zeroOrange}{RGB}{213, 94, 0}
+\definecolor{agentTeal}{RGB}{0, 158, 115}
+\definecolor{probeBlue}{RGB}{0, 114, 178}
+\definecolor{hybridPurple}{RGB}{136, 34, 85}
+\begin{document}
+\noindent\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (8.255,9.65);
+
+% Panel (a)
+\node[anchor=west,font=\fontsize{8.2}{9.2}\selectfont\bfseries,text=ink] at (0.14,9.38) {(a) Probes outperform agentic prediction};
+\node[fill=baseGray,minimum size=3.8pt,inner sep=0pt,rectangle] at (0.220,8.980) {};
+\node[anchor=west,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (0.340,8.980) {Baseline};
+\node[fill=zeroOrange,minimum size=3.8pt,inner sep=0pt,circle] at (1.880,8.980) {};
+\node[anchor=west,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (2.000,8.980) {Zero-shot};
+\node[fill=agentTeal,minimum size=3.8pt,inner sep=0pt,regular polygon,regular polygon sides=3] at (3.680,8.980) {};
+\node[anchor=west,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (3.800,8.980) {Agentic};
+\node[fill=probeBlue,minimum size=3.8pt,inner sep=0pt,diamond] at (5.280,8.980) {};
+\node[anchor=west,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (5.400,8.980) {Probe};
+\node[fill=hybridPurple,minimum size=4.4pt,inner sep=0pt,star,star points=5] at (6.680,8.980) {};
+\node[anchor=west,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (6.800,8.980) {Hybrid};
+\fill[rowTint] (3.000,7.858) rectangle (8.050,8.273);
+\fill[rowTint] (3.000,7.028) rectangle (8.050,7.442);
+\fill[rowTint] (3.000,6.198) rectangle (8.050,6.613);
+\fill[rowTint] (3.000,5.368) rectangle (8.050,5.783);
+\fill[rowTint] (3.000,4.538) rectangle (8.050,4.953);
+\draw[gridGray,line width=.4pt] (3.786,4.445) -- (3.786,8.700);
+\draw[ink,line width=.5pt] (3.786,4.445) -- (3.786,4.375);
+\node[anchor=north,font=\fontsize{6.4}{7}\selectfont,text=ink] at (3.786,4.355) {0.4};
+\draw[gridGray,line width=.4pt] (4.908,4.445) -- (4.908,8.700);
+\draw[ink,line width=.5pt] (4.908,4.445) -- (4.908,4.375);
+\node[anchor=north,font=\fontsize{6.4}{7}\selectfont,text=ink] at (4.908,4.355) {0.5};
+\draw[gridGray,line width=.4pt] (6.030,4.445) -- (6.030,8.700);
+\draw[ink,line width=.5pt] (6.030,4.445) -- (6.030,4.375);
+\node[anchor=north,font=\fontsize{6.4}{7}\selectfont,text=ink] at (6.030,4.355) {0.6};
+\draw[gridGray,line width=.4pt] (7.152,4.445) -- (7.152,8.700);
+\draw[ink,line width=.5pt] (7.152,4.445) -- (7.152,4.375);
+\node[anchor=north,font=\fontsize{6.4}{7}\selectfont,text=ink] at (7.152,4.355) {0.7};
+\draw[agentTeal!65!white,dashed,line width=.55pt] (6.417,4.445) -- (6.417,8.700);
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont,text=ink] at (2.860,8.480) {Structure only};
+\draw[lineGray,line width=.45pt] (3.000,8.480) -- (3.447,8.480);
+\fill[baseGray!40] (4.187,8.405) circle (0.028cm);
+\fill[baseGray!40] (3.113,8.455) circle (0.028cm);
+\fill[baseGray!40] (3.301,8.505) circle (0.028cm);
+\fill[baseGray!40] (3.186,8.555) circle (0.028cm);
+\node[draw=white,line width=.35pt,fill=baseGray,minimum size=4.6pt,inner sep=0pt,rectangle] at (3.447,8.480) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=baseGray] at (3.557,8.480) {0.370};
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont,text=ink] at (2.860,8.065) {Llama ZS (full)};
+\draw[lineGray,line width=.45pt] (3.000,8.065) -- (4.647,8.065);
+\fill[zeroOrange!40] (5.267,7.990) circle (0.028cm);
+\fill[zeroOrange!40] (4.190,8.040) circle (0.028cm);
+\fill[zeroOrange!40] (4.294,8.090) circle (0.028cm);
+\fill[zeroOrange!40] (4.837,8.140) circle (0.028cm);
+\node[draw=white,line width=.35pt,fill=zeroOrange,minimum size=4.6pt,inner sep=0pt,circle] at (4.647,8.065) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=zeroOrange] at (4.757,8.065) {0.477};
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont,text=ink] at (2.860,7.650) {GPT Simple};
+\draw[lineGray,line width=.45pt] (3.000,7.650) -- (5.182,7.650);
+\fill[zeroOrange!40] (5.545,7.575) circle (0.028cm);
+\fill[zeroOrange!40] (4.934,7.625) circle (0.028cm);
+\fill[zeroOrange!40] (5.462,7.675) circle (0.028cm);
+\fill[zeroOrange!40] (4.785,7.725) circle (0.028cm);
+\node[draw=white,line width=.35pt,fill=zeroOrange,minimum size=4.6pt,inner sep=0pt,circle] at (5.182,7.650) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=zeroOrange] at (5.292,7.650) {0.524};
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont,text=ink] at (2.860,7.235) {Llama ZS ($w{=}3$)};
+\draw[lineGray,line width=.45pt] (3.000,7.235) -- (5.224,7.235);
+\fill[zeroOrange!40] (5.825,7.160) circle (0.028cm);
+\fill[zeroOrange!40] (4.710,7.210) circle (0.028cm);
+\fill[zeroOrange!40] (5.126,7.260) circle (0.028cm);
+\fill[zeroOrange!40] (5.237,7.310) circle (0.028cm);
+\node[draw=white,line width=.35pt,fill=zeroOrange,minimum size=4.6pt,inner sep=0pt,circle] at (5.224,7.235) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=zeroOrange] at (5.334,7.235) {0.528};
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont,text=ink] at (2.860,6.820) {MiniLM + structure};
+\draw[lineGray,line width=.45pt] (3.000,6.820) -- (5.542,6.820);
+\fill[baseGray!40] (5.741,6.745) circle (0.028cm);
+\fill[baseGray!40] (4.928,6.795) circle (0.028cm);
+\fill[baseGray!40] (5.599,6.845) circle (0.028cm);
+\fill[baseGray!40] (5.900,6.895) circle (0.028cm);
+\node[draw=white,line width=.35pt,fill=baseGray,minimum size=4.6pt,inner sep=0pt,rectangle] at (5.542,6.820) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=baseGray] at (5.652,6.820) {0.556};
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont,text=ink] at (2.860,6.405) {DistilRoBERTa};
+\draw[lineGray,line width=.45pt] (3.000,6.405) -- (6.024,6.405);
+\fill[baseGray!40] (6.170,6.330) circle (0.028cm);
+\fill[baseGray!40] (5.649,6.380) circle (0.028cm);
+\fill[baseGray!40] (6.004,6.430) circle (0.028cm);
+\fill[baseGray!40] (6.271,6.480) circle (0.028cm);
+\node[draw=white,line width=.35pt,fill=baseGray,minimum size=4.6pt,inner sep=0pt,rectangle] at (6.024,6.405) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=baseGray] at (6.134,6.405) {0.599};
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont\bfseries,text=ink] at (2.860,5.990) {GPT state-tracking};
+\draw[lineGray,line width=.45pt] (3.000,5.990) -- (6.417,5.990);
+\fill[agentTeal!40] (6.613,5.915) circle (0.028cm);
+\fill[agentTeal!40] (6.274,5.965) circle (0.028cm);
+\fill[agentTeal!40] (6.504,6.015) circle (0.028cm);
+\fill[agentTeal!40] (6.275,6.065) circle (0.028cm);
+\node[draw=white,line width=.35pt,fill=agentTeal,minimum size=4.6pt,inner sep=0pt,regular polygon,regular polygon sides=3] at (6.417,5.990) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=agentTeal] at (6.527,5.990) {0.634};
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont,text=ink] at (2.860,5.575) {Hybrid probe + ZS};
+\draw[lineGray,line width=.45pt] (3.000,5.575) -- (7.022,5.575);
+\fill[hybridPurple!40] (7.346,5.500) circle (0.028cm);
+\fill[hybridPurple!40] (6.409,5.550) circle (0.028cm);
+\fill[hybridPurple!40] (7.011,5.600) circle (0.028cm);
+\fill[hybridPurple!40] (7.321,5.650) circle (0.028cm);
+\node[draw=white,line width=.35pt,fill=hybridPurple,minimum size=5.2pt,inner sep=0pt,star,star points=5] at (7.022,5.575) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=hybridPurple] at (7.132,5.575) {0.688};
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont\bfseries,text=ink] at (2.860,5.160) {Pythia-410M probe};
+\draw[lineGray,line width=.45pt] (3.000,5.160) -- (7.032,5.160);
+\fill[probeBlue!40] (7.369,5.085) circle (0.028cm);
+\fill[probeBlue!40] (6.379,5.135) circle (0.028cm);
+\fill[probeBlue!40] (7.069,5.185) circle (0.028cm);
+\fill[probeBlue!40] (7.312,5.235) circle (0.028cm);
+\node[draw=white,line width=.35pt,fill=probeBlue,minimum size=4.6pt,inner sep=0pt,diamond] at (7.032,5.160) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=probeBlue] at (7.142,5.160) {0.689};
+\node[anchor=east,font=\fontsize{6.6}{7.2}\selectfont\bfseries,text=ink] at (2.860,4.745) {Llama-3.1-8B probe};
+\draw[lineGray,line width=.45pt] (3.000,4.745) -- (7.180,4.745);
+\node[draw=white,line width=.35pt,fill=probeBlue,minimum size=4.6pt,inner sep=0pt,diamond] at (7.180,4.745) {};
+\node[anchor=west,font=\fontsize{6.4}{7}\selectfont\bfseries,text=probeBlue] at (7.290,4.745) {0.702};
+\draw[ink,line width=.6pt] (3.000,4.445) -- (8.050,4.445);
+\draw[ink,line width=.6pt] (3.000,4.445) -- (3.000,8.700);
+\node[anchor=north,font=\fontsize{6.8}{7.4}\selectfont\bfseries,text=ink] at (5.525,4.085) {Mean story-macro F1};
+
+% Subtle horizontal divider between panels
+\draw[lineGray,line width=.45pt] (0.14,3.62) -- (8.115,3.62);
+
+% Panel (b)
+\node[anchor=west,font=\fontsize{8.2}{9.2}\selectfont\bfseries,text=ink] at (0.14,3.30) {(b) Where each approach succeeds and fails};
+\node[anchor=south,font=\fontsize{6.3}{6.8}\selectfont\bfseries,text=ink] at (3.103,2.690) {Time};
+\node[anchor=south,font=\fontsize{6.3}{6.8}\selectfont\bfseries,text=ink] at (3.987,2.690) {Space};
+\node[anchor=south,font=\fontsize{6.3}{6.8}\selectfont\bfseries,text=ink] at (4.872,2.690) {Object};
+\node[anchor=south,font=\fontsize{6.3}{6.8}\selectfont\bfseries,text=ink] at (5.758,2.690) {Char.};
+\node[anchor=south,font=\fontsize{6.3}{6.8}\selectfont\bfseries,text=ink] at (6.723,2.690) {Cause};
+\node[anchor=south,font=\fontsize{6.3}{6.8}\selectfont\bfseries,text=ink] at (7.607,2.690) {Goal};
+\node[anchor=east,font=\fontsize{6.5}{7}\selectfont,text=ink] at (2.540,2.380) {GPT Simple};
+\definecolor{hm0_0}{RGB}{35,138,141}
+\filldraw[fill=hm0_0,draw=white,line width=.65pt] (2.660,2.140) rectangle (3.545,2.620);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (3.103,2.380) {0.57};
+\definecolor{hm0_1}{RGB}{36,166,132}
+\filldraw[fill=hm0_1,draw=white,line width=.65pt] (3.545,2.140) rectangle (4.430,2.620);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (3.987,2.380) {0.64};
+\definecolor{hm0_2}{RGB}{41,171,129}
+\filldraw[fill=hm0_2,draw=white,line width=.65pt] (4.430,2.140) rectangle (5.315,2.620);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (4.872,2.380) {0.65};
+\definecolor{hm0_3}{RGB}{40,125,142}
+\filldraw[fill=hm0_3,draw=white,line width=.65pt] (5.315,2.140) rectangle (6.200,2.620);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (5.758,2.380) {0.53};
+\definecolor{hm0_4}{RGB}{72,25,107}
+\filldraw[fill=hm0_4,draw=white,line width=.65pt] (6.280,2.140) rectangle (7.165,2.620);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (6.723,2.380) {0.32};
+\definecolor{hm0_5}{RGB}{57,87,140}
+\filldraw[fill=hm0_5,draw=white,line width=.65pt] (7.165,2.140) rectangle (8.050,2.620);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (7.607,2.380) {0.44};
+\node[anchor=east,font=\fontsize{6.5}{7}\selectfont,text=ink] at (2.540,1.900) {GPT state-tracking};
+\definecolor{hm1_0}{RGB}{94,200,98}
+\filldraw[fill=hm1_0,draw=white,line width=.65pt] (2.660,1.660) rectangle (3.545,2.140);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (3.103,1.900) {0.72};
+\definecolor{hm1_1}{RGB}{109,206,89}
+\filldraw[fill=hm1_1,draw=white,line width=.65pt] (3.545,1.660) rectangle (4.430,2.140);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (3.987,1.900) {0.73};
+\definecolor{hm1_2}{RGB}{101,203,94}
+\filldraw[fill=hm1_2,draw=white,line width=.65pt] (4.430,1.660) rectangle (5.315,2.140);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (4.872,1.900) {0.72};
+\definecolor{hm1_3}{RGB}{86,197,102}
+\filldraw[fill=hm1_3,draw=white,line width=.65pt] (5.315,1.660) rectangle (6.200,2.140);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (5.758,1.900) {0.71};
+\definecolor{hm1_4}{RGB}{58,83,139}
+\filldraw[fill=hm1_4,draw=white,line width=.65pt] (6.280,1.660) rectangle (7.165,2.140);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (6.723,1.900) {0.43};
+\definecolor{hm1_5}{RGB}{47,108,142}
+\filldraw[fill=hm1_5,draw=white,line width=.65pt] (7.165,1.660) rectangle (8.050,2.140);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (7.607,1.900) {0.49};
+\node[anchor=east,font=\fontsize{6.5}{7}\selectfont,text=ink] at (2.540,1.420) {MiniLM + structure};
+\definecolor{hm2_0}{RGB}{33,145,140}
+\filldraw[fill=hm2_0,draw=white,line width=.65pt] (2.660,1.180) rectangle (3.545,1.660);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (3.103,1.420) {0.58};
+\definecolor{hm2_1}{RGB}{37,133,142}
+\filldraw[fill=hm2_1,draw=white,line width=.65pt] (3.545,1.180) rectangle (4.430,1.660);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (3.987,1.420) {0.55};
+\definecolor{hm2_2}{RGB}{39,128,142}
+\filldraw[fill=hm2_2,draw=white,line width=.65pt] (4.430,1.180) rectangle (5.315,1.660);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (4.872,1.420) {0.54};
+\definecolor{hm2_3}{RGB}{81,196,105}
+\filldraw[fill=hm2_3,draw=white,line width=.65pt] (5.315,1.180) rectangle (6.200,1.660);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (5.758,1.420) {0.70};
+\definecolor{hm2_4}{RGB}{57,87,140}
+\filldraw[fill=hm2_4,draw=white,line width=.65pt] (6.280,1.180) rectangle (7.165,1.660);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (6.723,1.420) {0.44};
+\definecolor{hm2_5}{RGB}{43,116,142}
+\filldraw[fill=hm2_5,draw=white,line width=.65pt] (7.165,1.180) rectangle (8.050,1.660);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (7.607,1.420) {0.51};
+\node[anchor=east,font=\fontsize{6.5}{7}\selectfont\bfseries,text=ink] at (2.540,0.940) {Pythia-410M probe};
+\definecolor{hm3_0}{RGB}{86,197,102}
+\filldraw[fill=hm3_0,draw=white,line width=.65pt] (2.660,0.700) rectangle (3.545,1.180);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (3.103,0.940) {0.71};
+\definecolor{hm3_1}{RGB}{213,226,27}
+\filldraw[fill=hm3_1,draw=white,line width=.65pt] (3.545,0.700) rectangle (4.430,1.180);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (3.987,0.940) {0.81};
+\definecolor{hm3_2}{RGB}{109,206,90}
+\filldraw[fill=hm3_2,draw=white,line width=.65pt] (4.430,0.700) rectangle (5.315,1.180);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (4.872,0.940) {0.73};
+\definecolor{hm3_3}{RGB}{197,223,36}
+\filldraw[fill=hm3_3,draw=white,line width=.65pt] (5.315,0.700) rectangle (6.200,1.180);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (5.758,0.940) {0.80};
+\definecolor{hm3_4}{RGB}{43,116,142}
+\filldraw[fill=hm3_4,draw=white,line width=.65pt] (6.280,0.700) rectangle (7.165,1.180);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (6.723,0.940) {0.51};
+\definecolor{hm3_5}{RGB}{34,142,140}
+\filldraw[fill=hm3_5,draw=white,line width=.65pt] (7.165,0.700) rectangle (8.050,1.180);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (7.607,0.940) {0.58};
+\node[anchor=east,font=\fontsize{6.5}{7}\selectfont\bfseries,text=ink] at (2.540,0.460) {Llama-3.1-8B probe};
+\definecolor{hm4_0}{RGB}{31,161,135}
+\filldraw[fill=hm4_0,draw=white,line width=.65pt] (2.660,0.220) rectangle (3.545,0.700);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (3.103,0.460) {0.62};
+\definecolor{hm4_1}{RGB}{225,227,28}
+\filldraw[fill=hm4_1,draw=white,line width=.65pt] (3.545,0.220) rectangle (4.430,0.700);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (3.987,0.460) {0.82};
+\definecolor{hm4_2}{RGB}{198,224,35}
+\filldraw[fill=hm4_2,draw=white,line width=.65pt] (4.430,0.220) rectangle (5.315,0.700);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (4.872,0.460) {0.80};
+\definecolor{hm4_3}{RGB}{237,229,32}
+\filldraw[fill=hm4_3,draw=white,line width=.65pt] (5.315,0.220) rectangle (6.200,0.700);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=ink] at (5.758,0.460) {0.83};
+\definecolor{hm4_4}{RGB}{34,141,141}
+\filldraw[fill=hm4_4,draw=white,line width=.65pt] (6.280,0.220) rectangle (7.165,0.700);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (6.723,0.460) {0.57};
+\definecolor{hm4_5}{RGB}{35,138,141}
+\filldraw[fill=hm4_5,draw=white,line width=.65pt] (7.165,0.220) rectangle (8.050,0.700);
+\node[font=\fontsize{6.3}{6.6}\selectfont\bfseries,text=white] at (7.607,0.460) {0.57};
+\draw[ink,line width=.5pt] (2.660,0.220) rectangle (6.200,2.620);
+\draw[ink,line width=.5pt] (6.280,0.220) rectangle (8.050,2.620);
+\end{tikzpicture}
+\end{document}

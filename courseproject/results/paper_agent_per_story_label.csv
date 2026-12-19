@@ -1,0 +1,73 @@
+system,story,label,n_clauses,tp,fp,fn,f1
+GPT-4o-mini Simple,A,Time,178,24,26,4,0.6153846153846154
+GPT-4o-mini Simple,A,SpaceNew,178,41,21,11,0.7192982456140351
+GPT-4o-mini Simple,A,ObjectNew,178,24,10,0,0.8275862068965517
+GPT-4o-mini Simple,A,CharacterNew,178,22,13,41,0.4489795918367347
+GPT-4o-mini Simple,A,Cause,178,14,22,35,0.32941176470588235
+GPT-4o-mini Simple,A,Goal,178,19,43,14,0.4
+GPT-4o-mini Simple,B,Time,192,13,19,16,0.4262295081967213
+GPT-4o-mini Simple,B,SpaceNew,192,16,16,0,0.6666666666666666
+GPT-4o-mini Simple,B,ObjectNew,192,27,22,1,0.7012987012987013
+GPT-4o-mini Simple,B,CharacterNew,192,17,6,31,0.4788732394366197
+GPT-4o-mini Simple,B,Cause,192,9,8,37,0.2857142857142857
+GPT-4o-mini Simple,B,Goal,192,23,36,19,0.45544554455445546
+GPT-4o-mini Simple,C,Time,172,24,23,8,0.6075949367088608
+GPT-4o-mini Simple,C,SpaceNew,172,20,13,0,0.7547169811320755
+GPT-4o-mini Simple,C,ObjectNew,172,15,25,2,0.5263157894736842
+GPT-4o-mini Simple,C,CharacterNew,172,24,9,22,0.6075949367088608
+GPT-4o-mini Simple,C,Cause,172,11,14,19,0.4
+GPT-4o-mini Simple,C,Goal,172,20,44,16,0.4
+GPT-4o-mini Simple,D,Time,215,28,18,17,0.6153846153846154
+GPT-4o-mini Simple,D,SpaceNew,215,4,12,0,0.4
+GPT-4o-mini Simple,D,ObjectNew,215,15,26,0,0.5357142857142857
+GPT-4o-mini Simple,D,CharacterNew,215,32,7,36,0.5981308411214953
+GPT-4o-mini Simple,D,Cause,215,10,27,28,0.26666666666666666
+GPT-4o-mini Simple,D,Goal,215,35,42,23,0.5185185185185185
+GPT-4o-mini Multi-Agent,A,Time,178,26,18,2,0.7222222222222222
+GPT-4o-mini Multi-Agent,A,SpaceNew,178,49,18,3,0.8235294117647058
+GPT-4o-mini Multi-Agent,A,ObjectNew,178,19,9,5,0.7307692307692307
+GPT-4o-mini Multi-Agent,A,CharacterNew,178,57,37,6,0.7261146496815286
+GPT-4o-mini Multi-Agent,A,Cause,178,47,83,2,0.5251396648044693
+GPT-4o-mini Multi-Agent,A,Goal,178,29,89,4,0.3841059602649007
+GPT-4o-mini Multi-Agent,B,Time,192,21,15,8,0.6461538461538462
+GPT-4o-mini Multi-Agent,B,SpaceNew,192,16,13,0,0.7111111111111111
+GPT-4o-mini Multi-Agent,B,ObjectNew,192,25,12,3,0.7692307692307693
+GPT-4o-mini Multi-Agent,B,CharacterNew,192,45,42,3,0.6666666666666666
+GPT-4o-mini Multi-Agent,B,Cause,192,36,70,10,0.47368421052631576
+GPT-4o-mini Multi-Agent,B,Goal,192,32,64,10,0.463768115942029
+GPT-4o-mini Multi-Agent,C,Time,172,27,14,5,0.7397260273972602
+GPT-4o-mini Multi-Agent,C,SpaceNew,172,20,9,0,0.8163265306122449
+GPT-4o-mini Multi-Agent,C,ObjectNew,172,14,14,3,0.6222222222222222
+GPT-4o-mini Multi-Agent,C,CharacterNew,172,41,24,5,0.7387387387387387
+GPT-4o-mini Multi-Agent,C,Cause,172,25,75,5,0.38461538461538464
+GPT-4o-mini Multi-Agent,C,Goal,172,32,48,4,0.5517241379310345
+GPT-4o-mini Multi-Agent,D,Time,215,36,14,9,0.7578947368421053
+GPT-4o-mini Multi-Agent,D,SpaceNew,215,4,6,0,0.5714285714285714
+GPT-4o-mini Multi-Agent,D,ObjectNew,215,15,9,0,0.7692307692307693
+GPT-4o-mini Multi-Agent,D,CharacterNew,215,66,53,2,0.7058823529411765
+GPT-4o-mini Multi-Agent,D,Cause,215,30,101,8,0.35502958579881655
+GPT-4o-mini Multi-Agent,D,Goal,215,52,72,6,0.5714285714285714
+"GPT-4o-mini Multi-Agent, pre-coordinator",A,Time,178,26,18,2,0.7222222222222222
+"GPT-4o-mini Multi-Agent, pre-coordinator",A,SpaceNew,178,49,18,3,0.8235294117647058
+"GPT-4o-mini Multi-Agent, pre-coordinator",A,ObjectNew,178,19,9,5,0.7307692307692307
+"GPT-4o-mini Multi-Agent, pre-coordinator",A,CharacterNew,178,57,37,6,0.7261146496815286
+"GPT-4o-mini Multi-Agent, pre-coordinator",A,Cause,178,48,87,1,0.5217391304347826
+"GPT-4o-mini Multi-Agent, pre-coordinator",A,Goal,178,29,89,4,0.3841059602649007
+"GPT-4o-mini Multi-Agent, pre-coordinator",B,Time,192,21,15,8,0.6461538461538462
+"GPT-4o-mini Multi-Agent, pre-coordinator",B,SpaceNew,192,16,13,0,0.7111111111111111
+"GPT-4o-mini Multi-Agent, pre-coordinator",B,ObjectNew,192,25,12,3,0.7692307692307693
+"GPT-4o-mini Multi-Agent, pre-coordinator",B,CharacterNew,192,45,42,3,0.6666666666666666
+"GPT-4o-mini Multi-Agent, pre-coordinator",B,Cause,192,38,75,8,0.4779874213836478
+"GPT-4o-mini Multi-Agent, pre-coordinator",B,Goal,192,32,68,10,0.4507042253521127
+"GPT-4o-mini Multi-Agent, pre-coordinator",C,Time,172,27,14,5,0.7397260273972602
+"GPT-4o-mini Multi-Agent, pre-coordinator",C,SpaceNew,172,20,9,0,0.8163265306122449
+"GPT-4o-mini Multi-Agent, pre-coordinator",C,ObjectNew,172,14,14,3,0.6222222222222222
+"GPT-4o-mini Multi-Agent, pre-coordinator",C,CharacterNew,172,41,24,5,0.7387387387387387
+"GPT-4o-mini Multi-Agent, pre-coordinator",C,Cause,172,25,81,5,0.36764705882352944
+"GPT-4o-mini Multi-Agent, pre-coordinator",C,Goal,172,32,50,4,0.5423728813559322
+"GPT-4o-mini Multi-Agent, pre-coordinator",D,Time,215,36,14,9,0.7578947368421053
+"GPT-4o-mini Multi-Agent, pre-coordinator",D,SpaceNew,215,4,6,0,0.5714285714285714
+"GPT-4o-mini Multi-Agent, pre-coordinator",D,ObjectNew,215,15,9,0,0.7692307692307693
+"GPT-4o-mini Multi-Agent, pre-coordinator",D,CharacterNew,215,66,53,2,0.7058823529411765
+"GPT-4o-mini Multi-Agent, pre-coordinator",D,Cause,215,32,105,6,0.3657142857142857
+"GPT-4o-mini Multi-Agent, pre-coordinator",D,Goal,215,53,76,5,0.5668449197860963

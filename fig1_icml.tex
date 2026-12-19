@@ -1,0 +1,566 @@
+\documentclass[border=7pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, shapes.geometric}
+
+\definecolor{slate}{RGB}{30, 41, 59}
+\definecolor{muted}{RGB}{100, 116, 139}
+\definecolor{lineGray}{RGB}{203, 213, 225}
+\definecolor{gridGray}{RGB}{238, 242, 246}
+\definecolor{cellGray}{RGB}{241, 245, 249}
+\definecolor{zeroOrange}{RGB}{213, 94, 0}
+\definecolor{zeroLight}{RGB}{253, 242, 235}
+\definecolor{probeBlue}{RGB}{0, 114, 178}
+\definecolor{probeLight}{RGB}{235, 245, 251}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm, y=1cm, >=Stealth]
+
+% Subtle panel dividers
+\draw[lineGray, line width=0.55pt] (4.82, 0.35) -- (4.82, 5.95);
+\draw[lineGray, line width=0.55pt] (15.72, 0.35) -- (15.72, 5.95);
+
+% =========================================================================
+% PANEL (a): Multidimensional event structure
+% =========================================================================
+\node[anchor=west, font=\fontsize{8.1}{9.5}\selectfont\bfseries, text=slate] at (0.00, 5.82) {(a) Multidimensional event structure};
+\node[anchor=west, font=\fontsize{6.8}{8}\selectfont, text=muted] at (0.00, 5.42) {Clause-level shifts (Zacks et al., 2009)};
+
+% Clause pills
+\node[draw=lineGray, fill=cellGray, rounded corners=2pt, minimum width=1.38cm, minimum height=0.40cm,
+      font=\fontsize{6.8}{7.5}\selectfont, text=slate, anchor=west] at (0.00, 4.175) {Clause $t{-}1$};
+\node[draw=zeroOrange!80!white, fill=zeroLight, rounded corners=2pt, minimum width=1.38cm, minimum height=0.40cm,
+      font=\fontsize{6.8}{7.5}\selectfont\bfseries, text=slate, anchor=west] at (0.00, 3.135) {Clause $t$};
+\node[draw=lineGray, fill=cellGray, rounded corners=2pt, minimum width=1.38cm, minimum height=0.40cm,
+      font=\fontsize{6.8}{7.5}\selectfont, text=slate, anchor=west] at (0.00, 2.495) {Clause $t{+}1$};
+
+% Event boundary dashed line
+\draw[zeroOrange, dashed, line width=0.75pt] (0.00, 3.65) -- (4.10, 3.65);
+\node[fill=white, inner sep=2pt, font=\fontsize{6.4}{7}\selectfont\itshape\bfseries, text=zeroOrange] at (2.05, 3.65) {Event boundary};
+
+\node[anchor=south west, rotate=42, inner sep=1pt, font=\fontsize{6.6}{7}\selectfont, text=slate] at (1.765, 4.46) {Time};
+\node[anchor=south west, rotate=42, inner sep=1pt, font=\fontsize{6.6}{7}\selectfont, text=slate] at (2.175, 4.46) {Space};
+\node[anchor=south west, rotate=42, inner sep=1pt, font=\fontsize{6.6}{7}\selectfont, text=slate] at (2.585, 4.46) {Object};
+\node[anchor=south west, rotate=42, inner sep=1pt, font=\fontsize{6.6}{7}\selectfont, text=slate] at (2.995, 4.46) {Character};
+\node[anchor=south west, rotate=42, inner sep=1pt, font=\fontsize{6.6}{7}\selectfont, text=slate] at (3.405, 4.46) {Cause};
+\node[anchor=south west, rotate=42, inner sep=1pt, font=\fontsize{6.6}{7}\selectfont, text=slate] at (3.815, 4.46) {Goal};
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (1.650,4.020) rectangle (1.960,4.330);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (2.060,4.020) rectangle (2.370,4.330);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (2.470,4.020) rectangle (2.780,4.330);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (2.880,4.020) rectangle (3.190,4.330);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (3.290,4.020) rectangle (3.600,4.330);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (3.700,4.020) rectangle (4.010,4.330);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (1.650,2.980) rectangle (1.960,3.290);
+\draw[fill=zeroOrange, draw=zeroOrange, line width=0.6pt, rounded corners=1.2pt] (2.060,2.980) rectangle (2.370,3.290);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (2.470,2.980) rectangle (2.780,3.290);
+\draw[fill=zeroOrange, draw=zeroOrange, line width=0.6pt, rounded corners=1.2pt] (2.880,2.980) rectangle (3.190,3.290);
+\draw[fill=zeroOrange, draw=zeroOrange, line width=0.6pt, rounded corners=1.2pt] (3.290,2.980) rectangle (3.600,3.290);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (3.700,2.980) rectangle (4.010,3.290);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (1.650,2.340) rectangle (1.960,2.650);
+\draw[fill=zeroLight, draw=zeroOrange!65!white, line width=0.5pt, rounded corners=1.2pt] (2.060,2.340) rectangle (2.370,2.650);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (2.470,2.340) rectangle (2.780,2.650);
+\draw[fill=zeroLight, draw=zeroOrange!65!white, line width=0.5pt, rounded corners=1.2pt] (2.880,2.340) rectangle (3.190,2.650);
+\draw[fill=zeroLight, draw=zeroOrange!65!white, line width=0.5pt, rounded corners=1.2pt] (3.290,2.340) rectangle (3.600,2.650);
+\draw[fill=cellGray, draw=lineGray, line width=0.5pt, rounded corners=1.2pt] (3.700,2.340) rectangle (4.010,2.650);
+\draw[fill=white, draw=lineGray, line width=0.6pt, rounded corners=1.2pt] (1.650,1.100) rectangle (1.960,1.410);
+\node[font=\fontsize{7}{7}\selectfont\bfseries, text=muted] at (1.805,1.255) {0};
+\node[anchor=north, font=\fontsize{5.8}{6.5}\selectfont, text=muted] at (1.805,1.050) {T};
+\draw[fill=zeroLight, draw=zeroOrange, line width=0.6pt, rounded corners=1.2pt] (2.060,1.100) rectangle (2.370,1.410);
+\node[font=\fontsize{7}{7}\selectfont\bfseries, text=zeroOrange] at (2.215,1.255) {1};
+\node[anchor=north, font=\fontsize{5.8}{6.5}\selectfont, text=muted] at (2.215,1.050) {S};
+\draw[fill=white, draw=lineGray, line width=0.6pt, rounded corners=1.2pt] (2.470,1.100) rectangle (2.780,1.410);
+\node[font=\fontsize{7}{7}\selectfont\bfseries, text=muted] at (2.625,1.255) {0};
+\node[anchor=north, font=\fontsize{5.8}{6.5}\selectfont, text=muted] at (2.625,1.050) {O};
+\draw[fill=zeroLight, draw=zeroOrange, line width=0.6pt, rounded corners=1.2pt] (2.880,1.100) rectangle (3.190,1.410);
+\node[font=\fontsize{7}{7}\selectfont\bfseries, text=zeroOrange] at (3.035,1.255) {1};
+\node[anchor=north, font=\fontsize{5.8}{6.5}\selectfont, text=muted] at (3.035,1.050) {Ch};
+\draw[fill=zeroLight, draw=zeroOrange, line width=0.6pt, rounded corners=1.2pt] (3.290,1.100) rectangle (3.600,1.410);
+\node[font=\fontsize{7}{7}\selectfont\bfseries, text=zeroOrange] at (3.445,1.255) {1};
+\node[anchor=north, font=\fontsize{5.8}{6.5}\selectfont, text=muted] at (3.445,1.050) {Ca};
+\draw[fill=white, draw=lineGray, line width=0.6pt, rounded corners=1.2pt] (3.700,1.100) rectangle (4.010,1.410);
+\node[font=\fontsize{7}{7}\selectfont\bfseries, text=muted] at (3.855,1.255) {0};
+\node[anchor=north, font=\fontsize{5.8}{6.5}\selectfont, text=muted] at (3.855,1.050) {G};
+
+% Arrow to binary target
+\draw[->, slate, line width=0.75pt] (2.83, 2.20) -- (2.83, 1.54);
+\node[anchor=center, font=\fontsize{6.8}{8}\selectfont\bfseries, text=slate] at (2.83, 0.50) {Common 6-label target};
+
+% Tiny legend for changed square
+\draw[fill=zeroOrange, draw=zeroOrange, rounded corners=1pt] (0.02, 1.16) rectangle (0.22, 1.36);
+\node[anchor=west, font=\fontsize{6.1}{7}\selectfont, text=muted] at (0.27, 1.26) {Shifted};
+\draw[fill=cellGray, draw=lineGray, rounded corners=1pt] (0.02, 0.85) rectangle (0.22, 1.05);
+\node[anchor=west, font=\fontsize{6.1}{7}\selectfont, text=muted] at (0.27, 0.95) {Unchanged};
+
+% =========================================================================
+% PANEL (b): Explicit reporting versus representational readout
+% =========================================================================
+\node[anchor=west, font=\fontsize{8.1}{9.5}\selectfont\bfseries, text=slate] at (5.10, 5.82) {(b) Explicit reporting versus representational readout};
+\node[anchor=west, font=\fontsize{7.2}{8.5}\selectfont\bfseries, text=probeBlue] at (5.10, 5.42) {Supervised readouts outperform explicit zero-shot judgments};
+
+% Left schematic: two routes from Narrative
+\node[draw=slate!40!white, fill=cellGray, rounded corners=2pt, minimum width=1.10cm, minimum height=0.52cm,
+      font=\fontsize{6.8}{7.5}\selectfont\bfseries, text=slate] (narr) at (5.65, 2.95) {Narrative};
+
+% Upper route: Zero-shot explicit reporting
+\node[anchor=west, font=\fontsize{7.0}{8}\selectfont\bfseries, text=zeroOrange] at (6.48, 4.58) {Zero-shot explicit reporting};
+\node[draw=zeroOrange, fill=zeroLight, line width=0.75pt, rounded corners=2.5pt, align=center,
+      minimum width=2.40cm, minimum height=0.78cm, font=\fontsize{6.5}{7.8}\selectfont, text=slate] (llm) at (7.72, 3.88) {Prompted LLM\\[-0.5pt]\fontsize{5.9}{6.8}\selectfont\color{muted}(Simple / Specialist agents)};
+\node[anchor=west, font=\fontsize{6.4}{7.4}\selectfont, text=slate] (out1) at (9.22, 3.88) {6 labels};
+\draw[->, zeroOrange, line width=0.8pt] (narr.north) |- (llm.west);
+\draw[->, zeroOrange, line width=0.8pt] (llm.east) -- (out1.west);
+
+% Lower route: Supervised linear readout
+\node[anchor=west, font=\fontsize{7.0}{8}\selectfont\bfseries, text=probeBlue] at (6.48, 2.50) {Supervised linear readout};
+\node[draw=probeBlue, fill=probeLight, line width=0.75pt, rounded corners=2.5pt, align=center,
+      minimum width=1.08cm, minimum height=0.76cm, font=\fontsize{6.3}{7.3}\selectfont, text=slate] (flm) at (7.05, 1.80) {Frozen LM\\[-0.5pt]\fontsize{5.7}{6.7}\selectfont\color{muted}states};
+\node[draw=probeBlue, fill=probeLight, line width=0.75pt, rounded corners=2.5pt, align=center,
+      minimum width=1.00cm, minimum height=0.76cm, font=\fontsize{6.3}{7.3}\selectfont, text=slate] (prb) at (8.42, 1.80) {Linear\\[-0.5pt]probe};
+\node[anchor=west, font=\fontsize{6.4}{7.4}\selectfont, text=slate] (out2) at (9.22, 1.80) {6 labels};
+\draw[->, probeBlue, line width=0.8pt] (narr.south) |- (flm.west);
+\draw[->, probeBlue, line width=0.8pt] (flm.east) -- (prb.west);
+\draw[->, probeBlue, line width=0.8pt] (prb.east) -- (out2.west);
+
+% Right half of Panel (b): Shared horizontal F1 dot plot (x in [11.90, 15.20])
+% Legend
+\fill[zeroOrange] (11.95, 4.86) circle (2.5pt);
+\node[anchor=west, font=\fontsize{6.5}{7}\selectfont, text=slate] at (12.08, 4.86) {Zero-shot};
+\node[diamond, fill=probeBlue, inner sep=2.0pt] at (13.55, 4.86) {};
+\node[anchor=west, font=\fontsize{6.5}{7}\selectfont, text=slate] at (13.68, 4.86) {Supervised probe};
+
+% Gridlines and x-axis
+\draw[gridGray, line width=0.45pt] (11.900, 1.05) -- (11.900, 4.55);
+\draw[slate, line width=0.5pt] (11.900, 1.05) -- (11.900, 0.96);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (11.900, 0.92) {0.50};
+\draw[gridGray, line width=0.45pt] (12.588, 1.05) -- (12.588, 4.55);
+\draw[slate, line width=0.5pt] (12.588, 1.05) -- (12.588, 0.96);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (12.588, 0.92) {0.55};
+\draw[gridGray, line width=0.45pt] (13.275, 1.05) -- (13.275, 4.55);
+\draw[slate, line width=0.5pt] (13.275, 1.05) -- (13.275, 0.96);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (13.275, 0.92) {0.60};
+\draw[gridGray, line width=0.45pt] (13.963, 1.05) -- (13.963, 4.55);
+\draw[slate, line width=0.5pt] (13.963, 1.05) -- (13.963, 0.96);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (13.963, 0.92) {0.65};
+\draw[gridGray, line width=0.45pt] (14.650, 1.05) -- (14.650, 4.55);
+\draw[slate, line width=0.5pt] (14.650, 1.05) -- (14.650, 0.96);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (14.650, 0.92) {0.70};
+\draw[slate, line width=0.65pt] (11.900, 1.05) -- (15.200, 1.05);
+\draw[slate, line width=0.65pt] (11.900, 1.05) -- (11.900, 4.55);
+\node[anchor=center, font=\fontsize{7.0}{8}\selectfont\bfseries, text=slate] at (13.550, 0.45) {Mean-story Macro F1};
+
+% Vertical reference line at best zero-shot agent
+\draw[muted, dashed, line width=0.65pt] (13.749, 1.05) -- (13.749, 4.52);
+
+% Horizontal subtle row guides
+\draw[gridGray, line width=0.35pt] (11.900, 4.18) -- (15.200, 4.18);
+\draw[gridGray, line width=0.35pt] (11.900, 3.35) -- (15.200, 3.35);
+\draw[gridGray, line width=0.35pt] (11.900, 2.35) -- (15.200, 2.35);
+\draw[gridGray, line width=0.35pt] (11.900, 1.48) -- (15.200, 1.48);
+
+% Row labels (cleanly separated from left schematic!)
+\node[anchor=east, align=right, font=\fontsize{6.5}{7.5}\selectfont, text=slate] at (11.780, 4.18) {GPT-4o-mini\\Simple};
+\node[anchor=east, align=right, font=\fontsize{6.5}{7.5}\selectfont, text=slate] at (11.780, 3.35) {GPT-4o-mini\\Multi-Agent};
+\node[anchor=east, align=right, font=\fontsize{6.5}{7.5}\selectfont, text=slate] at (11.780, 2.35) {Pythia-410M\\Probe (L12)};
+\node[anchor=east, align=right, font=\fontsize{6.5}{7.5}\selectfont, text=slate] at (11.780, 1.48) {Llama-3.1-8B\\Probe (L12)};
+
+% Data markers (circles = zero-shot, diamonds = supervised probes)
+\fill[zeroOrange] (12.235, 4.18) circle (2.9pt);
+\node[anchor=west, font=\fontsize{6.6}{7}\selectfont\bfseries, text=zeroOrange] at (12.355, 4.18) {.524};
+
+\fill[zeroOrange] (13.749, 3.35) circle (2.9pt);
+\node[anchor=west, font=\fontsize{6.6}{7}\selectfont\bfseries, text=zeroOrange] at (13.869, 3.35) {.634};
+
+\node[diamond, fill=probeBlue, inner sep=2.3pt] at (14.503, 2.35) {};
+\node[anchor=west, font=\fontsize{6.6}{7}\selectfont\bfseries, text=probeBlue] at (14.643, 2.35) {.689};
+
+\node[diamond, fill=probeBlue, inner sep=2.3pt] at (14.684, 1.48) {};
+\node[anchor=west, font=\fontsize{6.6}{7}\selectfont\bfseries, text=probeBlue] at (14.824, 1.48) {.702};
+
+% Gap brackets from Best Agent (.634) to Probes (with white halo so dashed line never crosses text)
+\draw[probeBlue, line width=0.75pt] (13.749, 2.72) -- (14.503, 2.72);
+\draw[probeBlue, line width=0.75pt] (13.749, 2.66) -- (13.749, 2.78);
+\draw[probeBlue, line width=0.75pt] (14.503, 2.66) -- (14.503, 2.78);
+\node[anchor=south, fill=white, inner sep=1pt, font=\fontsize{6.3}{7}\selectfont\bfseries, text=probeBlue] at (14.126, 2.77) {+.055 F1};
+
+\draw[probeBlue, line width=0.75pt] (13.749, 1.85) -- (14.684, 1.85);
+\draw[probeBlue, line width=0.75pt] (13.749, 1.79) -- (13.749, 1.91);
+\draw[probeBlue, line width=0.75pt] (14.684, 1.79) -- (14.684, 1.91);
+\node[anchor=south, fill=white, inner sep=1pt, font=\fontsize{6.3}{7}\selectfont\bfseries, text=probeBlue] at (14.216, 1.90) {+.068 F1};
+
+% =========================================================================
+% PANEL (c): Representations emerge during pretraining (Real Pythia-410M AP)
+% =========================================================================
+\node[anchor=west, font=\fontsize{8.1}{9.5}\selectfont\bfseries, text=slate] at (16.02, 5.82) {(c) Emergence during pretraining};
+\node[anchor=west, font=\fontsize{6.8}{8}\selectfont, text=muted] at (16.02, 5.42) {Pythia-410M probe Macro AP (held-out stories)};
+
+% Real 13 x 7 heatmap cells
+\definecolor{c0_0}{RGB}{71,47,124}
+\fill[c0_0] (16.850,1.150) rectangle (17.100,1.590);
+\definecolor{c0_1}{RGB}{71,37,117}
+\fill[c0_1] (16.850,1.590) rectangle (17.100,2.030);
+\definecolor{c0_2}{RGB}{72,27,108}
+\fill[c0_2] (16.850,2.030) rectangle (17.100,2.470);
+\definecolor{c0_3}{RGB}{71,20,102}
+\fill[c0_3] (16.850,2.470) rectangle (17.100,2.910);
+\definecolor{c0_4}{RGB}{72,25,107}
+\fill[c0_4] (16.850,2.910) rectangle (17.100,3.350);
+\definecolor{c0_5}{RGB}{72,23,105}
+\fill[c0_5] (16.850,3.350) rectangle (17.100,3.790);
+\definecolor{c0_6}{RGB}{71,19,101}
+\fill[c0_6] (16.850,3.790) rectangle (17.100,4.230);
+\definecolor{c1_0}{RGB}{70,47,124}
+\fill[c1_0] (17.100,1.150) rectangle (17.350,1.590);
+\definecolor{c1_1}{RGB}{70,48,125}
+\fill[c1_1] (17.100,1.590) rectangle (17.350,2.030);
+\definecolor{c1_2}{RGB}{71,44,122}
+\fill[c1_2] (17.100,2.030) rectangle (17.350,2.470);
+\definecolor{c1_3}{RGB}{71,38,117}
+\fill[c1_3] (17.100,2.470) rectangle (17.350,2.910);
+\definecolor{c1_4}{RGB}{72,32,113}
+\fill[c1_4] (17.100,2.910) rectangle (17.350,3.350);
+\definecolor{c1_5}{RGB}{72,24,106}
+\fill[c1_5] (17.100,3.350) rectangle (17.350,3.790);
+\definecolor{c1_6}{RGB}{72,28,109}
+\fill[c1_6] (17.100,3.790) rectangle (17.350,4.230);
+\definecolor{c2_0}{RGB}{70,48,125}
+\fill[c2_0] (17.350,1.150) rectangle (17.600,1.590);
+\definecolor{c2_1}{RGB}{69,51,127}
+\fill[c2_1] (17.350,1.590) rectangle (17.600,2.030);
+\definecolor{c2_2}{RGB}{70,48,125}
+\fill[c2_2] (17.350,2.030) rectangle (17.600,2.470);
+\definecolor{c2_3}{RGB}{72,26,107}
+\fill[c2_3] (17.350,2.470) rectangle (17.600,2.910);
+\definecolor{c2_4}{RGB}{71,18,100}
+\fill[c2_4] (17.350,2.910) rectangle (17.600,3.350);
+\definecolor{c2_5}{RGB}{70,12,94}
+\fill[c2_5] (17.350,3.350) rectangle (17.600,3.790);
+\definecolor{c2_6}{RGB}{69,7,90}
+\fill[c2_6] (17.350,3.790) rectangle (17.600,4.230);
+\definecolor{c3_0}{RGB}{69,54,128}
+\fill[c3_0] (17.600,1.150) rectangle (17.850,1.590);
+\definecolor{c3_1}{RGB}{55,91,140}
+\fill[c3_1] (17.600,1.590) rectangle (17.850,2.030);
+\definecolor{c3_2}{RGB}{56,89,140}
+\fill[c3_2] (17.600,2.030) rectangle (17.850,2.470);
+\definecolor{c3_3}{RGB}{65,67,135}
+\fill[c3_3] (17.600,2.470) rectangle (17.850,2.910);
+\definecolor{c3_4}{RGB}{67,62,133}
+\fill[c3_4] (17.600,2.910) rectangle (17.850,3.350);
+\definecolor{c3_5}{RGB}{67,60,132}
+\fill[c3_5] (17.600,3.350) rectangle (17.850,3.790);
+\definecolor{c3_6}{RGB}{67,59,131}
+\fill[c3_6] (17.600,3.790) rectangle (17.850,4.230);
+\definecolor{c4_0}{RGB}{63,72,136}
+\fill[c4_0] (17.850,1.150) rectangle (18.100,1.590);
+\definecolor{c4_1}{RGB}{36,135,141}
+\fill[c4_1] (17.850,1.590) rectangle (18.100,2.030);
+\definecolor{c4_2}{RGB}{36,136,141}
+\fill[c4_2] (17.850,2.030) rectangle (18.100,2.470);
+\definecolor{c4_3}{RGB}{35,140,141}
+\fill[c4_3] (17.850,2.470) rectangle (18.100,2.910);
+\definecolor{c4_4}{RGB}{37,134,141}
+\fill[c4_4] (17.850,2.910) rectangle (18.100,3.350);
+\definecolor{c4_5}{RGB}{36,135,141}
+\fill[c4_5] (17.850,3.350) rectangle (18.100,3.790);
+\definecolor{c4_6}{RGB}{35,138,141}
+\fill[c4_6] (17.850,3.790) rectangle (18.100,4.230);
+\definecolor{c5_0}{RGB}{51,100,141}
+\fill[c5_0] (18.100,1.150) rectangle (18.350,1.590);
+\definecolor{c5_1}{RGB}{44,174,127}
+\fill[c5_1] (18.100,1.590) rectangle (18.350,2.030);
+\definecolor{c5_2}{RGB}{40,170,129}
+\fill[c5_2] (18.100,2.030) rectangle (18.350,2.470);
+\definecolor{c5_3}{RGB}{52,180,122}
+\fill[c5_3] (18.100,2.470) rectangle (18.350,2.910);
+\definecolor{c5_4}{RGB}{53,180,122}
+\fill[c5_4] (18.100,2.910) rectangle (18.350,3.350);
+\definecolor{c5_5}{RGB}{42,172,128}
+\fill[c5_5] (18.100,3.350) rectangle (18.350,3.790);
+\definecolor{c5_6}{RGB}{31,161,135}
+\fill[c5_6] (18.100,3.790) rectangle (18.350,4.230);
+\definecolor{c6_0}{RGB}{41,122,142}
+\fill[c6_0] (18.350,1.150) rectangle (18.600,1.590);
+\definecolor{c6_1}{RGB}{70,190,112}
+\fill[c6_1] (18.350,1.590) rectangle (18.600,2.030);
+\definecolor{c6_2}{RGB}{86,197,102}
+\fill[c6_2] (18.350,2.030) rectangle (18.600,2.470);
+\definecolor{c6_3}{RGB}{106,205,91}
+\fill[c6_3] (18.350,2.470) rectangle (18.600,2.910);
+\definecolor{c6_4}{RGB}{106,205,91}
+\fill[c6_4] (18.350,2.910) rectangle (18.600,3.350);
+\definecolor{c6_5}{RGB}{81,196,105}
+\fill[c6_5] (18.350,3.350) rectangle (18.600,3.790);
+\definecolor{c6_6}{RGB}{69,190,112}
+\fill[c6_6] (18.350,3.790) rectangle (18.600,4.230);
+\definecolor{c7_0}{RGB}{36,136,141}
+\fill[c7_0] (18.600,1.150) rectangle (18.850,1.590);
+\definecolor{c7_1}{RGB}{67,189,113}
+\fill[c7_1] (18.600,1.590) rectangle (18.850,2.030);
+\definecolor{c7_2}{RGB}{100,203,94}
+\fill[c7_2] (18.600,2.030) rectangle (18.850,2.470);
+\definecolor{c7_3}{RGB}{146,215,66}
+\fill[c7_3] (18.600,2.470) rectangle (18.850,2.910);
+\definecolor{c7_4}{RGB}{132,212,75}
+\fill[c7_4] (18.600,2.910) rectangle (18.850,3.350);
+\definecolor{c7_5}{RGB}{101,203,94}
+\fill[c7_5] (18.600,3.350) rectangle (18.850,3.790);
+\definecolor{c7_6}{RGB}{86,197,102}
+\fill[c7_6] (18.600,3.790) rectangle (18.850,4.230);
+\definecolor{c8_0}{RGB}{34,143,140}
+\fill[c8_0] (18.850,1.150) rectangle (19.100,1.590);
+\definecolor{c8_1}{RGB}{90,199,100}
+\fill[c8_1] (18.850,1.590) rectangle (19.100,2.030);
+\definecolor{c8_2}{RGB}{140,214,70}
+\fill[c8_2] (18.850,2.030) rectangle (19.100,2.470);
+\definecolor{c8_3}{RGB}{179,221,46}
+\fill[c8_3] (18.850,2.470) rectangle (19.100,2.910);
+\definecolor{c8_4}{RGB}{150,216,63}
+\fill[c8_4] (18.850,2.910) rectangle (19.100,3.350);
+\definecolor{c8_5}{RGB}{116,208,86}
+\fill[c8_5] (18.850,3.350) rectangle (19.100,3.790);
+\definecolor{c8_6}{RGB}{107,205,90}
+\fill[c8_6] (18.850,3.790) rectangle (19.100,4.230);
+\definecolor{c9_0}{RGB}{33,145,140}
+\fill[c9_0] (19.100,1.150) rectangle (19.350,1.590);
+\definecolor{c9_1}{RGB}{87,198,102}
+\fill[c9_1] (19.100,1.590) rectangle (19.350,2.030);
+\definecolor{c9_2}{RGB}{155,217,60}
+\fill[c9_2] (19.100,2.030) rectangle (19.350,2.470);
+\definecolor{c9_3}{RGB}{186,222,42}
+\fill[c9_3] (19.100,2.470) rectangle (19.350,2.910);
+\definecolor{c9_4}{RGB}{157,217,59}
+\fill[c9_4] (19.100,2.910) rectangle (19.350,3.350);
+\definecolor{c9_5}{RGB}{111,207,88}
+\fill[c9_5] (19.100,3.350) rectangle (19.350,3.790);
+\definecolor{c9_6}{RGB}{88,198,101}
+\fill[c9_6] (19.100,3.790) rectangle (19.350,4.230);
+\definecolor{c10_0}{RGB}{33,144,140}
+\fill[c10_0] (19.350,1.150) rectangle (19.600,1.590);
+\definecolor{c10_1}{RGB}{90,199,100}
+\fill[c10_1] (19.350,1.590) rectangle (19.600,2.030);
+\definecolor{c10_2}{RGB}{166,219,53}
+\fill[c10_2] (19.350,2.030) rectangle (19.600,2.470);
+\definecolor{c10_3}{RGB}{200,224,34}
+\fill[c10_3] (19.350,2.470) rectangle (19.600,2.910);
+\definecolor{c10_4}{RGB}{175,220,48}
+\fill[c10_4] (19.350,2.910) rectangle (19.600,3.350);
+\definecolor{c10_5}{RGB}{96,201,97}
+\fill[c10_5] (19.350,3.350) rectangle (19.600,3.790);
+\definecolor{c10_6}{RGB}{99,202,95}
+\fill[c10_6] (19.350,3.790) rectangle (19.600,4.230);
+\definecolor{c11_0}{RGB}{33,144,140}
+\fill[c11_0] (19.600,1.150) rectangle (19.850,1.590);
+\definecolor{c11_1}{RGB}{97,201,96}
+\fill[c11_1] (19.600,1.590) rectangle (19.850,2.030);
+\definecolor{c11_2}{RGB}{155,217,60}
+\fill[c11_2] (19.600,2.030) rectangle (19.850,2.470);
+\definecolor{c11_3}{RGB}{196,223,36}
+\fill[c11_3] (19.600,2.470) rectangle (19.850,2.910);
+\definecolor{c11_4}{RGB}{161,218,57}
+\fill[c11_4] (19.600,2.910) rectangle (19.850,3.350);
+\definecolor{c11_5}{RGB}{69,190,112}
+\fill[c11_5] (19.600,3.350) rectangle (19.850,3.790);
+\definecolor{c11_6}{RGB}{93,200,98}
+\fill[c11_6] (19.600,3.790) rectangle (19.850,4.230);
+\definecolor{c12_0}{RGB}{33,144,140}
+\fill[c12_0] (19.850,1.150) rectangle (20.100,1.590);
+\definecolor{c12_1}{RGB}{92,200,99}
+\fill[c12_1] (19.850,1.590) rectangle (20.100,2.030);
+\definecolor{c12_2}{RGB}{163,219,55}
+\fill[c12_2] (19.850,2.030) rectangle (20.100,2.470);
+\definecolor{c12_3}{RGB}{209,225,29}
+\fill[c12_3] (19.850,2.470) rectangle (20.100,2.910);
+\definecolor{c12_4}{RGB}{159,218,58}
+\fill[c12_4] (19.850,2.910) rectangle (20.100,3.350);
+\definecolor{c12_5}{RGB}{62,186,116}
+\fill[c12_5] (19.850,3.350) rectangle (20.100,3.790);
+\definecolor{c12_6}{RGB}{99,202,95}
+\fill[c12_6] (19.850,3.790) rectangle (20.100,4.230);
+\draw[slate, line width=0.55pt] (16.850,1.150) rectangle (20.100,4.230);
+
+% Axes ticks and labels
+\draw[slate, line width=0.45pt] (16.975,1.150) -- (16.975,1.060);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (16.975,1.030) {0};
+\draw[slate, line width=0.45pt] (17.975,1.150) -- (17.975,1.060);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (17.975,1.030) {1k};
+\draw[slate, line width=0.45pt] (18.475,1.150) -- (18.475,1.060);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (18.475,1.030) {4k};
+\draw[slate, line width=0.45pt] (18.975,1.150) -- (18.975,1.060);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (18.975,1.030) {16k};
+\draw[slate, line width=0.45pt] (19.475,1.150) -- (19.475,1.060);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (19.475,1.030) {64k};
+\draw[slate, line width=0.45pt] (19.975,1.150) -- (19.975,1.060);
+\node[anchor=north, font=\fontsize{6.4}{7}\selectfont, text=slate] at (19.975,1.030) {143k};
+\draw[slate, line width=0.45pt] (16.850,1.370) -- (16.770,1.370);
+\node[anchor=east, font=\fontsize{6.4}{7}\selectfont, text=slate] at (16.740,1.370) {L0};
+\draw[slate, line width=0.45pt] (16.850,1.810) -- (16.770,1.810);
+\node[anchor=east, font=\fontsize{6.4}{7}\selectfont, text=slate] at (16.740,1.810) {L4};
+\draw[slate, line width=0.45pt] (16.850,2.250) -- (16.770,2.250);
+\node[anchor=east, font=\fontsize{6.4}{7}\selectfont, text=slate] at (16.740,2.250) {L8};
+\draw[slate, line width=0.45pt] (16.850,2.690) -- (16.770,2.690);
+\node[anchor=east, font=\fontsize{6.4}{7}\selectfont, text=slate] at (16.740,2.690) {L12};
+\draw[slate, line width=0.45pt] (16.850,3.130) -- (16.770,3.130);
+\node[anchor=east, font=\fontsize{6.4}{7}\selectfont, text=slate] at (16.740,3.130) {L16};
+\draw[slate, line width=0.45pt] (16.850,3.570) -- (16.770,3.570);
+\node[anchor=east, font=\fontsize{6.4}{7}\selectfont, text=slate] at (16.740,3.570) {L20};
+\draw[slate, line width=0.45pt] (16.850,4.010) -- (16.770,4.010);
+\node[anchor=east, font=\fontsize{6.4}{7}\selectfont, text=slate] at (16.740,4.010) {L24};
+\node[anchor=center, font=\fontsize{7.0}{8}\selectfont\bfseries, text=slate] at (18.475, 0.45) {Pythia checkpoint};
+\node[anchor=center, rotate=90, font=\fontsize{7.0}{8}\selectfont\bfseries, text=slate] at (16.08, 2.690) {Layer depth};
+
+% Rapid emergence bracket (1k - 4k)
+\draw[slate, line width=0.65pt] (17.870,4.310) -- (17.870,4.370) -- (18.580,4.370) -- (18.580,4.310);
+\node[anchor=south, align=center, font=\fontsize{6.3}{7}\selectfont\bfseries, text=slate] at (18.225,4.410) {Rapid emergence (1k--4k)};
+
+% Highlight Final L12 cell (.744 AP)
+\draw[slate, line width=0.95pt] (19.975,2.690) circle (0.15);
+\node[fill=white, fill opacity=0.90, text opacity=1, inner sep=1.8pt, rounded corners=1.2pt,
+      anchor=east, font=\fontsize{6.1}{6.8}\selectfont\bfseries, text=slate] at (19.725,3.070) {Final L12: .744 AP};
+\draw[->, slate, line width=0.65pt] (19.735,2.990) -- (19.865,2.800);
+
+% Colorbar + Llama reference
+\definecolor{cb0}{RGB}{68,4,87}
+\fill[cb0] (20.320,1.150) rectangle (20.530,1.203);
+\definecolor{cb1}{RGB}{69,9,92}
+\fill[cb1] (20.320,1.198) rectangle (20.530,1.251);
+\definecolor{cb2}{RGB}{70,14,97}
+\fill[cb2] (20.320,1.246) rectangle (20.530,1.299);
+\definecolor{cb3}{RGB}{71,20,102}
+\fill[cb3] (20.320,1.294) rectangle (20.530,1.347);
+\definecolor{cb4}{RGB}{72,25,107}
+\fill[cb4] (20.320,1.342) rectangle (20.530,1.396);
+\definecolor{cb5}{RGB}{72,30,111}
+\fill[cb5] (20.320,1.391) rectangle (20.530,1.444);
+\definecolor{cb6}{RGB}{71,35,115}
+\fill[cb6] (20.320,1.439) rectangle (20.530,1.492);
+\definecolor{cb7}{RGB}{71,40,119}
+\fill[cb7] (20.320,1.487) rectangle (20.530,1.540);
+\definecolor{cb8}{RGB}{71,45,123}
+\fill[cb8] (20.320,1.535) rectangle (20.530,1.588);
+\definecolor{cb9}{RGB}{70,49,125}
+\fill[cb9] (20.320,1.583) rectangle (20.530,1.636);
+\definecolor{cb10}{RGB}{69,54,128}
+\fill[cb10] (20.320,1.631) rectangle (20.530,1.684);
+\definecolor{cb11}{RGB}{68,58,131}
+\fill[cb11] (20.320,1.679) rectangle (20.530,1.732);
+\definecolor{cb12}{RGB}{66,63,133}
+\fill[cb12] (20.320,1.728) rectangle (20.530,1.781);
+\definecolor{cb13}{RGB}{65,67,135}
+\fill[cb13] (20.320,1.776) rectangle (20.530,1.829);
+\definecolor{cb14}{RGB}{63,71,136}
+\fill[cb14] (20.320,1.824) rectangle (20.530,1.877);
+\definecolor{cb15}{RGB}{62,75,137}
+\fill[cb15] (20.320,1.872) rectangle (20.530,1.925);
+\definecolor{cb16}{RGB}{60,80,138}
+\fill[cb16] (20.320,1.920) rectangle (20.530,1.973);
+\definecolor{cb17}{RGB}{58,84,139}
+\fill[cb17] (20.320,1.968) rectangle (20.530,2.021);
+\definecolor{cb18}{RGB}{56,88,140}
+\fill[cb18] (20.320,2.016) rectangle (20.530,2.069);
+\definecolor{cb19}{RGB}{54,92,140}
+\fill[cb19] (20.320,2.064) rectangle (20.530,2.117);
+\definecolor{cb20}{RGB}{53,96,141}
+\fill[cb20] (20.320,2.112) rectangle (20.530,2.166);
+\definecolor{cb21}{RGB}{51,100,141}
+\fill[cb21] (20.320,2.161) rectangle (20.530,2.214);
+\definecolor{cb22}{RGB}{49,103,141}
+\fill[cb22] (20.320,2.209) rectangle (20.530,2.262);
+\definecolor{cb23}{RGB}{47,107,142}
+\fill[cb23] (20.320,2.257) rectangle (20.530,2.310);
+\definecolor{cb24}{RGB}{46,110,142}
+\fill[cb24] (20.320,2.305) rectangle (20.530,2.358);
+\definecolor{cb25}{RGB}{44,114,142}
+\fill[cb25] (20.320,2.353) rectangle (20.530,2.406);
+\definecolor{cb26}{RGB}{43,117,142}
+\fill[cb26] (20.320,2.401) rectangle (20.530,2.454);
+\definecolor{cb27}{RGB}{41,121,142}
+\fill[cb27] (20.320,2.449) rectangle (20.530,2.502);
+\definecolor{cb28}{RGB}{40,125,142}
+\fill[cb28] (20.320,2.498) rectangle (20.530,2.551);
+\definecolor{cb29}{RGB}{39,129,142}
+\fill[cb29] (20.320,2.546) rectangle (20.530,2.599);
+\definecolor{cb30}{RGB}{37,132,142}
+\fill[cb30] (20.320,2.594) rectangle (20.530,2.647);
+\definecolor{cb31}{RGB}{36,136,141}
+\fill[cb31] (20.320,2.642) rectangle (20.530,2.695);
+\definecolor{cb32}{RGB}{35,139,141}
+\fill[cb32] (20.320,2.690) rectangle (20.530,2.743);
+\definecolor{cb33}{RGB}{34,143,140}
+\fill[cb33] (20.320,2.738) rectangle (20.530,2.791);
+\definecolor{cb34}{RGB}{33,146,140}
+\fill[cb34] (20.320,2.786) rectangle (20.530,2.839);
+\definecolor{cb35}{RGB}{32,150,138}
+\fill[cb35] (20.320,2.834) rectangle (20.530,2.887);
+\definecolor{cb36}{RGB}{32,154,137}
+\fill[cb36] (20.320,2.882) rectangle (20.530,2.936);
+\definecolor{cb37}{RGB}{31,158,136}
+\fill[cb37] (20.320,2.931) rectangle (20.530,2.984);
+\definecolor{cb38}{RGB}{31,161,135}
+\fill[cb38] (20.320,2.979) rectangle (20.530,3.032);
+\definecolor{cb39}{RGB}{35,165,133}
+\fill[cb39] (20.320,3.027) rectangle (20.530,3.080);
+\definecolor{cb40}{RGB}{38,168,131}
+\fill[cb40] (20.320,3.075) rectangle (20.530,3.128);
+\definecolor{cb41}{RGB}{42,172,128}
+\fill[cb41] (20.320,3.123) rectangle (20.530,3.176);
+\definecolor{cb42}{RGB}{45,175,126}
+\fill[cb42] (20.320,3.171) rectangle (20.530,3.224);
+\definecolor{cb43}{RGB}{51,179,123}
+\fill[cb43] (20.320,3.219) rectangle (20.530,3.272);
+\definecolor{cb44}{RGB}{58,183,119}
+\fill[cb44] (20.320,3.268) rectangle (20.530,3.321);
+\definecolor{cb45}{RGB}{65,187,115}
+\fill[cb45] (20.320,3.316) rectangle (20.530,3.369);
+\definecolor{cb46}{RGB}{71,191,111}
+\fill[cb46] (20.320,3.364) rectangle (20.530,3.417);
+\definecolor{cb47}{RGB}{79,195,106}
+\fill[cb47] (20.320,3.412) rectangle (20.530,3.465);
+\definecolor{cb48}{RGB}{89,199,101}
+\fill[cb48] (20.320,3.460) rectangle (20.530,3.513);
+\definecolor{cb49}{RGB}{99,202,95}
+\fill[cb49] (20.320,3.508) rectangle (20.530,3.561);
+\definecolor{cb50}{RGB}{108,206,90}
+\fill[cb50] (20.320,3.556) rectangle (20.530,3.609);
+\definecolor{cb51}{RGB}{119,209,84}
+\fill[cb51] (20.320,3.604) rectangle (20.530,3.657);
+\definecolor{cb52}{RGB}{130,211,76}
+\fill[cb52] (20.320,3.652) rectangle (20.530,3.706);
+\definecolor{cb53}{RGB}{142,214,69}
+\fill[cb53] (20.320,3.701) rectangle (20.530,3.754);
+\definecolor{cb54}{RGB}{154,217,61}
+\fill[cb54] (20.320,3.749) rectangle (20.530,3.802);
+\definecolor{cb55}{RGB}{165,219,54}
+\fill[cb55] (20.320,3.797) rectangle (20.530,3.850);
+\definecolor{cb56}{RGB}{177,221,47}
+\fill[cb56] (20.320,3.845) rectangle (20.530,3.898);
+\definecolor{cb57}{RGB}{189,222,40}
+\fill[cb57] (20.320,3.893) rectangle (20.530,3.946);
+\definecolor{cb58}{RGB}{201,224,33}
+\fill[cb58] (20.320,3.941) rectangle (20.530,3.994);
+\definecolor{cb59}{RGB}{213,226,27}
+\fill[cb59] (20.320,3.989) rectangle (20.530,4.042);
+\definecolor{cb60}{RGB}{223,227,27}
+\fill[cb60] (20.320,4.037) rectangle (20.530,4.091);
+\definecolor{cb61}{RGB}{231,228,30}
+\fill[cb61] (20.320,4.086) rectangle (20.530,4.139);
+\definecolor{cb62}{RGB}{240,229,33}
+\fill[cb62] (20.320,4.134) rectangle (20.530,4.187);
+\definecolor{cb63}{RGB}{249,230,36}
+\fill[cb63] (20.320,4.182) rectangle (20.530,4.235);
+\draw[slate, line width=0.45pt] (20.320,1.150) rectangle (20.530,4.230);
+\draw[slate, line width=0.4pt] (20.530,1.331) -- (20.590,1.331);
+\node[anchor=west, font=\fontsize{6.2}{7}\selectfont, text=muted] at (20.620,1.331) {0.45};
+\draw[slate, line width=0.4pt] (20.530,2.237) -- (20.590,2.237);
+\node[anchor=west, font=\fontsize{6.2}{7}\selectfont, text=muted] at (20.620,2.237) {0.55};
+\draw[slate, line width=0.4pt] (20.530,3.143) -- (20.590,3.143);
+\node[anchor=west, font=\fontsize{6.2}{7}\selectfont, text=muted] at (20.620,3.143) {0.65};
+\draw[slate, line width=0.4pt] (20.530,4.049) -- (20.590,4.049);
+\node[anchor=west, font=\fontsize{6.2}{7}\selectfont, text=muted] at (20.620,4.049) {0.75};
+\draw[probeBlue, line width=1.15pt] (20.270,4.163) -- (20.610,4.163);
+\draw[probeBlue, line width=0.65pt] (20.610,4.163) -- (20.790,4.503);
+\node[anchor=south, align=center, font=\fontsize{6.2}{7.0}\selectfont\bfseries, text=probeBlue] at (20.950,4.493) {Llama-3.1\\.763 AP};
+\node[anchor=south, font=\fontsize{6.3}{7}\selectfont\bfseries, text=slate] at (20.425,4.310) {AP};
+
+\end{tikzpicture}
+\end{document}
