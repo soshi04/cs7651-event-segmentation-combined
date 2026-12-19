@@ -1,0 +1,20 @@
+\caption{\textbf{Event information emerges after low-level structure is already
+accessible.} \textbf{(A)} At a fixed layer (L12) of Pythia-410M-deduped, mean
+story-macro average precision (AP) for the six event labels increases from
+0.449 at initialization to 0.744 at the final checkpoint. Eighty-four percent
+of this initialization-to-final gain is realized by step 4,000. Thin lines
+show individual held-out stories and the thick line shows their mean.
+\textbf{(B)} Across depth, normalized within-story clause position is already
+linearly decodable in the randomly initialized network, is transiently
+disrupted during early optimization, and later concentrates in middle layers
+(final L8 Spearman $\rho=0.982$). \textbf{(C)} Sentence starts, decoded from
+the change in activation between consecutive clauses, are near ceiling across
+depth before training (step-0 ROC--AUC $\geq0.939$). Heatmaps show means over
+four leave-one-story-out folds; columns denote the 13 saved checkpoints and
+outlined cells mark the initialization or final-layer observations discussed
+in the text. Panels report different metrics and use explicitly different
+color scales, so their absolute magnitudes should not be numerically compared.
+The distinct temporal and depth profiles show that the increase in event-label
+decodability cannot be explained solely by the appearance of the tested
+positional and sentence-boundary cues; they do not by themselves establish an
+abstract or causally used event representation.}

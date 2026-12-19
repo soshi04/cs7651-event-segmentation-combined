@@ -1,0 +1,115 @@
+% Paper-ready Results draft.
+% Expected figure labels (rename if needed):
+%   fig:overview              -> Figure 1
+%   fig:model-comparison      -> Figure 2
+%   fig:developmental-controls -> Figure 3
+
+\section{Results}
+\label{sec:results}
+
+\paragraph{Evaluation convention.}
+Unless otherwise stated, cross-system comparisons report mean story-macro F1
+at a decision threshold of 0.5: we compute label-wise F1 within each held-out
+story, average over the six event dimensions, and then average equally over the
+four stories. Average precision (AP) and ROC--AUC are reported explicitly and
+are not compared numerically with F1. All supervised readouts are evaluated
+leave-one-story-out (LOPO), with probes fit on three stories and evaluated on
+the fourth.
+
+\subsection{Supervised readouts expose more event information than explicit judgments}
+
+Agentic state tracking substantially improved prompted prediction, but did not
+close the gap to supervised readout of frozen representations
+(Fig.~\ref{fig:overview}b; Fig.~\ref{fig:model-comparison}a). The stateless
+GPT-4o-mini system obtained 0.524 mean story-macro F1. Giving six specialist
+agents persistent, dimension-specific state raised F1 to 0.634, an absolute
+gain of 0.110. The pre-coordinator system reached 0.633, compared with 0.634
+after coordination, indicating that nearly all of the gain came from the
+specialists' state tracking rather than the final aggregation step.
+
+Despite its much smaller parameter count, a linear probe on frozen
+Pythia-410M representations reached 0.689 F1. The Llama-3.1-8B probe performed
+best on the primary cross-system metric, reaching 0.702 F1, 0.068 above the
+state-tracking agent and 0.178 above the stateless GPT system. This advantage
+did not follow merely from prompting a larger model. Llama-3.1-8B zero-shot
+prediction reached only 0.528 F1 with the preceding three clauses and 0.477
+with the full preceding story. Lightweight supervised encoders fell between
+the zero-shot and probe results: MiniLM with structural features reached 0.556
+F1, and matched DistilRoBERTa features reached 0.599.
+
+The metrics distinguish fixed-threshold classification from
+threshold-independent ranking. The single-layer Llama probe produced the best
+F1 (0.702), with 0.763 AP and 0.911 ROC--AUC. The multilayer probe reached
+0.682 F1, 0.769 AP, and 0.915 ROC--AUC; adding Llama's zero-shot log-odds raised
+these values to 0.688, 0.777, and 0.918, respectively. The hybrid therefore
+produced the highest AP and ROC--AUC, while the single-layer probe remained
+best at the fixed 0.5 F1 threshold. Because the probes use labeled training
+stories whereas the prompted systems do not, these comparisons measure how much event
+information is accessible in each representation, not equal-resource data
+efficiency.
+
+\subsection{Probe advantages are largest for spatial, object, and character changes}
+
+The aggregate advantage concealed a structured dimension profile
+(Fig.~\ref{fig:model-comparison}b). Agentic state tracking improved every
+dimension relative to the stateless prompt, with the largest gains for
+Character (0.53 to 0.71) and Time (0.57 to 0.72). Cause and Goal remained the
+hardest dimensions: the state-tracking agent reached 0.43 F1 for Cause and
+0.49 for Goal, compared with 0.32 and 0.44 for the stateless system.
+
+The representation probes were strongest for changes in Space, Object, and
+Character. Pythia-410M obtained 0.81, 0.73, and 0.80 F1 on these dimensions,
+respectively; Llama-3.1-8B reached 0.82, 0.80, and 0.83. Both probes also
+improved Cause over the state-tracking agent (0.51 for Pythia and 0.57 for
+Llama, versus 0.43), although Cause and Goal remained substantially weaker
+than the concrete state dimensions. The probe advantage was not universal:
+the state-tracking agent reached 0.72 on Time, compared with 0.71 for Pythia
+and 0.62 for Llama. The higher macro F1 of the probes therefore reflects broad
+gains across several dimensions rather than uniform dominance on every label.
+
+\subsection{Event information peaks at intermediate depth and develops early in pretraining}
+
+In both model families, event information was most accessible at an
+intermediate layer. For Llama-3.1-8B, the mean-pooled layer-12 probe reached
+0.702 F1, 0.763 AP, and 0.911 ROC--AUC. At the final layer (L32), performance
+fell to 0.622 F1 and 0.685 AP, a 7.7-point AP decrease from the layer-12 peak.
+Pythia-410M showed a similar depth profile at the final checkpoint: AP peaked
+at layer 12 (0.744), compared with 0.610 at the embedding output, 0.724 at
+layer 8, 0.722 at layer 16, and 0.693 at layer 24
+(Fig.~\ref{fig:overview}c).
+
+The Pythia checkpoint series identifies when this organization appeared.
+Layer-12 event AP was 0.449 at initialization and changed little through the
+first 256 optimizer steps. It then rose to 0.501 at step 512, 0.604 at step
+1,000, 0.697 at step 4,000, and 0.731 at step 16,000 before stabilizing at
+0.744 at the final checkpoint. Consequently, 84\% of the total
+initialization-to-final AP gain occurred by step 4,000.
+Figure~\ref{fig:overview}c summarizes this depth-by-training trajectory, while
+Fig.~\ref{fig:developmental-controls}a expands the layer-12 trajectory across
+the four held-out stories. The results indicate a rapid early acquisition
+phase followed by slower refinement over the remainder of pretraining.
+
+\subsection{Low-level structural cues precede event-label decodability}
+
+The developmental gain in event AP had a different temporal and depth profile
+from basic positional and sentence-boundary information
+(Fig.~\ref{fig:developmental-controls}b--c). Before pretraining, normalized
+within-story clause position was already linearly decodable in the deeper
+randomly initialized network, peaking at layer 24 with mean LOPO Spearman
+$\rho=0.819$. Position decodability was transiently disrupted during the
+earliest updates and subsequently reorganized toward the middle of the
+network, reaching $\rho=0.982$ at layer 8 in the final checkpoint.
+
+Sentence boundaries were even more immediately accessible. A classifier using
+the activation change between consecutive clauses achieved ROC--AUC of at
+least 0.939 at every sampled layer before pretraining. This signal remained
+near ceiling throughout training. In contrast, layer-12 event AP increased by
+0.295 after initialization, with the sharpest gains beginning only after
+several hundred optimization steps. The mere
+availability of position and punctuation-defined boundary information is
+therefore insufficient to account for the mature event readout. Instead, the
+distinct trajectories are consistent with pretraining reorganizing and
+combining already available low-level information into representations that
+are increasingly useful for multidimensional event segmentation. This
+temporal dissociation does not by itself establish that the resulting
+representation is abstract or causally used by the language model.

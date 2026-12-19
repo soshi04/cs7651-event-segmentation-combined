@@ -1,0 +1,659 @@
+\documentclass{article}
+\usepackage[paperwidth=17.78cm,paperheight=5.75cm,margin=0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\pagestyle{empty}
+\definecolor{ink}{RGB}{30, 41, 59}
+\definecolor{lineGray}{RGB}{203, 213, 225}
+\definecolor{gridGray}{RGB}{235, 240, 245}
+\definecolor{eventBlue}{RGB}{0, 114, 178}
+\definecolor{positionOrange}{RGB}{213, 94, 0}
+\definecolor{boundaryTeal}{RGB}{0, 158, 115}
+\begin{document}
+\noindent\begin{tikzpicture}[x=1cm,y=1cm]
+\path[use as bounding box] (0,0) rectangle (17.78,5.75);
+
+% Subtle divider between Panel (a) and Panels (b)-(c)
+\draw[lineGray,line width=.5pt] (8.56,0.28) -- (8.56,5.48);
+
+% Panel (a) header
+\node[anchor=west,font=\fontsize{8.3}{9.2}\selectfont\bfseries,text=ink] at (0.24,5.30)
+{(a) Event information emerges across stories};
+
+\fill[eventBlue!8] (3.016,1.180) rectangle (4.908,4.460);
+\node[anchor=north,align=center,font=\fontsize{6.2}{6.9}\selectfont\bfseries,text=eventBlue] at (3.962,4.380) {84\% of total gain\\by step 4k};
+\draw[gridGray,line width=.42pt] (1.180,1.180) -- (8.200,1.180);
+\draw[ink,line width=.45pt] (1.180,1.180) -- (1.110,1.180);
+\node[anchor=east,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (1.080,1.180) {0.40};
+\draw[gridGray,line width=.42pt] (1.180,1.961) -- (8.200,1.961);
+\draw[ink,line width=.45pt] (1.180,1.961) -- (1.110,1.961);
+\node[anchor=east,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (1.080,1.961) {0.50};
+\draw[gridGray,line width=.42pt] (1.180,2.742) -- (8.200,2.742);
+\draw[ink,line width=.45pt] (1.180,2.742) -- (1.110,2.742);
+\node[anchor=east,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (1.080,2.742) {0.60};
+\draw[gridGray,line width=.42pt] (1.180,3.523) -- (8.200,3.523);
+\draw[ink,line width=.45pt] (1.180,3.523) -- (1.110,3.523);
+\node[anchor=east,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (1.080,3.523) {0.70};
+\draw[gridGray,line width=.42pt] (1.180,4.304) -- (8.200,4.304);
+\draw[ink,line width=.45pt] (1.180,4.304) -- (1.110,4.304);
+\node[anchor=east,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (1.080,4.304) {0.80};
+\draw[ink,line width=.6pt] (1.180,1.180) -- (8.200,1.180);
+\draw[ink,line width=.6pt] (1.180,1.180) -- (1.180,4.460);
+\draw[ink,line width=.45pt] (1.180,1.180) -- (1.180,1.100);
+\node[anchor=north,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (1.180,1.070) {0};
+\draw[ink,line width=.45pt] (1.740,1.180) -- (1.740,1.100);
+\node[anchor=north,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (1.740,1.070) {128};
+\draw[ink,line width=.45pt] (3.632,1.180) -- (3.632,1.100);
+\node[anchor=north,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (3.632,1.070) {1k};
+\draw[ink,line width=.45pt] (5.546,1.180) -- (5.546,1.100);
+\node[anchor=north,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (5.546,1.070) {8k};
+\draw[ink,line width=.45pt] (8.200,1.180) -- (8.200,1.100);
+\node[anchor=north,font=\fontsize{6.2}{6.8}\selectfont,text=ink] at (8.200,1.070) {143k};
+\node[rotate=90,anchor=center,font=\fontsize{6.8}{7.4}\selectfont\bfseries,text=ink] at (0.34,2.820) {Mean story-macro AP};
+\node[anchor=north,font=\fontsize{6.6}{7.2}\selectfont\bfseries,text=ink] at (4.690,0.62) {Pretraining checkpoint (log scale after init)};
+\draw[eventBlue!34,line width=.6pt,line join=round] (1.180,1.520) -- (1.740,1.835) -- (2.378,1.821) -- (3.016,1.964) -- (3.632,2.805) -- (4.270,3.285) -- (4.908,3.610) -- (5.546,3.809) -- (6.184,3.879) -- (6.822,3.894) -- (7.460,3.892) -- (8.098,3.837) -- (8.200,3.880);
+\draw[eventBlue!34,line width=.6pt,line join=round] (1.180,1.307) -- (1.740,1.180) -- (2.378,1.180) -- (3.016,1.481) -- (3.632,2.322) -- (4.270,2.720) -- (4.908,2.953) -- (5.546,3.111) -- (6.184,3.178) -- (6.822,3.109) -- (7.460,3.274) -- (8.098,3.213) -- (8.200,3.308);
+\draw[eventBlue!34,line width=.6pt,line join=round] (1.180,1.593) -- (1.740,1.603) -- (2.378,1.487) -- (3.016,2.181) -- (3.632,2.938) -- (4.270,3.283) -- (4.908,3.643) -- (5.546,3.779) -- (6.184,3.874) -- (6.822,3.966) -- (7.460,4.061) -- (8.098,4.141) -- (8.200,4.149);
+\draw[eventBlue!34,line width=.6pt,line join=round] (1.180,1.826) -- (1.740,2.267) -- (2.378,1.993) -- (3.016,2.260) -- (3.632,3.018) -- (4.270,3.603) -- (4.908,3.800) -- (5.546,3.892) -- (6.184,4.125) -- (6.822,4.182) -- (7.460,4.128) -- (8.098,4.107) -- (8.200,4.135);
+\draw[eventBlue,line width=1.45pt,line join=round] (1.180,1.562) -- (1.740,1.711) -- (2.378,1.605) -- (3.016,1.971) -- (3.632,2.771) -- (4.270,3.223) -- (4.908,3.502) -- (5.546,3.648) -- (6.184,3.764) -- (6.822,3.788) -- (7.460,3.838) -- (8.098,3.825) -- (8.200,3.868);
+\fill[eventBlue] (1.180,1.562) circle (0.046cm);
+\fill[eventBlue] (1.740,1.711) circle (0.046cm);
+\fill[eventBlue] (2.378,1.605) circle (0.046cm);
+\fill[eventBlue] (3.016,1.971) circle (0.046cm);
+\fill[eventBlue] (3.632,2.771) circle (0.046cm);
+\fill[eventBlue] (4.270,3.223) circle (0.046cm);
+\fill[eventBlue] (4.908,3.502) circle (0.046cm);
+\fill[eventBlue] (5.546,3.648) circle (0.046cm);
+\fill[eventBlue] (6.184,3.764) circle (0.046cm);
+\fill[eventBlue] (6.822,3.788) circle (0.046cm);
+\fill[eventBlue] (7.460,3.838) circle (0.046cm);
+\fill[eventBlue] (8.098,3.825) circle (0.046cm);
+\fill[eventBlue] (8.200,3.868) circle (0.046cm);
+\draw[eventBlue,line width=.55pt] (1.210,1.632) -- (1.460,2.859);
+\node[anchor=south west,font=\fontsize{6.2}{6.8}\selectfont\bfseries,text=eventBlue] at (1.320,2.882) {.449 AP at init};
+\draw[eventBlue,line width=.55pt] (8.170,3.798) -- (7.950,3.585);
+\node[anchor=north east,fill=white,fill opacity=.85,text opacity=1,inner sep=1.2pt,font=\fontsize{6.2}{6.8}\selectfont\bfseries,text=eventBlue] at (8.180,3.570) {.744 AP final};
+\draw[eventBlue,line width=1.4pt] (4.450,4.710) -- (4.850,4.710);
+\node[anchor=west,font=\fontsize{6.1}{6.6}\selectfont,text=ink] at (4.920,4.710) {Mean (L12)};
+\draw[eventBlue!45,line width=.7pt] (6.420,4.710) -- (6.820,4.710);
+\node[anchor=west,font=\fontsize{6.1}{6.6}\selectfont,text=ink] at (6.890,4.710) {Held-out stories};
+\node[anchor=west,font=\fontsize{8.3}{9.2}\selectfont\bfseries,text=ink] at (8.830,5.30) {(b) Narrative position};
+\node[anchor=west,font=\fontsize{6.3}{6.9}\selectfont\bfseries,text=positionOrange] at (9.350,4.74) {Init at L24 $\rightarrow$ shifts to L8};
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (9.270,4.237) {L24};
+\definecolor{hm0_0_0}{RGB}{130,211,77}
+\fill[hm0_0_0] (9.350,4.015) rectangle (9.619,4.464);
+\definecolor{hm0_0_1}{RGB}{66,64,134}
+\fill[hm0_0_1] (9.615,4.015) rectangle (9.884,4.464);
+\definecolor{hm0_0_2}{RGB}{38,129,142}
+\fill[hm0_0_2] (9.880,4.015) rectangle (10.149,4.464);
+\definecolor{hm0_0_3}{RGB}{35,138,141}
+\fill[hm0_0_3] (10.145,4.015) rectangle (10.414,4.464);
+\definecolor{hm0_0_4}{RGB}{31,159,136}
+\fill[hm0_0_4] (10.410,4.015) rectangle (10.679,4.464);
+\definecolor{hm0_0_5}{RGB}{79,195,106}
+\fill[hm0_0_5] (10.675,4.015) rectangle (10.944,4.464);
+\definecolor{hm0_0_6}{RGB}{93,200,99}
+\fill[hm0_0_6] (10.940,4.015) rectangle (11.209,4.464);
+\definecolor{hm0_0_7}{RGB}{38,168,131}
+\fill[hm0_0_7] (11.205,4.015) rectangle (11.474,4.464);
+\definecolor{hm0_0_8}{RGB}{52,97,141}
+\fill[hm0_0_8] (11.470,4.015) rectangle (11.739,4.464);
+\definecolor{hm0_0_9}{RGB}{48,106,141}
+\fill[hm0_0_9] (11.735,4.015) rectangle (12.004,4.464);
+\definecolor{hm0_0_10}{RGB}{44,114,142}
+\fill[hm0_0_10] (12.000,4.015) rectangle (12.269,4.464);
+\definecolor{hm0_0_11}{RGB}{39,128,142}
+\fill[hm0_0_11] (12.265,4.015) rectangle (12.534,4.464);
+\definecolor{hm0_0_12}{RGB}{31,160,135}
+\fill[hm0_0_12] (12.530,4.015) rectangle (12.799,4.464);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (9.270,3.792) {L20};
+\definecolor{hm0_1_0}{RGB}{118,209,84}
+\fill[hm0_1_0] (9.350,3.570) rectangle (9.619,4.019);
+\definecolor{hm0_1_1}{RGB}{68,56,130}
+\fill[hm0_1_1] (9.615,3.570) rectangle (9.884,4.019);
+\definecolor{hm0_1_2}{RGB}{47,108,142}
+\fill[hm0_1_2] (9.880,3.570) rectangle (10.149,4.019);
+\definecolor{hm0_1_3}{RGB}{35,165,133}
+\fill[hm0_1_3] (10.145,3.570) rectangle (10.414,4.019);
+\definecolor{hm0_1_4}{RGB}{68,190,112}
+\fill[hm0_1_4] (10.410,3.570) rectangle (10.679,4.019);
+\definecolor{hm0_1_5}{RGB}{77,194,107}
+\fill[hm0_1_5] (10.675,3.570) rectangle (10.944,4.019);
+\definecolor{hm0_1_6}{RGB}{110,206,89}
+\fill[hm0_1_6] (10.940,3.570) rectangle (11.209,4.019);
+\definecolor{hm0_1_7}{RGB}{120,209,83}
+\fill[hm0_1_7] (11.205,3.570) rectangle (11.474,4.019);
+\definecolor{hm0_1_8}{RGB}{53,180,122}
+\fill[hm0_1_8] (11.470,3.570) rectangle (11.739,4.019);
+\definecolor{hm0_1_9}{RGB}{59,184,118}
+\fill[hm0_1_9] (11.735,3.570) rectangle (12.004,4.019);
+\definecolor{hm0_1_10}{RGB}{147,215,66}
+\fill[hm0_1_10] (12.000,3.570) rectangle (12.269,4.019);
+\definecolor{hm0_1_11}{RGB}{157,217,59}
+\fill[hm0_1_11] (12.265,3.570) rectangle (12.534,4.019);
+\definecolor{hm0_1_12}{RGB}{150,216,63}
+\fill[hm0_1_12] (12.530,3.570) rectangle (12.799,4.019);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (9.270,3.348) {L16};
+\definecolor{hm0_2_0}{RGB}{98,202,96}
+\fill[hm0_2_0] (9.350,3.125) rectangle (9.619,3.574);
+\definecolor{hm0_2_1}{RGB}{65,66,135}
+\fill[hm0_2_1] (9.615,3.125) rectangle (9.884,3.574);
+\definecolor{hm0_2_2}{RGB}{47,108,142}
+\fill[hm0_2_2] (9.880,3.125) rectangle (10.149,3.574);
+\definecolor{hm0_2_3}{RGB}{41,171,129}
+\fill[hm0_2_3] (10.145,3.125) rectangle (10.414,3.574);
+\definecolor{hm0_2_4}{RGB}{79,195,106}
+\fill[hm0_2_4] (10.410,3.125) rectangle (10.679,3.574);
+\definecolor{hm0_2_5}{RGB}{90,199,100}
+\fill[hm0_2_5] (10.675,3.125) rectangle (10.944,3.574);
+\definecolor{hm0_2_6}{RGB}{179,221,46}
+\fill[hm0_2_6] (10.940,3.125) rectangle (11.209,3.574);
+\definecolor{hm0_2_7}{RGB}{176,220,48}
+\fill[hm0_2_7] (11.205,3.125) rectangle (11.474,3.574);
+\definecolor{hm0_2_8}{RGB}{133,212,74}
+\fill[hm0_2_8] (11.470,3.125) rectangle (11.739,3.574);
+\definecolor{hm0_2_9}{RGB}{142,214,69}
+\fill[hm0_2_9] (11.735,3.125) rectangle (12.004,3.574);
+\definecolor{hm0_2_10}{RGB}{165,219,54}
+\fill[hm0_2_10] (12.000,3.125) rectangle (12.269,3.574);
+\definecolor{hm0_2_11}{RGB}{190,222,40}
+\fill[hm0_2_11] (12.265,3.125) rectangle (12.534,3.574);
+\definecolor{hm0_2_12}{RGB}{203,224,33}
+\fill[hm0_2_12] (12.530,3.125) rectangle (12.799,3.574);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (9.270,2.902) {L12};
+\definecolor{hm0_3_0}{RGB}{76,194,108}
+\fill[hm0_3_0] (9.350,2.680) rectangle (9.619,3.129);
+\definecolor{hm0_3_1}{RGB}{57,87,140}
+\fill[hm0_3_1] (9.615,2.680) rectangle (9.884,3.129);
+\definecolor{hm0_3_2}{RGB}{37,132,142}
+\fill[hm0_3_2] (9.880,2.680) rectangle (10.149,3.129);
+\definecolor{hm0_3_3}{RGB}{66,188,114}
+\fill[hm0_3_3] (10.145,2.680) rectangle (10.414,3.129);
+\definecolor{hm0_3_4}{RGB}{107,205,91}
+\fill[hm0_3_4] (10.410,2.680) rectangle (10.679,3.129);
+\definecolor{hm0_3_5}{RGB}{168,219,52}
+\fill[hm0_3_5] (10.675,2.680) rectangle (10.944,3.129);
+\definecolor{hm0_3_6}{RGB}{206,225,31}
+\fill[hm0_3_6] (10.940,2.680) rectangle (11.209,3.129);
+\definecolor{hm0_3_7}{RGB}{210,225,29}
+\fill[hm0_3_7] (11.205,2.680) rectangle (11.474,3.129);
+\definecolor{hm0_3_8}{RGB}{195,223,37}
+\fill[hm0_3_8] (11.470,2.680) rectangle (11.739,3.129);
+\definecolor{hm0_3_9}{RGB}{196,223,37}
+\fill[hm0_3_9] (11.735,2.680) rectangle (12.004,3.129);
+\definecolor{hm0_3_10}{RGB}{212,225,27}
+\fill[hm0_3_10] (12.000,2.680) rectangle (12.269,3.129);
+\definecolor{hm0_3_11}{RGB}{212,225,27}
+\fill[hm0_3_11] (12.265,2.680) rectangle (12.534,3.129);
+\definecolor{hm0_3_12}{RGB}{219,226,26}
+\fill[hm0_3_12] (12.530,2.680) rectangle (12.799,3.129);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (9.270,2.458) {L8};
+\definecolor{hm0_4_0}{RGB}{42,172,128}
+\fill[hm0_4_0] (9.350,2.235) rectangle (9.619,2.684);
+\definecolor{hm0_4_1}{RGB}{38,129,142}
+\fill[hm0_4_1] (9.615,2.235) rectangle (9.884,2.684);
+\definecolor{hm0_4_2}{RGB}{44,115,142}
+\fill[hm0_4_2] (9.880,2.235) rectangle (10.149,2.684);
+\definecolor{hm0_4_3}{RGB}{75,193,108}
+\fill[hm0_4_3] (10.145,2.235) rectangle (10.414,2.684);
+\definecolor{hm0_4_4}{RGB}{150,216,63}
+\fill[hm0_4_4] (10.410,2.235) rectangle (10.679,2.684);
+\definecolor{hm0_4_5}{RGB}{209,225,29}
+\fill[hm0_4_5] (10.675,2.235) rectangle (10.944,2.684);
+\definecolor{hm0_4_6}{RGB}{239,229,33}
+\fill[hm0_4_6] (10.940,2.235) rectangle (11.209,2.684);
+\definecolor{hm0_4_7}{RGB}{242,230,34}
+\fill[hm0_4_7] (11.205,2.235) rectangle (11.474,2.684);
+\definecolor{hm0_4_8}{RGB}{240,229,33}
+\fill[hm0_4_8] (11.470,2.235) rectangle (11.739,2.684);
+\definecolor{hm0_4_9}{RGB}{242,230,33}
+\fill[hm0_4_9] (11.735,2.235) rectangle (12.004,2.684);
+\definecolor{hm0_4_10}{RGB}{242,229,33}
+\fill[hm0_4_10] (12.000,2.235) rectangle (12.269,2.684);
+\definecolor{hm0_4_11}{RGB}{243,230,34}
+\fill[hm0_4_11] (12.265,2.235) rectangle (12.534,2.684);
+\definecolor{hm0_4_12}{RGB}{243,230,34}
+\fill[hm0_4_12] (12.530,2.235) rectangle (12.799,2.684);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (9.270,2.012) {L4};
+\definecolor{hm0_5_0}{RGB}{41,122,142}
+\fill[hm0_5_0] (9.350,1.790) rectangle (9.619,2.239);
+\definecolor{hm0_5_1}{RGB}{59,82,139}
+\fill[hm0_5_1] (9.615,1.790) rectangle (9.884,2.239);
+\definecolor{hm0_5_2}{RGB}{67,59,131}
+\fill[hm0_5_2] (9.880,1.790) rectangle (10.149,2.239);
+\definecolor{hm0_5_3}{RGB}{52,180,122}
+\fill[hm0_5_3] (10.145,1.790) rectangle (10.414,2.239);
+\definecolor{hm0_5_4}{RGB}{148,215,65}
+\fill[hm0_5_4] (10.410,1.790) rectangle (10.679,2.239);
+\definecolor{hm0_5_5}{RGB}{62,186,116}
+\fill[hm0_5_5] (10.675,1.790) rectangle (10.944,2.239);
+\definecolor{hm0_5_6}{RGB}{51,179,123}
+\fill[hm0_5_6] (10.940,1.790) rectangle (11.209,2.239);
+\definecolor{hm0_5_7}{RGB}{32,154,137}
+\fill[hm0_5_7] (11.205,1.790) rectangle (11.474,2.239);
+\definecolor{hm0_5_8}{RGB}{31,160,135}
+\fill[hm0_5_8] (11.470,1.790) rectangle (11.739,2.239);
+\definecolor{hm0_5_9}{RGB}{44,174,127}
+\fill[hm0_5_9] (11.735,1.790) rectangle (12.004,2.239);
+\definecolor{hm0_5_10}{RGB}{35,165,133}
+\fill[hm0_5_10] (12.000,1.790) rectangle (12.269,2.239);
+\definecolor{hm0_5_11}{RGB}{58,183,119}
+\fill[hm0_5_11] (12.265,1.790) rectangle (12.534,2.239);
+\definecolor{hm0_5_12}{RGB}{73,193,109}
+\fill[hm0_5_12] (12.530,1.790) rectangle (12.799,2.239);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (9.270,1.567) {L0};
+\definecolor{hm0_6_0}{RGB}{68,1,84}
+\fill[hm0_6_0] (9.350,1.345) rectangle (9.619,1.794);
+\definecolor{hm0_6_1}{RGB}{68,1,84}
+\fill[hm0_6_1] (9.615,1.345) rectangle (9.884,1.794);
+\definecolor{hm0_6_2}{RGB}{68,1,84}
+\fill[hm0_6_2] (9.880,1.345) rectangle (10.149,1.794);
+\definecolor{hm0_6_3}{RGB}{68,2,85}
+\fill[hm0_6_3] (10.145,1.345) rectangle (10.414,1.794);
+\definecolor{hm0_6_4}{RGB}{69,6,89}
+\fill[hm0_6_4] (10.410,1.345) rectangle (10.679,1.794);
+\definecolor{hm0_6_5}{RGB}{68,4,87}
+\fill[hm0_6_5] (10.675,1.345) rectangle (10.944,1.794);
+\definecolor{hm0_6_6}{RGB}{69,5,88}
+\fill[hm0_6_6] (10.940,1.345) rectangle (11.209,1.794);
+\definecolor{hm0_6_7}{RGB}{69,6,88}
+\fill[hm0_6_7] (11.205,1.345) rectangle (11.474,1.794);
+\definecolor{hm0_6_8}{RGB}{70,13,96}
+\fill[hm0_6_8] (11.470,1.345) rectangle (11.739,1.794);
+\definecolor{hm0_6_9}{RGB}{72,22,104}
+\fill[hm0_6_9] (11.735,1.345) rectangle (12.004,1.794);
+\definecolor{hm0_6_10}{RGB}{72,21,104}
+\fill[hm0_6_10] (12.000,1.345) rectangle (12.269,1.794);
+\definecolor{hm0_6_11}{RGB}{71,20,103}
+\fill[hm0_6_11] (12.265,1.345) rectangle (12.534,1.794);
+\definecolor{hm0_6_12}{RGB}{71,21,103}
+\fill[hm0_6_12] (12.530,1.345) rectangle (12.799,1.794);
+\draw[ink,line width=.55pt] (9.350,1.345) rectangle (12.795,4.460);
+\draw[ink,line width=.4pt] (9.482,1.345) -- (9.482,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (9.482,1.255) {0};
+\draw[ink,line width=.4pt] (10.277,1.345) -- (10.277,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (10.277,1.255) {512};
+\draw[ink,line width=.4pt] (11.072,1.345) -- (11.072,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (11.072,1.255) {4k};
+\draw[ink,line width=.4pt] (11.867,1.345) -- (11.867,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (11.867,1.255) {32k};
+\draw[ink,line width=.4pt] (12.662,1.345) -- (12.662,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (12.662,1.255) {143k};
+\draw[positionOrange,line width=1.05pt] (9.360,4.025) rectangle (9.605,4.450);
+\draw[positionOrange,line width=1.05pt] (12.540,2.245) rectangle (12.785,2.670);
+\definecolor{cb0_0}{RGB}{69,5,88}
+\fill[cb0_0] (9.350,0.450) rectangle (9.399,0.590);
+\definecolor{cb0_1}{RGB}{70,14,96}
+\fill[cb0_1] (9.396,0.450) rectangle (9.445,0.590);
+\definecolor{cb0_2}{RGB}{72,23,105}
+\fill[cb0_2] (9.442,0.450) rectangle (9.492,0.590);
+\definecolor{cb0_3}{RGB}{72,31,111}
+\fill[cb0_3] (9.489,0.450) rectangle (9.538,0.590);
+\definecolor{cb0_4}{RGB}{71,38,118}
+\fill[cb0_4] (9.535,0.450) rectangle (9.584,0.590);
+\definecolor{cb0_5}{RGB}{71,46,124}
+\fill[cb0_5] (9.581,0.450) rectangle (9.630,0.590);
+\definecolor{cb0_6}{RGB}{69,53,128}
+\fill[cb0_6] (9.627,0.450) rectangle (9.677,0.590);
+\definecolor{cb0_7}{RGB}{67,60,132}
+\fill[cb0_7] (9.674,0.450) rectangle (9.723,0.590);
+\definecolor{cb0_8}{RGB}{65,67,135}
+\fill[cb0_8] (9.720,0.450) rectangle (9.769,0.590);
+\definecolor{cb0_9}{RGB}{62,74,137}
+\fill[cb0_9] (9.766,0.450) rectangle (9.816,0.590);
+\definecolor{cb0_10}{RGB}{59,81,139}
+\fill[cb0_10] (9.812,0.450) rectangle (9.862,0.590);
+\definecolor{cb0_11}{RGB}{56,87,140}
+\fill[cb0_11] (9.859,0.450) rectangle (9.908,0.590);
+\definecolor{cb0_12}{RGB}{54,94,140}
+\fill[cb0_12] (9.905,0.450) rectangle (9.954,0.590);
+\definecolor{cb0_13}{RGB}{51,100,141}
+\fill[cb0_13] (9.951,0.450) rectangle (10.000,0.590);
+\definecolor{cb0_14}{RGB}{48,106,141}
+\fill[cb0_14] (9.997,0.450) rectangle (10.047,0.590);
+\definecolor{cb0_15}{RGB}{45,111,142}
+\fill[cb0_15] (10.044,0.450) rectangle (10.093,0.590);
+\definecolor{cb0_16}{RGB}{43,117,142}
+\fill[cb0_16] (10.090,0.450) rectangle (10.139,0.590);
+\definecolor{cb0_17}{RGB}{41,123,142}
+\fill[cb0_17] (10.136,0.450) rectangle (10.185,0.590);
+\definecolor{cb0_18}{RGB}{38,129,142}
+\fill[cb0_18] (10.182,0.450) rectangle (10.232,0.590);
+\definecolor{cb0_19}{RGB}{36,135,141}
+\fill[cb0_19] (10.229,0.450) rectangle (10.278,0.590);
+\definecolor{cb0_20}{RGB}{35,140,141}
+\fill[cb0_20] (10.275,0.450) rectangle (10.324,0.590);
+\definecolor{cb0_21}{RGB}{33,146,140}
+\fill[cb0_21] (10.321,0.450) rectangle (10.370,0.590);
+\definecolor{cb0_22}{RGB}{32,152,138}
+\fill[cb0_22] (10.367,0.450) rectangle (10.417,0.590);
+\definecolor{cb0_23}{RGB}{31,158,136}
+\fill[cb0_23] (10.414,0.450) rectangle (10.463,0.590);
+\definecolor{cb0_24}{RGB}{34,164,133}
+\fill[cb0_24] (10.460,0.450) rectangle (10.509,0.590);
+\definecolor{cb0_25}{RGB}{39,169,130}
+\fill[cb0_25] (10.506,0.450) rectangle (10.556,0.590);
+\definecolor{cb0_26}{RGB}{45,175,127}
+\fill[cb0_26] (10.553,0.450) rectangle (10.602,0.590);
+\definecolor{cb0_27}{RGB}{55,181,121}
+\fill[cb0_27] (10.599,0.450) rectangle (10.648,0.590);
+\definecolor{cb0_28}{RGB}{65,188,114}
+\fill[cb0_28] (10.645,0.450) rectangle (10.694,0.590);
+\definecolor{cb0_29}{RGB}{77,194,108}
+\fill[cb0_29] (10.691,0.450) rectangle (10.741,0.590);
+\definecolor{cb0_30}{RGB}{92,200,99}
+\fill[cb0_30] (10.738,0.450) rectangle (10.787,0.590);
+\definecolor{cb0_31}{RGB}{107,205,90}
+\fill[cb0_31] (10.784,0.450) rectangle (10.833,0.590);
+\definecolor{cb0_32}{RGB}{124,210,80}
+\fill[cb0_32] (10.830,0.450) rectangle (10.879,0.590);
+\definecolor{cb0_33}{RGB}{143,214,68}
+\fill[cb0_33] (10.876,0.450) rectangle (10.925,0.590);
+\definecolor{cb0_34}{RGB}{162,218,56}
+\fill[cb0_34] (10.922,0.450) rectangle (10.972,0.590);
+\definecolor{cb0_35}{RGB}{181,221,45}
+\fill[cb0_35] (10.969,0.450) rectangle (11.018,0.590);
+\definecolor{cb0_36}{RGB}{200,224,34}
+\fill[cb0_36] (11.015,0.450) rectangle (11.064,0.590);
+\definecolor{cb0_37}{RGB}{218,226,26}
+\fill[cb0_37] (11.061,0.450) rectangle (11.111,0.590);
+\definecolor{cb0_38}{RGB}{232,228,30}
+\fill[cb0_38] (11.107,0.450) rectangle (11.157,0.590);
+\definecolor{cb0_39}{RGB}{246,230,35}
+\fill[cb0_39] (11.154,0.450) rectangle (11.203,0.590);
+\draw[ink,line width=.4pt] (9.350,0.450) rectangle (11.200,0.590);
+\node[anchor=north west,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (9.330,0.410) {0.0};
+\node[anchor=north east,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (11.220,0.410) {1.0};
+\node[anchor=west,font=\fontsize{6.2}{6.7}\selectfont\bfseries,text=ink] at (11.340,0.520) {Spearman $\rho$};
+\node[anchor=west,font=\fontsize{8.3}{9.2}\selectfont\bfseries,text=ink] at (13.430,5.30) {(c) Sentence boundaries};
+\node[anchor=west,font=\fontsize{6.3}{6.9}\selectfont\bfseries,text=boundaryTeal] at (13.950,4.74) {Near ceiling before training};
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (13.870,4.237) {L24};
+\definecolor{hm1_0_0}{RGB}{173,220,49}
+\fill[hm1_0_0] (13.950,4.015) rectangle (14.219,4.464);
+\definecolor{hm1_0_1}{RGB}{177,221,47}
+\fill[hm1_0_1] (14.215,4.015) rectangle (14.484,4.464);
+\definecolor{hm1_0_2}{RGB}{168,219,52}
+\fill[hm1_0_2] (14.480,4.015) rectangle (14.749,4.464);
+\definecolor{hm1_0_3}{RGB}{232,228,30}
+\fill[hm1_0_3] (14.745,4.015) rectangle (15.014,4.464);
+\definecolor{hm1_0_4}{RGB}{231,228,30}
+\fill[hm1_0_4] (15.010,4.015) rectangle (15.279,4.464);
+\definecolor{hm1_0_5}{RGB}{231,228,30}
+\fill[hm1_0_5] (15.275,4.015) rectangle (15.544,4.464);
+\definecolor{hm1_0_6}{RGB}{234,228,31}
+\fill[hm1_0_6] (15.540,4.015) rectangle (15.809,4.464);
+\definecolor{hm1_0_7}{RGB}{231,228,30}
+\fill[hm1_0_7] (15.805,4.015) rectangle (16.074,4.464);
+\definecolor{hm1_0_8}{RGB}{227,227,28}
+\fill[hm1_0_8] (16.070,4.015) rectangle (16.339,4.464);
+\definecolor{hm1_0_9}{RGB}{229,228,29}
+\fill[hm1_0_9] (16.335,4.015) rectangle (16.604,4.464);
+\definecolor{hm1_0_10}{RGB}{225,227,28}
+\fill[hm1_0_10] (16.600,4.015) rectangle (16.869,4.464);
+\definecolor{hm1_0_11}{RGB}{220,226,26}
+\fill[hm1_0_11] (16.865,4.015) rectangle (17.134,4.464);
+\definecolor{hm1_0_12}{RGB}{224,227,27}
+\fill[hm1_0_12] (17.130,4.015) rectangle (17.399,4.464);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (13.870,3.792) {L20};
+\definecolor{hm1_1_0}{RGB}{177,221,47}
+\fill[hm1_1_0] (13.950,3.570) rectangle (14.219,4.019);
+\definecolor{hm1_1_1}{RGB}{176,221,48}
+\fill[hm1_1_1] (14.215,3.570) rectangle (14.484,4.019);
+\definecolor{hm1_1_2}{RGB}{171,220,51}
+\fill[hm1_1_2] (14.480,3.570) rectangle (14.749,4.019);
+\definecolor{hm1_1_3}{RGB}{227,228,29}
+\fill[hm1_1_3] (14.745,3.570) rectangle (15.014,4.019);
+\definecolor{hm1_1_4}{RGB}{238,229,32}
+\fill[hm1_1_4] (15.010,3.570) rectangle (15.279,4.019);
+\definecolor{hm1_1_5}{RGB}{237,229,32}
+\fill[hm1_1_5] (15.275,3.570) rectangle (15.544,4.019);
+\definecolor{hm1_1_6}{RGB}{238,229,32}
+\fill[hm1_1_6] (15.540,3.570) rectangle (15.809,4.019);
+\definecolor{hm1_1_7}{RGB}{236,229,31}
+\fill[hm1_1_7] (15.805,3.570) rectangle (16.074,4.019);
+\definecolor{hm1_1_8}{RGB}{232,228,30}
+\fill[hm1_1_8] (16.070,3.570) rectangle (16.339,4.019);
+\definecolor{hm1_1_9}{RGB}{229,228,29}
+\fill[hm1_1_9] (16.335,3.570) rectangle (16.604,4.019);
+\definecolor{hm1_1_10}{RGB}{225,227,28}
+\fill[hm1_1_10] (16.600,3.570) rectangle (16.869,4.019);
+\definecolor{hm1_1_11}{RGB}{212,225,27}
+\fill[hm1_1_11] (16.865,3.570) rectangle (17.134,4.019);
+\definecolor{hm1_1_12}{RGB}{199,224,35}
+\fill[hm1_1_12] (17.130,3.570) rectangle (17.399,4.019);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (13.870,3.348) {L16};
+\definecolor{hm1_2_0}{RGB}{178,221,47}
+\fill[hm1_2_0] (13.950,3.125) rectangle (14.219,3.574);
+\definecolor{hm1_2_1}{RGB}{180,221,45}
+\fill[hm1_2_1] (14.215,3.125) rectangle (14.484,3.574);
+\definecolor{hm1_2_2}{RGB}{173,220,49}
+\fill[hm1_2_2] (14.480,3.125) rectangle (14.749,3.574);
+\definecolor{hm1_2_3}{RGB}{232,228,30}
+\fill[hm1_2_3] (14.745,3.125) rectangle (15.014,3.574);
+\definecolor{hm1_2_4}{RGB}{242,230,34}
+\fill[hm1_2_4] (15.010,3.125) rectangle (15.279,3.574);
+\definecolor{hm1_2_5}{RGB}{241,229,33}
+\fill[hm1_2_5] (15.275,3.125) rectangle (15.544,3.574);
+\definecolor{hm1_2_6}{RGB}{241,229,33}
+\fill[hm1_2_6] (15.540,3.125) rectangle (15.809,3.574);
+\definecolor{hm1_2_7}{RGB}{239,229,32}
+\fill[hm1_2_7] (15.805,3.125) rectangle (16.074,3.574);
+\definecolor{hm1_2_8}{RGB}{236,229,31}
+\fill[hm1_2_8] (16.070,3.125) rectangle (16.339,3.574);
+\definecolor{hm1_2_9}{RGB}{234,228,31}
+\fill[hm1_2_9] (16.335,3.125) rectangle (16.604,3.574);
+\definecolor{hm1_2_10}{RGB}{231,228,30}
+\fill[hm1_2_10] (16.600,3.125) rectangle (16.869,3.574);
+\definecolor{hm1_2_11}{RGB}{224,227,28}
+\fill[hm1_2_11] (16.865,3.125) rectangle (17.134,3.574);
+\definecolor{hm1_2_12}{RGB}{224,227,28}
+\fill[hm1_2_12] (17.130,3.125) rectangle (17.399,3.574);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (13.870,2.902) {L12};
+\definecolor{hm1_3_0}{RGB}{176,221,48}
+\fill[hm1_3_0] (13.950,2.680) rectangle (14.219,3.129);
+\definecolor{hm1_3_1}{RGB}{181,221,45}
+\fill[hm1_3_1] (14.215,2.680) rectangle (14.484,3.129);
+\definecolor{hm1_3_2}{RGB}{177,221,47}
+\fill[hm1_3_2] (14.480,2.680) rectangle (14.749,3.129);
+\definecolor{hm1_3_3}{RGB}{235,229,31}
+\fill[hm1_3_3] (14.745,2.680) rectangle (15.014,3.129);
+\definecolor{hm1_3_4}{RGB}{243,230,34}
+\fill[hm1_3_4] (15.010,2.680) rectangle (15.279,3.129);
+\definecolor{hm1_3_5}{RGB}{244,230,34}
+\fill[hm1_3_5] (15.275,2.680) rectangle (15.544,3.129);
+\definecolor{hm1_3_6}{RGB}{243,230,34}
+\fill[hm1_3_6] (15.540,2.680) rectangle (15.809,3.129);
+\definecolor{hm1_3_7}{RGB}{240,229,33}
+\fill[hm1_3_7] (15.805,2.680) rectangle (16.074,3.129);
+\definecolor{hm1_3_8}{RGB}{238,229,32}
+\fill[hm1_3_8] (16.070,2.680) rectangle (16.339,3.129);
+\definecolor{hm1_3_9}{RGB}{238,229,32}
+\fill[hm1_3_9] (16.335,2.680) rectangle (16.604,3.129);
+\definecolor{hm1_3_10}{RGB}{236,229,31}
+\fill[hm1_3_10] (16.600,2.680) rectangle (16.869,3.129);
+\definecolor{hm1_3_11}{RGB}{234,228,31}
+\fill[hm1_3_11] (16.865,2.680) rectangle (17.134,3.129);
+\definecolor{hm1_3_12}{RGB}{234,228,31}
+\fill[hm1_3_12] (17.130,2.680) rectangle (17.399,3.129);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (13.870,2.458) {L8};
+\definecolor{hm1_4_0}{RGB}{174,220,49}
+\fill[hm1_4_0] (13.950,2.235) rectangle (14.219,2.684);
+\definecolor{hm1_4_1}{RGB}{180,221,45}
+\fill[hm1_4_1] (14.215,2.235) rectangle (14.484,2.684);
+\definecolor{hm1_4_2}{RGB}{179,221,46}
+\fill[hm1_4_2] (14.480,2.235) rectangle (14.749,2.684);
+\definecolor{hm1_4_3}{RGB}{238,229,32}
+\fill[hm1_4_3] (14.745,2.235) rectangle (15.014,2.684);
+\definecolor{hm1_4_4}{RGB}{243,230,34}
+\fill[hm1_4_4] (15.010,2.235) rectangle (15.279,2.684);
+\definecolor{hm1_4_5}{RGB}{244,230,34}
+\fill[hm1_4_5] (15.275,2.235) rectangle (15.544,2.684);
+\definecolor{hm1_4_6}{RGB}{243,230,34}
+\fill[hm1_4_6] (15.540,2.235) rectangle (15.809,2.684);
+\definecolor{hm1_4_7}{RGB}{241,229,33}
+\fill[hm1_4_7] (15.805,2.235) rectangle (16.074,2.684);
+\definecolor{hm1_4_8}{RGB}{237,229,32}
+\fill[hm1_4_8] (16.070,2.235) rectangle (16.339,2.684);
+\definecolor{hm1_4_9}{RGB}{236,229,31}
+\fill[hm1_4_9] (16.335,2.235) rectangle (16.604,2.684);
+\definecolor{hm1_4_10}{RGB}{236,229,31}
+\fill[hm1_4_10] (16.600,2.235) rectangle (16.869,2.684);
+\definecolor{hm1_4_11}{RGB}{237,229,32}
+\fill[hm1_4_11] (16.865,2.235) rectangle (17.134,2.684);
+\definecolor{hm1_4_12}{RGB}{238,229,32}
+\fill[hm1_4_12] (17.130,2.235) rectangle (17.399,2.684);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (13.870,2.012) {L4};
+\definecolor{hm1_5_0}{RGB}{174,220,49}
+\fill[hm1_5_0] (13.950,1.790) rectangle (14.219,2.239);
+\definecolor{hm1_5_1}{RGB}{181,221,45}
+\fill[hm1_5_1] (14.215,1.790) rectangle (14.484,2.239);
+\definecolor{hm1_5_2}{RGB}{186,222,42}
+\fill[hm1_5_2] (14.480,1.790) rectangle (14.749,2.239);
+\definecolor{hm1_5_3}{RGB}{219,226,26}
+\fill[hm1_5_3] (14.745,1.790) rectangle (15.014,2.239);
+\definecolor{hm1_5_4}{RGB}{243,230,34}
+\fill[hm1_5_4] (15.010,1.790) rectangle (15.279,2.239);
+\definecolor{hm1_5_5}{RGB}{242,230,33}
+\fill[hm1_5_5] (15.275,1.790) rectangle (15.544,2.239);
+\definecolor{hm1_5_6}{RGB}{241,229,33}
+\fill[hm1_5_6] (15.540,1.790) rectangle (15.809,2.239);
+\definecolor{hm1_5_7}{RGB}{237,229,32}
+\fill[hm1_5_7] (15.805,1.790) rectangle (16.074,2.239);
+\definecolor{hm1_5_8}{RGB}{235,229,31}
+\fill[hm1_5_8] (16.070,1.790) rectangle (16.339,2.239);
+\definecolor{hm1_5_9}{RGB}{233,228,30}
+\fill[hm1_5_9] (16.335,1.790) rectangle (16.604,2.239);
+\definecolor{hm1_5_10}{RGB}{231,228,30}
+\fill[hm1_5_10] (16.600,1.790) rectangle (16.869,2.239);
+\definecolor{hm1_5_11}{RGB}{231,228,30}
+\fill[hm1_5_11] (16.865,1.790) rectangle (17.134,2.239);
+\definecolor{hm1_5_12}{RGB}{232,228,30}
+\fill[hm1_5_12] (17.130,1.790) rectangle (17.399,2.239);
+\node[anchor=east,font=\fontsize{6.0}{6.5}\selectfont,text=ink] at (13.870,1.567) {L0};
+\definecolor{hm1_6_0}{RGB}{179,221,46}
+\fill[hm1_6_0] (13.950,1.345) rectangle (14.219,1.794);
+\definecolor{hm1_6_1}{RGB}{179,221,46}
+\fill[hm1_6_1] (14.215,1.345) rectangle (14.484,1.794);
+\definecolor{hm1_6_2}{RGB}{180,221,46}
+\fill[hm1_6_2] (14.480,1.345) rectangle (14.749,1.794);
+\definecolor{hm1_6_3}{RGB}{184,222,43}
+\fill[hm1_6_3] (14.745,1.345) rectangle (15.014,1.794);
+\definecolor{hm1_6_4}{RGB}{191,223,39}
+\fill[hm1_6_4] (15.010,1.345) rectangle (15.279,1.794);
+\definecolor{hm1_6_5}{RGB}{201,224,34}
+\fill[hm1_6_5] (15.275,1.345) rectangle (15.544,1.794);
+\definecolor{hm1_6_6}{RGB}{206,225,31}
+\fill[hm1_6_6] (15.540,1.345) rectangle (15.809,1.794);
+\definecolor{hm1_6_7}{RGB}{211,225,28}
+\fill[hm1_6_7] (15.805,1.345) rectangle (16.074,1.794);
+\definecolor{hm1_6_8}{RGB}{215,226,26}
+\fill[hm1_6_8] (16.070,1.345) rectangle (16.339,1.794);
+\definecolor{hm1_6_9}{RGB}{212,226,27}
+\fill[hm1_6_9] (16.335,1.345) rectangle (16.604,1.794);
+\definecolor{hm1_6_10}{RGB}{213,226,27}
+\fill[hm1_6_10] (16.600,1.345) rectangle (16.869,1.794);
+\definecolor{hm1_6_11}{RGB}{213,226,27}
+\fill[hm1_6_11] (16.865,1.345) rectangle (17.134,1.794);
+\definecolor{hm1_6_12}{RGB}{213,226,27}
+\fill[hm1_6_12] (17.130,1.345) rectangle (17.399,1.794);
+\draw[ink,line width=.55pt] (13.950,1.345) rectangle (17.395,4.460);
+\draw[ink,line width=.4pt] (14.082,1.345) -- (14.082,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (14.082,1.255) {0};
+\draw[ink,line width=.4pt] (14.877,1.345) -- (14.877,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (14.877,1.255) {512};
+\draw[ink,line width=.4pt] (15.672,1.345) -- (15.672,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (15.672,1.255) {4k};
+\draw[ink,line width=.4pt] (16.468,1.345) -- (16.468,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (16.468,1.255) {32k};
+\draw[ink,line width=.4pt] (17.262,1.345) -- (17.262,1.275);
+\node[anchor=north,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (17.262,1.255) {143k};
+\draw[boundaryTeal,line width=1.05pt] (13.960,1.355) rectangle (14.205,4.450);
+\definecolor{cb1_0}{RGB}{69,5,88}
+\fill[cb1_0] (13.950,0.450) rectangle (13.999,0.590);
+\definecolor{cb1_1}{RGB}{70,14,96}
+\fill[cb1_1] (13.996,0.450) rectangle (14.045,0.590);
+\definecolor{cb1_2}{RGB}{72,23,105}
+\fill[cb1_2] (14.042,0.450) rectangle (14.092,0.590);
+\definecolor{cb1_3}{RGB}{72,31,111}
+\fill[cb1_3] (14.089,0.450) rectangle (14.138,0.590);
+\definecolor{cb1_4}{RGB}{71,38,118}
+\fill[cb1_4] (14.135,0.450) rectangle (14.184,0.590);
+\definecolor{cb1_5}{RGB}{71,46,124}
+\fill[cb1_5] (14.181,0.450) rectangle (14.230,0.590);
+\definecolor{cb1_6}{RGB}{69,53,128}
+\fill[cb1_6] (14.227,0.450) rectangle (14.277,0.590);
+\definecolor{cb1_7}{RGB}{67,60,132}
+\fill[cb1_7] (14.274,0.450) rectangle (14.323,0.590);
+\definecolor{cb1_8}{RGB}{65,67,135}
+\fill[cb1_8] (14.320,0.450) rectangle (14.369,0.590);
+\definecolor{cb1_9}{RGB}{62,74,137}
+\fill[cb1_9] (14.366,0.450) rectangle (14.415,0.590);
+\definecolor{cb1_10}{RGB}{59,81,139}
+\fill[cb1_10] (14.412,0.450) rectangle (14.462,0.590);
+\definecolor{cb1_11}{RGB}{56,87,140}
+\fill[cb1_11] (14.459,0.450) rectangle (14.508,0.590);
+\definecolor{cb1_12}{RGB}{54,94,140}
+\fill[cb1_12] (14.505,0.450) rectangle (14.554,0.590);
+\definecolor{cb1_13}{RGB}{51,100,141}
+\fill[cb1_13] (14.551,0.450) rectangle (14.601,0.590);
+\definecolor{cb1_14}{RGB}{48,106,141}
+\fill[cb1_14] (14.598,0.450) rectangle (14.647,0.590);
+\definecolor{cb1_15}{RGB}{45,111,142}
+\fill[cb1_15] (14.644,0.450) rectangle (14.693,0.590);
+\definecolor{cb1_16}{RGB}{43,117,142}
+\fill[cb1_16] (14.690,0.450) rectangle (14.739,0.590);
+\definecolor{cb1_17}{RGB}{41,123,142}
+\fill[cb1_17] (14.736,0.450) rectangle (14.785,0.590);
+\definecolor{cb1_18}{RGB}{38,129,142}
+\fill[cb1_18] (14.782,0.450) rectangle (14.832,0.590);
+\definecolor{cb1_19}{RGB}{36,135,141}
+\fill[cb1_19] (14.829,0.450) rectangle (14.878,0.590);
+\definecolor{cb1_20}{RGB}{35,140,141}
+\fill[cb1_20] (14.875,0.450) rectangle (14.924,0.590);
+\definecolor{cb1_21}{RGB}{33,146,140}
+\fill[cb1_21] (14.921,0.450) rectangle (14.970,0.590);
+\definecolor{cb1_22}{RGB}{32,152,138}
+\fill[cb1_22] (14.967,0.450) rectangle (15.017,0.590);
+\definecolor{cb1_23}{RGB}{31,158,136}
+\fill[cb1_23] (15.014,0.450) rectangle (15.063,0.590);
+\definecolor{cb1_24}{RGB}{34,164,133}
+\fill[cb1_24] (15.060,0.450) rectangle (15.109,0.590);
+\definecolor{cb1_25}{RGB}{39,169,130}
+\fill[cb1_25] (15.106,0.450) rectangle (15.155,0.590);
+\definecolor{cb1_26}{RGB}{45,175,127}
+\fill[cb1_26] (15.152,0.450) rectangle (15.202,0.590);
+\definecolor{cb1_27}{RGB}{55,181,121}
+\fill[cb1_27] (15.199,0.450) rectangle (15.248,0.590);
+\definecolor{cb1_28}{RGB}{65,188,114}
+\fill[cb1_28] (15.245,0.450) rectangle (15.294,0.590);
+\definecolor{cb1_29}{RGB}{77,194,108}
+\fill[cb1_29] (15.291,0.450) rectangle (15.340,0.590);
+\definecolor{cb1_30}{RGB}{92,200,99}
+\fill[cb1_30] (15.337,0.450) rectangle (15.387,0.590);
+\definecolor{cb1_31}{RGB}{107,205,90}
+\fill[cb1_31] (15.384,0.450) rectangle (15.433,0.590);
+\definecolor{cb1_32}{RGB}{124,210,80}
+\fill[cb1_32] (15.430,0.450) rectangle (15.479,0.590);
+\definecolor{cb1_33}{RGB}{143,214,68}
+\fill[cb1_33] (15.476,0.450) rectangle (15.525,0.590);
+\definecolor{cb1_34}{RGB}{162,218,56}
+\fill[cb1_34] (15.522,0.450) rectangle (15.572,0.590);
+\definecolor{cb1_35}{RGB}{181,221,45}
+\fill[cb1_35] (15.569,0.450) rectangle (15.618,0.590);
+\definecolor{cb1_36}{RGB}{200,224,34}
+\fill[cb1_36] (15.615,0.450) rectangle (15.664,0.590);
+\definecolor{cb1_37}{RGB}{218,226,26}
+\fill[cb1_37] (15.661,0.450) rectangle (15.710,0.590);
+\definecolor{cb1_38}{RGB}{232,228,30}
+\fill[cb1_38] (15.707,0.450) rectangle (15.757,0.590);
+\definecolor{cb1_39}{RGB}{246,230,35}
+\fill[cb1_39] (15.754,0.450) rectangle (15.803,0.590);
+\draw[ink,line width=.4pt] (13.950,0.450) rectangle (15.800,0.590);
+\node[anchor=north west,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (13.930,0.410) {0.5};
+\node[anchor=north east,font=\fontsize{5.8}{6.3}\selectfont,text=ink] at (15.820,0.410) {1.0};
+\node[anchor=west,font=\fontsize{6.2}{6.7}\selectfont\bfseries,text=ink] at (15.940,0.520) {ROC--AUC};
+\node[anchor=north,font=\fontsize{6.3}{6.8}\selectfont\bfseries,text=ink] at (13.372,1.01) {Saved checkpoint};
+\end{tikzpicture}
+\end{document}
